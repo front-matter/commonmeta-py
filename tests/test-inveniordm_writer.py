@@ -2876,6 +2876,44 @@ def test_a_subject_without_a_name_is_left_out():
     assert dig(record, "metadata.subjects") == [{"subject": "Open Science"}]
 
 
+def test_subfields_in_different_fields_bring_both_fields():
+    """Each subfield is followed by its own field: 1710 by Computer Science,
+    3309 by Social Sciences."""
+    subject = _zenodo_input()
+    subject.subjects = [
+        {"id": "https://openalex.org/subfields/1710", "subject": "Information Systems"},
+        {
+            "id": "https://openalex.org/subfields/3309",
+            "subject": "Library and Information Sciences",
+        },
+    ]
+
+    record = write_inveniordm(subject, doi_provider="external")
+
+    assert dig(record, "metadata.subjects") == [
+        {
+            "id": "https://openalex.org/subfields/1710",
+            "subject": "Information Systems",
+            "scheme": "Subfields",
+        },
+        {
+            "id": "https://openalex.org/fields/17",
+            "subject": "Computer Science",
+            "scheme": "Fields",
+        },
+        {
+            "id": "https://openalex.org/subfields/3309",
+            "subject": "Library and Information Sciences",
+            "scheme": "Subfields",
+        },
+        {
+            "id": "https://openalex.org/fields/33",
+            "subject": "Social Sciences",
+            "scheme": "Fields",
+        },
+    ]
+
+
 def _community_response(status_code, body):
     """One answer from POST /api/records/<id>/communities."""
     response = Mock(status_code=status_code, content=b"{}", text=str(body))
