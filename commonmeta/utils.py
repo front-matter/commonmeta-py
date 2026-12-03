@@ -207,7 +207,43 @@ FOS_TO_STRING_MAPPINGS = {
 }
 
 
-# Mapping from OpenAlex Subfield IDs to OECD FOS category names
+# The 26 OpenAlex fields by their ID, named as OpenAlex names them. A subfield's
+# ID starts with its field's: subfield 1710, Information Systems, is in field
+# 17, Computer Science.
+# See: https://docs.openalex.org/api-entities/topics
+OPENALEX_FIELDS = {
+    "11": "Agricultural and Biological Sciences",
+    "12": "Arts and Humanities",
+    "13": "Biochemistry, Genetics and Molecular Biology",
+    "14": "Business, Management and Accounting",
+    "15": "Chemical Engineering",
+    "16": "Chemistry",
+    "17": "Computer Science",
+    "18": "Decision Sciences",
+    "19": "Earth and Planetary Sciences",
+    "20": "Economics, Econometrics and Finance",
+    "21": "Energy",
+    "22": "Engineering",
+    "23": "Environmental Science",
+    "24": "Immunology and Microbiology",
+    "25": "Materials Science",
+    "26": "Mathematics",
+    "27": "Medicine",
+    "28": "Neuroscience",
+    "29": "Nursing",
+    "30": "Pharmacology, Toxicology and Pharmaceutics",
+    "31": "Physics and Astronomy",
+    "32": "Psychology",
+    "33": "Social Sciences",
+    "34": "Veterinary",
+    "35": "Dentistry",
+    "36": "Health Professions",
+}
+
+
+# Mapping from OpenAlex Subfield IDs to OECD FOS category names. Kept as a
+# vocabulary; write_inveniordm no longer adds a FOS subject from a post's
+# subfield, but the OpenAlex field it is in (OPENALEX_FIELDS).
 # See: https://www.oecd.org/sti/inno/frascati-manual.htm
 OPENALEX_TO_FOS_MAPPINGS = {
     # 1.1 Mathematics

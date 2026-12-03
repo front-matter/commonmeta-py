@@ -29,6 +29,7 @@ from commonmeta.writers.inveniordm_writer import (
     keep_custom_fields,
     record_matches,
     to_inveniordm_reference,
+    to_inveniordm_subject,
     upload_pdf,
     upsert_record,
     write_inveniordm,
@@ -228,9 +229,14 @@ def test_rogue_scholar(render_pdf):
             "scheme": "Subfields",
         },
         {
+            "id": "https://openalex.org/fields/17",
+            "subject": "Computer Science",
+            "scheme": "Fields",
+        },
+        {
             "id": "http://www.oecd.org/science/inno/38235147.pdf?1.2",
             "scheme": "FOS",
-            "subject": "FOS: Computer and information sciences",
+            "subject": "Computer and information sciences",
         },
         {"subject": "Rogue Scholar"},
     ]
@@ -347,9 +353,14 @@ def test_rogue_scholar_blog_post(render_pdf):
             "scheme": "Subfields",
         },
         {
+            "id": "https://openalex.org/fields/12",
+            "subject": "Arts and Humanities",
+            "scheme": "Fields",
+        },
+        {
             "id": "http://www.oecd.org/science/inno/38235147.pdf?6.2",
             "scheme": "FOS",
-            "subject": "FOS: Languages and literature",
+            "subject": "Languages and literature",
         },
         {"subject": "Linguistics"},
         {"subject": "Threads"},
@@ -441,9 +452,9 @@ def test_rogue_scholar_affiliations(render_pdf):
             "subject": "Library and Information Sciences",
         },
         {
-            "id": "http://www.oecd.org/science/inno/38235147.pdf?6.5",
-            "scheme": "FOS",
-            "subject": "FOS: Other humanities",
+            "id": "https://openalex.org/fields/33",
+            "subject": "Social Sciences",
+            "scheme": "Fields",
         },
         {
             "subject": "Lab Life",
@@ -918,8 +929,13 @@ def test_multiple_subfields(render_pdf):
             "scheme": "Subfields",
         },
         {
+            "id": "https://openalex.org/fields/13",
+            "subject": "Biochemistry, Genetics and Molecular Biology",
+            "scheme": "Fields",
+        },
+        {
             "id": "http://www.oecd.org/science/inno/38235147.pdf?1.6",
-            "subject": "FOS: Biological sciences",
+            "subject": "Biological sciences",
             "scheme": "FOS",
         },
         {
@@ -2783,7 +2799,8 @@ def test_zenodo_writes_the_subjects_it_needs_no_vocabulary_for():
 
     assert dig(generic, "metadata.subjects") == [
         {"subject": "Library and Information Sciences"},
-        {"subject": "FOS: Other humanities"},
+        {"subject": "Social Sciences"},
+        {"subject": "Other humanities"},
     ]
     # unchanged for the instance whose vocabularies those are
     assert dig(rogue_scholar, "metadata.subjects") == [
@@ -2793,8 +2810,13 @@ def test_zenodo_writes_the_subjects_it_needs_no_vocabulary_for():
             "scheme": "Subfields",
         },
         {
+            "id": "https://openalex.org/fields/33",
+            "subject": "Social Sciences",
+            "scheme": "Fields",
+        },
+        {
             "id": "http://www.oecd.org/science/inno/38235147.pdf?6.5",
-            "subject": "FOS: Other humanities",
+            "subject": "Other humanities",
             "scheme": "FOS",
         },
     ]
@@ -3397,3 +3419,56 @@ def test_a_doi_linked_through_the_resolver_twice_is_stored_as_a_doi():
 
     assert reference["identifier"] == "10.31223/x58h9g"
     assert reference["scheme"] == "doi"
+
+
+@pytest.mark.parametrize(
+    ("subject", "expected"),
+    [
+        # a subfield brings the OpenAlex field it is in, and no FOS subject
+        (
+            {
+                "id": "https://openalex.org/subfields/1710",
+                "subject": "Information Systems",
+            },
+            [
+                {
+                    "id": "https://openalex.org/subfields/1710",
+                    "subject": "Information Systems",
+                    "scheme": "Subfields",
+                },
+                {
+                    "id": "https://openalex.org/fields/17",
+                    "subject": "Computer Science",
+                    "scheme": "Fields",
+                },
+            ],
+        ),
+        # a field is not doubled
+        (
+            {"id": "https://openalex.org/fields/17", "subject": "Computer Science"},
+            [
+                {
+                    "id": "https://openalex.org/fields/17",
+                    "subject": "Computer Science",
+                    "scheme": "Fields",
+                },
+            ],
+        ),
+        # a FOS subject of the work's own is kept
+        (
+            {
+                "id": "http://www.oecd.org/science/inno/38235147.pdf?1.2",
+                "subject": "Computer and information sciences",
+            },
+            [
+                {
+                    "id": "http://www.oecd.org/science/inno/38235147.pdf?1.2",
+                    "subject": "Computer and information sciences",
+                    "scheme": "FOS",
+                },
+            ],
+        ),
+    ],
+)
+def test_a_subfield_brings_its_openalex_field(subject, expected):
+    assert to_inveniordm_subject(subject) == expected

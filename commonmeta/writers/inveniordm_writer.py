@@ -40,8 +40,7 @@ from ..doi_utils import (
 from ..inveniordm_service import active_backend, system_process
 from ..io_utils import pdf_filename, write_pdf_rendition
 from ..utils import (
-    FOS_MAPPINGS,
-    OPENALEX_TO_FOS_MAPPINGS,
+    OPENALEX_FIELDS,
     get_identifier,
     get_language,
     id_from_url,
@@ -342,7 +341,7 @@ def write_inveniordm(
         dates.append({"date": v, "type": {"id": t}})
 
     # Flatten subjects list since to_inveniordm_subject can return multiple subjects
-    # Deduplicate by ID to handle multiple subfields mapping to same FOS
+    # Deduplicate by ID to handle multiple subfields in the same field
     all_subjects = [
         s for i in wrap(metadata.subjects) for s in (to_inveniordm_subject(i) or [])
     ]
@@ -548,7 +547,7 @@ def to_inveniordm_contributor(contributor: dict) -> dict:
 
 def to_inveniordm_subject(sub: dict) -> list | None:
     """Convert subject to inveniordm subject. Adds scheme based on id pattern.
-    For subfields, also returns a FOS subject if a mapping exists.
+    For subfields, also returns the OpenAlex field the subfield is in.
 
     A subject without a name, or with only whitespace for one (an empty tag
     in a feed), is left out: InvenioRDM keeps it in a draft but refuses to
@@ -581,28 +580,19 @@ def to_inveniordm_subject(sub: dict) -> list | None:
         )
     ]
 
-    # If this is a subfield, also add a FOS subject if mapping exists
+    # If this is a subfield, also add the OpenAlex field it is in
     if sub_id.startswith("https://openalex.org/subfields/"):
-        # Extract subfield ID (last part of URL)
-        subfield_id = sub_id.split("/")[-1]
-        fos_name = OPENALEX_TO_FOS_MAPPINGS.get(subfield_id, None)
-        if fos_name:
-            fos_id = FOS_MAPPINGS.get(fos_name, None)
-            existing_ids = {
-                s.get("id")
-                for s in result
-                if isinstance(s, dict) and s.get("id") is not None
-            }
-            if fos_id and fos_id not in existing_ids:
-                result.append(
-                    compact(
-                        {
-                            "id": fos_id,
-                            "subject": f"FOS: {fos_name}",
-                            "scheme": "FOS",
-                        }
-                    )
-                )
+        # A subfield's ID starts with its field's: 1710 is in field 17.
+        field_code = sub_id.split("/")[-1][:2]
+        field_name = OPENALEX_FIELDS.get(field_code)
+        if field_name:
+            result.append(
+                {
+                    "id": f"https://openalex.org/fields/{field_code}",
+                    "subject": field_name,
+                    "scheme": "Fields",
+                }
+            )
 
     return result
 
