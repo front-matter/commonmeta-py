@@ -1706,6 +1706,43 @@ def test_communities_are_read_for_a_published_record(status):
     communities.assert_called_once_with(record, "example.org", "token")
 
 
+def test_a_record_is_not_added_to_subject_area_communities():
+    """A post is found by its OpenAlex subfield or field with a search, so it
+    is no longer added to the subject area community of its subfield, or of
+    its topic's subfield. A topic community a subject names is still joined."""
+    from types import SimpleNamespace
+
+    from commonmeta.writers import inveniordm_writer as w
+
+    subject = SimpleNamespace(
+        subjects=[
+            {
+                "id": "https://openalex.org/subfields/1710",
+                "subject": "Information Systems",
+            },
+            {"id": "https://openalex.org/T10039", "subject": "Open Science"},
+        ],
+        relations=[],
+    )
+    record = {"id": "abcd-1234", "status": "published"}
+    looked_up = []
+
+    def search_by_slug(slug, type, host, token):
+        looked_up.append((slug, type))
+        return None
+
+    with (
+        patch.object(w, "get_record_communities", return_value=[]),
+        patch.object(w, "search_by_slug", side_effect=search_by_slug),
+    ):
+        w.add_record_to_communities(subject, "example.org", "token", record)
+
+    assert looked_up == [
+        ("informationsystems", "topic"),
+        ("openscience", "topic"),
+    ]
+
+
 def test_pdf_resources_are_packaged():
     """The pdf stylesheet and its fonts ship with the package."""
     from pathlib import Path
