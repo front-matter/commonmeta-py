@@ -333,6 +333,7 @@ STRICT_GOLDENS = [
     STRICT_GOLDENS,
     ids=[g[3] for g in STRICT_GOLDENS],
 )
+@pytest.mark.vcr
 def test_schema_1_0_11_reader_golden(from_format, ext, expected_subdir, name):
     pairs = {pair_id(p): p for p in reader_pairs(from_format, ext, expected_subdir)}
     assert name in pairs, f"{from_format} golden {name} not found"
@@ -522,6 +523,7 @@ CROSSMARK_RETRACTION_XML = """<?xml version="1.0" encoding="UTF-8"?>
 </crossref_result>"""
 
 
+@pytest.mark.vcr
 def test_crossref_xml_crossmark_updates_make_a_retraction():
     """Crossmark updates relate a notice to the works it retracts or corrects,
     asserted by the publisher; the first decides the notice type (as in

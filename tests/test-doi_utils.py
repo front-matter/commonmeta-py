@@ -34,6 +34,7 @@ def test_doi_as_url():
     assert None is doi_as_url(None)
 
 
+@pytest.mark.vcr
 def test_doi_from_url():
     "doi_from_url"
     assert "10.5061/dryad.8515" == doi_from_url("https://doi.org/10.5061/dryad.8515")
@@ -98,6 +99,7 @@ def test_doi_from_url_is_not_fooled_by_paths_that_look_like_short_dois(url, doi)
     assert doi_from_url(url) == doi
 
 
+@pytest.mark.vcr
 def test_short_doi_as_doi():
     """Short DOI as DOI"""
     assert (
@@ -161,6 +163,7 @@ def test_validate_suffix():
     assert None is validate_suffix("10.1371")
 
 
+@pytest.mark.vcr
 def test_get_doi_ra():
     "get_doi_ra"
     assert "Crossref" == get_doi_ra("10.1371/journal.pone.0042793")

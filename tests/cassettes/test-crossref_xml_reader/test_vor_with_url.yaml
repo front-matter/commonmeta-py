@@ -1,0 +1,436 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1038/hdy.2013.26/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"journal_article\">10.1038/hdy.2013.26</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Springer Science
+        and Business Media LLC</crm-item>\r\n        <crm-item name=\"prefix-name\"
+        type=\"string\">Springer Science and Business Media LLC</crm-item>\r\n        <crm-item
+        name=\"member-id\" type=\"number\">297</crm-item>\r\n        <crm-item name=\"citation-id\"
+        type=\"number\">61594720</crm-item>\r\n        <crm-item name=\"journal-id\"
+        type=\"number\">3435</crm-item>\r\n        <crm-item name=\"deposit-timestamp\"
+        type=\"number\">20190416180321490</crm-item>\r\n        <crm-item name=\"owner-prefix\"
+        type=\"string\">10.1038</crm-item>\r\n        <crm-item name=\"last-update\"
+        type=\"date\">2023-05-18T12:57:05Z</crm-item>\r\n        <crm-item name=\"created\"
+        type=\"date\">2013-04-10T05:19:27Z</crm-item>\r\n        <crm-item name=\"citedby-count\"
+        type=\"number\">55</crm-item>\r\n        <doi_record>\r\n          <crossref
+        xmlns=\"http://www.crossref.org/xschema/1.1\" xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1
+        http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n            <journal>\r\n
+        \             <journal_metadata language=\"en\">\r\n                <full_title>Heredity</full_title>\r\n
+        \               <abbrev_title>Heredity</abbrev_title>\r\n                <issn
+        media_type=\"print\">0018-067X</issn>\r\n                <issn media_type=\"electronic\">1365-2540</issn>\r\n
+        \             </journal_metadata>\r\n              <journal_issue>\r\n                <publication_date
+        media_type=\"print\">\r\n                  <month>8</month>\r\n                  <year>2013</year>\r\n
+        \               </publication_date>\r\n                <journal_volume>\r\n
+        \                 <volume>111</volume>\r\n                </journal_volume>\r\n
+        \               <issue>2</issue>\r\n              </journal_issue>\r\n              <journal_article
+        publication_type=\"full_text\">\r\n                <titles>\r\n                  <title>Albinism
+        in phylogenetically and geographically distinct populations of Astyanax cavefish
+        arises through the same loss-of-function Oca2 allele</title>\r\n                </titles>\r\n
+        \               <contributors>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"first\">\r\n                    <given_name>J B</given_name>\r\n
+        \                   <surname>Gross</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"additional\">\r\n
+        \                   <given_name>H</given_name>\r\n                    <surname>Wilkens</surname>\r\n
+        \                 </person_name>\r\n                </contributors>\r\n                <publication_date
+        media_type=\"online\">\r\n                  <month>4</month>\r\n                  <day>10</day>\r\n
+        \                 <year>2013</year>\r\n                </publication_date>\r\n
+        \               <publication_date media_type=\"print\">\r\n                  <month>8</month>\r\n
+        \                 <year>2013</year>\r\n                </publication_date>\r\n
+        \               <pages>\r\n                  <first_page>122</first_page>\r\n
+        \                 <last_page>130</last_page>\r\n                </pages>\r\n
+        \               <publisher_item>\r\n                  <identifier id_type=\"pii\">BFhdy201326</identifier>\r\n
+        \               </publisher_item>\r\n                <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                  <ai:license_ref applies_to=\"tdm\">http://www.springer.com/tdm</ai:license_ref>\r\n
+        \               </ai:program>\r\n                <doi_data>\r\n                  <doi>10.1038/hdy.2013.26</doi>\r\n
+        \                 <timestamp>20190416180321490</timestamp>\r\n                  <resource
+        content_version=\"vor\">https://www.nature.com/articles/hdy201326</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource mime_type=\"application/pdf\">http://www.nature.com/articles/hdy201326.pdf</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                  <collection
+        property=\"text-mining\">\r\n                    <item>\r\n                      <resource
+        mime_type=\"application/pdf\">http://www.nature.com/articles/hdy201326.pdf</resource>\r\n
+        \                   </item>\r\n                    <item>\r\n                      <resource
+        mime_type=\"text/html\">http://www.nature.com/articles/hdy201326</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"BFhdy201326_CR1\">\r\n
+        \                   <journal_title>An Esc Nac Cien Biol M\xE9xico</journal_title>\r\n
+        \                   <author>J Alvarez</author>\r\n                    <volume>4</volume>\r\n
+        \                   <first_page>263</first_page>\r\n                    <cYear>1946</cYear>\r\n
+        \                   <unstructured_citation>Alvarez J . (1946). Revisi\xF3n
+        del g\xE9nero Anoptichthys con descipci\xF3n de una especie nueva (Pisces,
+        Characidae). An Esc Nac Cien Biol M\xE9xico 4: 263\u2013282.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR2\">\r\n
+        \                   <journal_title>Curr Biol</journal_title>\r\n                    <author>R
+        Borowsky</author>\r\n                    <volume>18</volume>\r\n                    <first_page>R23</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <doi>10.1016/j.cub.2007.11.023</doi>\r\n
+        \                   <unstructured_citation>Borowsky R . (2008). Restoring
+        sight in blind cavefish. Curr Biol 18: R23\u2013R24.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR3\">\r\n
+        \                   <journal_title>J Hered</journal_title>\r\n                    <author>R
+        Borowsky</author>\r\n                    <volume>93</volume>\r\n                    <first_page>19</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi>10.1093/jhered/93.1.19</doi>\r\n
+        \                   <unstructured_citation>Borowsky R, Wilkens H . (2002).
+        Mapping a cave fish genome: Polygenic systems and regressive evolution. J
+        Hered 93: 19\u201321.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR4\">\r\n                    <journal_title>BMC
+        Evol Biol</journal_title>\r\n                    <author>M Bradic</author>\r\n
+        \                   <volume>12</volume>\r\n                    <first_page>9</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <doi>10.1186/1471-2148-12-9</doi>\r\n
+        \                   <unstructured_citation>Bradic M, Beerli P, Garc\xEDa-de
+        Le\xF3n FJ, Esquivel-Bobadilla S, Borowsky R . (2012). Gene flow and population
+        structure in the Mexican blind cavefish complex (Astyanax mexicanus). BMC
+        Evol Biol 12: 9.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR5\">\r\n                    <journal_title>J
+        Mammal</journal_title>\r\n                    <author>DH Brown</author>\r\n
+        \                   <volume>37</volume>\r\n                    <first_page>311</first_page>\r\n
+        \                   <cYear>1956</cYear>\r\n                    <doi>10.2307/1376730</doi>\r\n
+        \                   <unstructured_citation>Brown DH, Norris KS . (1956). Observations
+        of captive and wild cetaceans. J Mammal 37: 311\u2013326.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR6\">\r\n
+        \                   <journal_title>Zoo Biol</journal_title>\r\n                    <author>S
+        Clark</author>\r\n                    <volume>21</volume>\r\n                    <first_page>519</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi>10.1002/zoo.10068</doi>\r\n
+        \                   <unstructured_citation>Clark S . (2002). First report
+        of albinism in the white-spotted bamboo shark, Chiloscyllium plagiosum (Orectolobiformes:
+        Hemiscyllidae), with a review of reported color aberrations in elasmobranchs.
+        Zoo Biol 21: 519\u2013524.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR7\">\r\n                    <journal_title>Science</journal_title>\r\n
+        \                   <author>PF Colosimo</author>\r\n                    <volume>307</volume>\r\n
+        \                   <first_page>1928</first_page>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi>10.1126/science.1107239</doi>\r\n                    <unstructured_citation>Colosimo
+        PF, Hosemann KE, Balabhadra S, Villarreal G Jr, Dickson M, Grimwood J et al.
+        (2005). Widespread parallel evolution in sticklebacks by repeated fixation
+        of Ectodysplasin alleles. Science 307: 1928\u20131933.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR8\">\r\n
+        \                   <author>DC Culver</author>\r\n                    <cYear>1995</cYear>\r\n
+        \                   <volume_title>Adaptation and Natural Selection in Caves:
+        The Evolution of Gammarus minus</volume_title>\r\n                    <doi>10.4159/harvard.9780674419070</doi>\r\n
+        \                   <unstructured_citation>Culver DC, Kane TC, Fong DW . (1995)
+        Adaptation and Natural Selection in Caves: The Evolution of Gammarus minus.
+        Harvard University Press: Cambridge, MA, USA.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR9\">\r\n
+        \                   <author>DC Culver</author>\r\n                    <first_page>381</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <volume_title>Subterranean
+        Ecosystems</volume_title>\r\n                    <unstructured_citation>Culver
+        DC, Wilkens H . (2000). Critical review of the relevant theories of the evolution
+        of subterranean animals. In: Wilkens H, Culver DC, Humphreys WF, (eds). Subterranean
+        Ecosystems. Elsevier: Amsterdam, the Netherlands. pp 381\u2013398.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR10\">\r\n
+        \                   <journal_title>Mol Biol Evol</journal_title>\r\n                    <author>TE
+        Dowling</author>\r\n                    <volume>19</volume>\r\n                    <first_page>446</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi>10.1093/oxfordjournals.molbev.a004100</doi>\r\n
+        \                   <unstructured_citation>Dowling TE, Martasian DP, Jeffery
+        WR . (2002). Evidence for multiple genetic forms with similar eyeless phenotypes
+        in the blind cavefish, Astyanax mexicanus. Mol Biol Evol 19: 446\u2013455.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR11\">\r\n
+        \                   <journal_title>Ann Rev Ecol Syst</journal_title>\r\n                    <author>DW
+        Fong</author>\r\n                    <volume>26</volume>\r\n                    <first_page>249</first_page>\r\n
+        \                   <cYear>1995</cYear>\r\n                    <doi>10.1146/annurev.es.26.110195.001341</doi>\r\n
+        \                   <unstructured_citation>Fong DW, Kane TC, Culver DC . (1995).
+        Vestigialization and loss of nonfunctional characters. Ann Rev Ecol Syst 26:
+        249\u2013268.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR12\">\r\n                    <journal_title>Zoo
+        Biol</journal_title>\r\n                    <author>R Frankham</author>\r\n
+        \                   <volume>5</volume>\r\n                    <first_page>127</first_page>\r\n
+        \                   <cYear>1986</cYear>\r\n                    <doi>10.1002/zoo.1430050207</doi>\r\n
+        \                   <unstructured_citation>Frankham R, Hemmer H, Ryder OA,
+        Cothran EG, Soul\xE9 ME, Murray ND et al. (1986). Selection in captive populations.
+        Zoo Biol 5: 127\u2013138.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR13\">\r\n                    <journal_title>BMC
+        Evol Biol</journal_title>\r\n                    <author>JB Gross</author>\r\n
+        \                   <volume>12</volume>\r\n                    <first_page>105</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <doi>10.1186/1471-2148-12-105</doi>\r\n
+        \                   <unstructured_citation>Gross JB . (2012). The complex
+        origin of Astyanax cavefish. BMC Evol Biol 12: 105.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR14\">\r\n
+        \                   <journal_title>PLoS Genet</journal_title>\r\n                    <author>JB
+        Gross</author>\r\n                    <volume>5</volume>\r\n                    <first_page>e1000326</first_page>\r\n
+        \                   <cYear>2009</cYear>\r\n                    <doi>10.1371/journal.pgen.1000326</doi>\r\n
+        \                   <unstructured_citation>Gross JB, Borowsky R, Tabin CJ
+        . (2009). A novel role for Mc1r in the parallel evolution of depigmentation
+        in independent populations of the cavefish Astyanax mexicanus. PLoS Genet
+        5: e1000326.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR15\">\r\n                    <journal_title>Mol
+        Phylogenet Evol</journal_title>\r\n                    <author>B Hausdorf</author>\r\n
+        \                   <volume>60</volume>\r\n                    <first_page>89</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <doi>10.1016/j.ympev.2011.03.009</doi>\r\n
+        \                   <unstructured_citation>Hausdorf B, Wilkens H, Strecker
+        U . (2011). Population genetic patterns revealed by microsatellite data challenge
+        the mitochondrial DNA based taxonomy of Astyanax in Mexico (Characidae, Teleostei).
+        Mol Phylogenet Evol 60: 89\u201397.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR16\">\r\n                    <journal_title>Occas
+        Papers Mus Zool, Univ Michigan</journal_title>\r\n                    <author>CL
+        Hubbs</author>\r\n                    <volume>342</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1936</cYear>\r\n                    <unstructured_citation>Hubbs
+        CL, Innes WT . (1936). The first known blind fish of the family Characidae:
+        A new genus from Mexico. Occas Papers Mus Zool, Univ Michigan 342: 1\u20137.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR17\">\r\n
+        \                   <journal_title>Dev Biol</journal_title>\r\n                    <author>WR
+        Jeffery</author>\r\n                    <volume>231</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>2001</cYear>\r\n                    <doi>10.1006/dbio.2000.0121</doi>\r\n
+        \                   <unstructured_citation>Jeffery WR . (2001). Cavefish as
+        a model system in evolutionary developmental biology. Dev Biol 231: 1\u201312.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR18\">\r\n
+        \                   <journal_title>J Hered</journal_title>\r\n                    <author>WR
+        Jeffery</author>\r\n                    <volume>96</volume>\r\n                    <first_page>185</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <doi>10.1093/jhered/esi028</doi>\r\n
+        \                   <unstructured_citation>Jeffery WR . (2005). Adaptive evolution
+        of eye degeneration in the Mexican blind cavefish. J Hered 96: 185\u2013196.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR19\">\r\n
+        \                   <journal_title>Annu Rev Genet</journal_title>\r\n                    <author>WR
+        Jeffery</author>\r\n                    <volume>43</volume>\r\n                    <first_page>25</first_page>\r\n
+        \                   <cYear>2009</cYear>\r\n                    <doi>10.1146/annurev-genet-102108-134216</doi>\r\n
+        \                   <unstructured_citation>Jeffery WR . (2009). Regressive
+        evolution in Astyanax cavefish. Annu Rev Genet 43: 25\u201347.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR20\">\r\n
+        \                   <journal_title>Zoo Biol</journal_title>\r\n                    <author>L
+        Laikre</author>\r\n                    <volume>18</volume>\r\n                    <first_page>81</first_page>\r\n
+        \                   <cYear>1999</cYear>\r\n                    <doi>10.1002/(SICI)1098-2361(1999)18:2&lt;81::AID-ZOO1&gt;3.0.CO;2-2</doi>\r\n
+        \                   <unstructured_citation>Laikre L . (1999). Hereditary defects
+        and conservation genetic management of captive populations. Zoo Biol 18: 81\u201399.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR21\">\r\n
+        \                   <journal_title>Genomics</journal_title>\r\n                    <author>ST
+        Lee</author>\r\n                    <volume>26</volume>\r\n                    <first_page>354</first_page>\r\n
+        \                   <cYear>1995</cYear>\r\n                    <doi>10.1016/0888-7543(95)80220-G</doi>\r\n
+        \                   <unstructured_citation>Lee ST, Nicholls RD, Jong MT, Fukai
+        K, Spritz RA . (1995). Organization and sequence of the human P gene and identification
+        of a new family of transport proteins. Genomics 26: 354\u2013363.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR22\">\r\n
+        \                   <journal_title>Biol Conserv</journal_title>\r\n                    <author>ME
+        McPhee</author>\r\n                    <volume>115</volume>\r\n                    <first_page>71</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <doi>10.1016/S0006-3207(03)00095-8</doi>\r\n
+        \                   <unstructured_citation>McPhee ME . (2004). Generations
+        in captivity increases behavioral variance: Considerations for captive breeding
+        and reintroduction programs. Biol Conserv 115: 71\u201377.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR23\">\r\n
+        \                   <author>RW Mitchell</author>\r\n                    <cYear>1977</cYear>\r\n
+        \                   <volume_title>Mexican Eyeless Characin Fishes, Genus Astyanax:
+        Environment, Distribution, and Evolution</volume_title>\r\n                    <unstructured_citation>Mitchell
+        RW, Russell WH, Elliott WR . (1977) Mexican Eyeless Characin Fishes, Genus
+        Astyanax: Environment, Distribution, and Evolution. Texas Tech Press: Lubbock,
+        TX, USA.</unstructured_citation>\r\n                  </citation>\r\n                  <citation
+        key=\"BFhdy201326_CR24\">\r\n                    <journal_title>BMC Evol Biol</journal_title>\r\n
+        \                   <author>CP Ornelas-Garc\xEDa</author>\r\n                    <volume>8</volume>\r\n
+        \                   <first_page>340</first_page>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <doi>10.1186/1471-2148-8-340</doi>\r\n                    <unstructured_citation>Ornelas-Garc\xEDa
+        CP, Dom\xEDnguez-Dom\xEDnguez O, Doadrio I . (2008). Evolutionary history
+        of the fish genus Astyanax Baird &amp; Girard (1854) (Actinopterygii, Characidae)
+        in Mesoamerica reveals multiple morphological homoplasies. BMC Evol Biol 8:
+        340.</unstructured_citation>\r\n                  </citation>\r\n                  <citation
+        key=\"BFhdy201326_CR25\">\r\n                    <journal_title>Trends Ecol
+        Evol</journal_title>\r\n                    <author>F Pelletier</author>\r\n
+        \                   <volume>24</volume>\r\n                    <first_page>263</first_page>\r\n
+        \                   <cYear>2009</cYear>\r\n                    <doi>10.1016/j.tree.2008.11.013</doi>\r\n
+        \                   <unstructured_citation>Pelletier F, R\xE9ale D, Watters
+        J, Boakes EH, Garant D . (2009). Value of captive populations for quantitative
+        genetics research. Trends Ecol Evol 24: 263\u2013270.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR26\">\r\n
+        \                   <journal_title>J Zool Syst Evol Res</journal_title>\r\n
+        \                   <author>VN Peters</author>\r\n                    <volume>13</volume>\r\n
+        \                   <first_page>110</first_page>\r\n                    <cYear>1975</cYear>\r\n
+        \                   <doi>10.1111/j.1439-0469.1975.tb00504.x</doi>\r\n                    <unstructured_citation>Peters
+        VN, Scholl A, Wilkens H . (1975). Der Micos-Fisch, H\xF6hlenfisch in statu
+        nascendi oder Bastard? Ein Beitrag zur Evolution der H\xF6hlentiere. J Zool
+        Syst Evol Res 13: 110\u2013124.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR27\">\r\n                    <journal_title>Acta
+        Carsologica</journal_title>\r\n                    <author>ML Porter</author>\r\n
+        \                   <volume>36</volume>\r\n                    <first_page>173</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi>10.3986/ac.v36i1.219</doi>\r\n
+        \                   <unstructured_citation>Porter ML, Dittmar K, P\xE9rez-Losada
+        M . (2007). How long does evolution of the troglomorphic form take? Estimating
+        divergence times in Astyanax mexicanus. Acta Carsologica 36: 173\u2013182.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR28\">\r\n
+        \                   <journal_title>Curr Biol</journal_title>\r\n                    <author>M
+        Protas</author>\r\n                    <volume>17</volume>\r\n                    <first_page>452</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi>10.1016/j.cub.2007.01.051</doi>\r\n
+        \                   <unstructured_citation>Protas M, Conrad M, Gross JB, Tabin
+        C, Borowsky R . (2007). Regressive evolution in the Mexican cave tetra, Astyanax
+        mexicanus. Curr Biol 17: 452\u2013454.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR29\">\r\n                    <journal_title>Nat
+        Genet</journal_title>\r\n                    <author>ME Protas</author>\r\n
+        \                   <volume>38</volume>\r\n                    <first_page>107</first_page>\r\n
+        \                   <cYear>2006</cYear>\r\n                    <doi>10.1038/ng1700</doi>\r\n
+        \                   <unstructured_citation>Protas ME, Hersey C, Kochanek D,
+        Zhou Y, Wilkens H, Jeffery WR et al. (2006). Genetic analysis of cavefish
+        reveals molecular convergence in the evolution of albinism. Nat Genet 38:
+        107\u2013111.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR30\">\r\n                    <journal_title>Experientia</journal_title>\r\n
+        \                   <author>P \u015Eado\u011Flu</author>\r\n                    <volume>13</volume>\r\n
+        \                   <first_page>394</first_page>\r\n                    <cYear>1955</cYear>\r\n
+        \                   <doi>10.1007/BF02161111</doi>\r\n                    <unstructured_citation>\u015Eado\u011Flu
+        P . (1955). A Mendelian gene for albinism in natural cave fish. Experientia
+        13: 394\u2013395.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR31\">\r\n                    <journal_title>Verh
+        Dtsch Zool Ges Graz</journal_title>\r\n                    <author>P \u015Eado\u011Flu</author>\r\n
+        \                   <volume>1957</volume>\r\n                    <first_page>432</first_page>\r\n
+        \                   <cYear>1957</cYear>\r\n                    <unstructured_citation>\u015Eado\u011Flu
+        P . (1957). Mendelian inheritance in the hybrids between the Mexican blind
+        cave fishes and their overground ancestor. Verh Dtsch Zool Ges Graz 1957:
+        432\u2013439.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR32\">\r\n                    <journal_title>J
+        Hered</journal_title>\r\n                    <author>P \u015Eado\u011Flu</author>\r\n
+        \                   <volume>60</volume>\r\n                    <first_page>10</first_page>\r\n
+        \                   <cYear>1969</cYear>\r\n                    <doi>10.1093/oxfordjournals.jhered.a107917</doi>\r\n
+        \                   <unstructured_citation>\u015Eado\u011Flu P, McKee A .
+        (1969). A second gene that affects eye and body color in Mexican blind cave
+        fish. J Hered 60: 10\u201314.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR33\">\r\n                    <journal_title>Zoologica</journal_title>\r\n
+        \                   <author>SR Schlagel</author>\r\n                    <volume>32</volume>\r\n
+        \                   <first_page>17</first_page>\r\n                    <cYear>1947</cYear>\r\n
+        \                   <unstructured_citation>Schlagel SR, Breder CM . (1947).
+        A study of oxygen consumption of blind and eyed cave characins in light and
+        in darkness. Zoologica 32: 17\u201328.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR34\">\r\n                    <journal_title>Mol
+        Ecol</journal_title>\r\n                    <author>U Strecker</author>\r\n
+        \                   <volume>12</volume>\r\n                    <first_page>699</first_page>\r\n
+        \                   <cYear>2003</cYear>\r\n                    <doi>10.1046/j.1365-294X.2003.01753.x</doi>\r\n
+        \                   <unstructured_citation>Strecker U, Bernatchez L, Wilkens
+        H . (2003). Genetic divergence between cave and surface populations of Astyanax
+        in Mexico (Characidae, Teleostei). Mol Ecol 12: 699\u2013710.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR35\">\r\n
+        \                   <journal_title>Mol Phylogenet Evol</journal_title>\r\n
+        \                   <author>U Strecker</author>\r\n                    <volume>33</volume>\r\n
+        \                   <first_page>469</first_page>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <doi>10.1016/j.ympev.2004.07.001</doi>\r\n                    <unstructured_citation>Strecker
+        U, Faundez VH, Wilkens H . (2004). Phylogeography of surface and cave Astyanax
+        (Teleostei) from Central and North America based on cytochrome b sequence
+        data. Mol Phylogenet Evol 33: 469\u2013481.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR36\">\r\n                    <journal_title>Mol
+        Phylogenet Evol</journal_title>\r\n                    <author>U Strecker</author>\r\n
+        \                   <volume>62</volume>\r\n                    <first_page>62</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <doi>10.1016/j.ympev.2011.09.005</doi>\r\n
+        \                   <unstructured_citation>Strecker U, Hausdorf B, Wilkens
+        H . (2012). Parallel speciation in Astyanax cave fish (Teleostei) in Northern
+        Mexico. Mol Phylogenet Evol 62: 62\u201370.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR37\">\r\n                    <journal_title>Evolution</journal_title>\r\n
+        \                   <author>H Wilkens</author>\r\n                    <volume>25</volume>\r\n
+        \                   <first_page>530</first_page>\r\n                    <cYear>1971</cYear>\r\n
+        \                   <doi>10.2307/2407352</doi>\r\n                    <unstructured_citation>Wilkens
+        H . (1971). Genetic interpretation of regressive evolutionary processes: Studies
+        on hybrid eyes of two Astyanax populations (Characidae, Pisces). Evolution
+        25: 530\u2013544.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR38\">\r\n                    <author>H
+        Wilkens</author>\r\n                    <first_page>271</first_page>\r\n                    <cYear>1988</cYear>\r\n
+        \                   <volume_title>Evolutionary Biology</volume_title>\r\n
+        \                   <doi>10.1007/978-1-4613-1043-3_8</doi>\r\n                    <unstructured_citation>Wilkens
+        H . (1988). Evolution and genetics of epigean and cave Astyanax fasciatus
+        (Characidae, Pisces). Support for the neutral mutation theory. In: Hecht MK,
+        Wallace B, (eds). Evolutionary Biology Vol 23, Plenum Publishing Corporation:
+        New York, NY, USA. pp 271\u2013367.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR39\">\r\n                    <journal_title>Heredity</journal_title>\r\n
+        \                   <author>H Wilkens</author>\r\n                    <volume>105</volume>\r\n
+        \                   <first_page>413</first_page>\r\n                    <cYear>2010</cYear>\r\n
+        \                   <doi>10.1038/hdy.2009.184</doi>\r\n                    <unstructured_citation>Wilkens
+        H . (2010). Genes, modules and the evolution of cave fish. Heredity 105: 413\u2013422.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"BFhdy201326_CR40\">\r\n
+        \                   <journal_title>Ann Sp\xE9l\xE9ol</journal_title>\r\n                    <author>H
+        Wilkens</author>\r\n                    <volume>27</volume>\r\n                    <first_page>263</first_page>\r\n
+        \                   <cYear>1972</cYear>\r\n                    <unstructured_citation>Wilkens
+        H, Burns RJ . (1972). A new Anoptichthys cave population. Ann Sp\xE9l\xE9ol
+        27: 263\u2013270.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"BFhdy201326_CR41\">\r\n                    <journal_title>Biol
+        J Linn Soc</journal_title>\r\n                    <author>H Wilkens</author>\r\n
+        \                   <volume>80</volume>\r\n                    <first_page>545</first_page>\r\n
+        \                   <cYear>2003</cYear>\r\n                    <doi>10.1111/j.1095-8312.2003.00230.x</doi>\r\n
+        \                   <unstructured_citation>Wilkens H, Strecker U . (2003).
+        Convergent evolution of the cavefish Astyanax (Characidae: Teleostei): Genetic
+        evidence from reduced eye-size and pigmentation. Biol J Linn Soc 80: 545\u2013554.</unstructured_citation>\r\n
+        \                 </citation>\r\n                </citation_list>\r\n              </journal_article>\r\n
+        \           </journal>\r\n          </crossref>\r\n        </doi_record>\r\n
+        \     </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:22 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1038
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1038\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dc0f2acef80d-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:22 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5F6H13xT4g5BqtgC45%2Bm6zTH3Hls3OPqkbaOtUShX6gNCdCFEP2okgjwir4RB6D40cHQLc1VIKvS9yoz4GXO%2FayVaWEPQ%2BrvVvVrZfCKXjS9AHCTSp7h2UVTGCbgaL9ZU9fsa08%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -1,0 +1,106 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.3934
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.3934\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644db7d88c5c824-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:07:59 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=hBOSvf1XrR8IR%2F4AwikurlD%2BhnhFsiwBXb7udMyUQQOGqUhxPxS7Jm91X0cOheImtDo6xclDsIPLrFwK%2BrXu9eJ%2FFr3h6KNhnB7YymLmUeidNQxeeRfu%2BHx%2BMXrVj0Kt5SMfP4g%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.3934/nhm.2009.4.249
+  response:
+    body:
+      string: '{"status":"ok","message-type":"work","message-version":"1.0.0","message":{"indexed":{"date-parts":[[2026,10,6]],"date-time":"2026-10-06T06:32:31Z","timestamp":1791268351557,"version":"4.1.0"},"reference-count":0,"publisher":"American
+        Institute of Mathematical Sciences (AIMS)","issue":"2","content-domain":{"domain":[],"crossmark-restriction":false},"short-container-title":[],"published-print":{"date-parts":[[2009]]},"DOI":"10.3934\/nhm.2009.4.249","type":"journal-article","created":{"date-parts":[[2009,6,4]],"date-time":"2009-06-04T11:05:51Z","timestamp":1244113551000},"page":"249-266","source":"Crossref","is-referenced-by-count":5,"title":["A
+        Hamiltonian perspective to the\nstabilization of systems of two conservation
+        laws"],"prefix":"10.3934","volume":"4","author":[{"given":"Val\u00e9rie","family":"Dos
+        Santos","sequence":"first","affiliation":[],"role":[{"vocabulary":"crossref","role":"author"}]},{"name":",LAGEP,
+        Universit\u00e9 de Lyon, Lyon, F-69003","sequence":"first","affiliation":[],"role":[{"vocabulary":"crossref","role":"author"}]},{"given":"Bernhard","family":"Maschke","sequence":"additional","affiliation":[],"role":[{"vocabulary":"crossref","role":"author"}]},{"given":"Yann","family":"Le
+        Gorrec","sequence":"additional","affiliation":[],"role":[{"vocabulary":"crossref","role":"author"}]},{"name":",FEMTO-ST\/AS2M,
+        ENSMM Besan\u00b8con, 24 rue Alain Savary, 25 000 Besanon","sequence":"additional","affiliation":[],"role":[{"vocabulary":"crossref","role":"author"}]}],"member":"2321","container-title":["Networks
+        &amp; Heterogeneous Media"],"original-title":[],"language":"en","link":[{"URL":"https:\/\/www.aimsciences.org\/article\/exportPdf?id=bbb0cb07-6043-46cb-a9fd-d29359dc76af","content-type":"unspecified","content-version":"vor","intended-application":"similarity-checking"}],"deposited":{"date-parts":[[2022,4,6]],"date-time":"2022-04-06T07:50:58Z","timestamp":1649231458000},"score":1,"resource":{"primary":{"URL":"http:\/\/aimsciences.org\/\/article\/doi\/10.3934\/nhm.2009.4.249"}},"subtitle":[],"short-title":[],"issued":{"date-parts":[[2009]]},"references-count":0,"journal-issue":{"issue":"2","published-print":{"date-parts":[[2009]]}},"URL":"https:\/\/doi.org\/10.3934\/nhm.2009.4.249","relation":{},"ISSN":["1556-181X"],"issn-type":[{"value":"1556-181X","type":"print"}],"subject":[],"published":{"date-parts":[[2009]]}}}'
+    headers:
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json
+      Date:
+      - Thu, 03 Dec 2026 19:07:59 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+version: 1

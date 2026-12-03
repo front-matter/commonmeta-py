@@ -1,0 +1,191 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1186
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1186\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dd2e2915cb32-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:09:08 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=MQfxygqQLQ8kZSnuJ448jSDOI%2BT4uG8HdWUH8WKGYBE%2FmKQ8Akv%2BQbX1dhJjm178BRhlZWKsSn3p4UdcQO5RGH9If3igMnQIaqy8Ny4bfhSX4H8yg2ikrTMNJIC%2ByuHcWKlm%2FGE%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1186/s13742-015-0103-4
+  response:
+    body:
+      string: '{"status":"ok","message-type":"work","message-version":"1.0.0","message":{"indexed":{"date-parts":[[2026,1,15]],"date-time":"2026-01-15T07:46:00Z","timestamp":1768463160276,"version":"3.49.0"},"reference-count":31,"publisher":"Oxford
+        University Press (OUP)","issue":"1","license":[{"start":{"date-parts":[[2017,1,11]],"date-time":"2017-01-11T00:00:00Z","timestamp":1484092800000},"content-version":"vor","delay-in-days":407,"URL":"http:\/\/creativecommons.org\/licenses\/by\/4.0"},{"start":{"date-parts":[[2015,12,1]],"date-time":"2015-12-01T00:00:00Z","timestamp":1448928000000},"content-version":"unspecified","delay-in-days":0,"URL":"http:\/\/www.springer.com\/tdm"}],"content-domain":{"domain":["link.springer.com"],"crossmark-restriction":false},"short-container-title":[],"published-print":{"date-parts":[[2015,12,1]]},"abstract":"<jats:title>Abstract<\/jats:title>\n               <jats:sec>\n                  <jats:title>Background<\/jats:title>\n                  <jats:p>Comprehensive
+        recognition of genomic variation in one individual is important for understanding
+        disease and developing personalized medication and treatment. Many tools based
+        on DNA re-sequencing exist for identification of single nucleotide polymorphisms,
+        small insertions and deletions (indels) as well as large deletions. However,
+        these approaches consistently display a substantial bias against the recovery
+        of complex structural variants and novel sequence in individual genomes and
+        do not provide interpretation information such as the annotation of ancestral
+        state and formation mechanism.<\/jats:p>\n               <\/jats:sec>\n               <jats:sec>\n                  <jats:title>Findings<\/jats:title>\n                  <jats:p>We
+        present a novel approach implemented in a single software package, AsmVar,
+        to discover, genotype and characterize different forms of structural variation
+        and novel sequence from population-scale de novo genome assemblies up to nucleotide
+        resolution. Application of AsmVar to several human de novo genome assemblies
+        captures a wide spectrum of structural variants and novel sequences present
+        in the human population in high sensitivity and specificity.<\/jats:p>\n               <\/jats:sec>\n               <jats:sec>\n                  <jats:title>Conclusions<\/jats:title>\n                  <jats:p>Our
+        method provides a direct solution for investigating structural variants and
+        novel sequences from de novo genome assemblies, facilitating the construction
+        of population-scale pan-genomes. Our study also highlights the usefulness
+        of the de novo assembly strategy for definition of genome structure.<\/jats:p>\n               <\/jats:sec>","DOI":"10.1186\/s13742-015-0103-4","type":"journal-article","created":{"date-parts":[[2015,12,24]],"date-time":"2015-12-24T09:26:40Z","timestamp":1450949200000},"update-policy":"https:\/\/doi.org\/10.1007\/springer_crossmark_policy","source":"Crossref","is-referenced-by-count":25,"title":["Discovery,
+        genotyping and characterization of structural variation and novel sequence
+        at single nucleotide resolution from <i>de novo<\/i> genome assemblies on
+        a population scale"],"prefix":"10.1093","volume":"4","author":[{"given":"Siyang","family":"Liu","sequence":"first","affiliation":[{"name":"1BGI-Europe,
+        Ole Maal\u00f8es Vej 3, DK-2200 Copenhagen N, Denmark"},{"name":"2Department
+        of Biology, University of Copenhagen, Ole Maal\u00f8es Vej 5, DK-2200 Copenhagen
+        N, Denmark"}],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Shujia","family":"Huang","sequence":"additional","affiliation":[{"name":"1BGI-Europe,
+        Ole Maal\u00f8es Vej 3, DK-2200 Copenhagen N, Denmark"},{"name":"3School of
+        Bioscience and Bioengineering, South China University of Technology, Guangzhou
+        510006, China"}],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Junhua","family":"Rao","sequence":"additional","affiliation":[{"name":"1BGI-Europe,
+        Ole Maal\u00f8es Vej 3, DK-2200 Copenhagen N, Denmark"}],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Weijian","family":"Ye","sequence":"additional","affiliation":[{"name":"2Department
+        of Biology, University of Copenhagen, Ole Maal\u00f8es Vej 5, DK-2200 Copenhagen
+        N, Denmark"}],"role":[{"role":"author","vocabulary":"crossref"}]},{"name":"The
+        Genome Denmark Consortium","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Anders","family":"Krogh","sequence":"additional","affiliation":[{"name":"2Department
+        of Biology, University of Copenhagen, Ole Maal\u00f8es Vej 5, DK-2200 Copenhagen
+        N, Denmark"}],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Jun","family":"Wang","sequence":"additional","affiliation":[{"name":"1BGI-Europe,
+        Ole Maal\u00f8es Vej 3, DK-2200 Copenhagen N, Denmark"},{"name":"2Department
+        of Biology, University of Copenhagen, Ole Maal\u00f8es Vej 5, DK-2200 Copenhagen
+        N, Denmark"}],"role":[{"role":"author","vocabulary":"crossref"}]}],"member":"286","published-online":{"date-parts":[[2015,12,24]]},"reference":[{"key":"2024111712174516700_CR1","doi-asserted-by":"crossref","first-page":"53","DOI":"10.1038\/nature07517","article-title":"Accurate
+        whole human genome sequencing using reversible terminator chemistry","volume":"456","author":"Bentley","year":"2008","journal-title":"Nature"},{"key":"2024111712174516700_CR2","doi-asserted-by":"crossref","first-page":"491","DOI":"10.1038\/ng.806","article-title":"A
+        framework for variation discovery and genotyping using next-generation DNA
+        sequencing data","volume":"43","author":"DePristo","year":"2011","journal-title":"Nat
+        Genet"},{"key":"2024111712174516700_CR3","doi-asserted-by":"crossref","first-page":"912","DOI":"10.1038\/ng.3036","article-title":"Integrating
+        mapping-, assembly- and haplotype-based approaches for calling variants in
+        clinical sequencing applications","volume":"46","author":"Rimmer","year":"2014","journal-title":"Nat
+        Genet"},{"key":"2024111712174516700_CR4","doi-asserted-by":"crossref","first-page":"56","DOI":"10.1038\/nature11632","article-title":"An
+        integrated map of genetic variation from 1,092 human genomes","volume":"491","author":"1000
+        Genomes Project Consortium","year":"2012","journal-title":"Nature"},{"key":"2024111712174516700_CR5","doi-asserted-by":"crossref","first-page":"59","DOI":"10.1038\/nature09708","article-title":"Mapping
+        copy number variation by population-scale genome sequencing","volume":"470","author":"Mills","year":"2011","journal-title":"Nature"},{"key":"2024111712174516700_CR6","doi-asserted-by":"crossref","first-page":"269","DOI":"10.1038\/ng.768","article-title":"Discovery
+        and genotyping of genome structural polymorphism by sequencing on a population
+        scale","volume":"43","author":"Handsaker","year":"2011","journal-title":"Nat
+        Genet"},{"key":"2024111712174516700_CR7","doi-asserted-by":"crossref","first-page":"2843","DOI":"10.1093\/bioinformatics\/btu356","article-title":"Toward
+        better understanding of artifacts in variant calling from high-coverage samples","volume":"30","author":"Li","year":"2014","journal-title":"Bioinformatics"},{"key":"2024111712174516700_CR8","doi-asserted-by":"crossref","first-page":"437","DOI":"10.1146\/annurev-med-100708-204735","article-title":"Structural
+        variation in the human genome and its role in disease","volume":"61","author":"Stankiewicz","year":"2010","journal-title":"Annu
+        Rev Med"},{"key":"2024111712174516700_CR9","doi-asserted-by":"crossref","first-page":"1","DOI":"10.1371\/journal.pgen.1003301","article-title":"Deleterious
+        Alleles in the Human Genome Are on Average Younger Than Neutral Alleles of
+        the Same Frequency","volume":"9","author":"Kiezun","year":"2013","journal-title":"PLoS
+        Genet"},{"key":"2024111712174516700_CR10","doi-asserted-by":"crossref","first-page":"919","DOI":"10.1016\/j.cell.2013.04.010","article-title":"Diverse
+        mechanisms of somatic structural variations in human cancer genomes","volume":"153","author":"Yang","year":"2013","journal-title":"Cell"},{"key":"2024111712174516700_CR11","doi-asserted-by":"crossref","first-page":"61","DOI":"10.1038\/nmeth.1527","article-title":"Limitations
+        of next-generation genome sequence assembly","volume":"8","author":"Alkan","year":"2011","journal-title":"Nat
+        Methods."},{"key":"2024111712174516700_CR12","doi-asserted-by":"crossref","first-page":"723","DOI":"10.1038\/nbt.1904","article-title":"Structural
+        variation in two human genomes mapped at single-nucleotide resolution by whole
+        genome de novo assembly","volume":"29","author":"Li","year":"2011","journal-title":"Nat
+        Biotechnol"},{"key":"2024111712174516700_CR13","first-page":"57","article-title":"Building
+        the sequence map of the human pan-genome","volume-title":"Nat Biotechnol.","author":"Li","year":"2010"},{"key":"2024111712174516700_CR14","doi-asserted-by":"crossref","first-page":"5969","DOI":"10.1038\/ncomms6969","article-title":"Novel
+        variation and de novo mutation rates in population-wide de novo assembled
+        Danish trios","volume":"6","author":"Besenbacher","year":"2015","journal-title":"Nat
+        Commun"},{"key":"2024111712174516700_CR15","doi-asserted-by":"crossref","first-page":"551","DOI":"10.1038\/nrg2593","article-title":"Mechanisms
+        of change in gene copy number","volume":"10","author":"Hastings","year":"2010","journal-title":"Nat
+        Rev Genet"},{"key":"2024111712174516700_CR16","doi-asserted-by":"crossref","first-page":"487","DOI":"10.1101\/gr.113985.110","article-title":"Adaptive
+        seeds tame genomic sequence comparison","volume":"21","author":"Kie\u0142basa","year":"2011","journal-title":"Genome
+        Res"},{"key":"2024111712174516700_CR17","first-page":"595","article-title":"AGE:
+        defining breakpoints of genomic structural variants at single-nucleotide resolution,
+        through optimal alignments with gap excision","volume-title":"Bioinformatics.","author":"Abyzov","year":"2011"},{"key":"2024111712174516700_CR18","doi-asserted-by":"crossref","first-page":"246","DOI":"10.1038\/nbt.2835","article-title":"Integrating
+        human sequence data sets provides a resource of benchmark SNP and indel genotype
+        calls","volume":"32","author":"Zook","year":"2014","journal-title":"Nat Biotechnol"},{"key":"2024111712174516700_CR19","doi-asserted-by":"crossref","first-page":"47","DOI":"10.1038\/nbt.1600","article-title":"Nucleotide-resolution
+        analysis of structural variants using BreakSeq and a breakpoint library","volume":"28","author":"Lam","year":"2010","journal-title":"Nat
+        Biotechnol"},{"key":"2024111712174516700_CR20","doi-asserted-by":"crossref","first-page":"749","DOI":"10.1101\/gr.148718.112","article-title":"The
+        origin, evolution, and functional impact of short insertion-deletion variants
+        identified in 179 human genomes","volume":"23","author":"Montgomery","year":"2013","journal-title":"Genome
+        Res"},{"key":"2024111712174516700_CR21","doi-asserted-by":"crossref","first-page":"462","DOI":"10.1159\/000084979","article-title":"Repbase
+        Update, a database of eukaryotic repetitive elements","volume":"110","author":"Jurka","year":"2005","journal-title":"Cytogenet
+        Genome Res"},{"issue":"Web Server","key":"2024111712174516700_CR22","doi-asserted-by":"crossref","first-page":"W20","DOI":"10.1093\/nar\/gkh435","article-title":"BLAST:
+        at the core of a powerful and diverse set of sequence analysis tools","volume":"32","author":"McGinnis","year":"2004","journal-title":"Nucleic
+        Acids Res"},{"key":"2024111712174516700_CR23","doi-asserted-by":"crossref","first-page":"2156","DOI":"10.1093\/bioinformatics\/btr330","article-title":"The
+        variant call format and VCFtools","volume":"27","author":"Danecek","year":"2011","journal-title":"Bioinformatics"},{"issue":"10","key":"2024111712174516700_CR24","doi-asserted-by":"crossref","first-page":"e254","DOI":"10.1371\/journal.pbio.0050254","article-title":"The
+        Diploid Genome Sequence of an Individual Human","volume":"5","author":"Levy","year":"2007","journal-title":"PLoS
+        Biol"},{"key":"2024111712174516700_CR25","doi-asserted-by":"crossref","first-page":"7","DOI":"10.1186\/s13742-015-0047-8","article-title":"Secondgeneration
+        PLINK: rising to the challenge of larger and richer datasets","volume":"4","author":"Chang","year":"2015","journal-title":"Gigascience"},{"key":"2024111712174516700_CR26","unstructured":"Huang
+        S, Krogh A, Liu S, Rao J, Schierup MHThe Genome Denmark Consortiumet al AsmVar:
+        tools and exemplar data, GigaScience Database., 2015, 10.5524\/100173"},{"key":"2024111712174516700_CR27"},{"key":"2024111712174516700_CR28","article-title":"[hgdownload.cse.ucsc.edu\/goldenPath\/rheMac3\/bigZips\/],
+        The assembly sequence for rheMac3"},{"key":"2024111712174516700_CR29","article-title":"[hgdownload.cse.ucsc.edu\/goldenPath\/ponAbe2\/bigZips],
+        The assembly sequence for ponAbe2"},{"key":"2024111712174516700_CR30","article-title":"[hgdownload.cse.ucsc.edu\/goldenPath\/panTro4\/bigZips],
+        The assembly sequence for panTro4"},{"key":"2024111712174516700_CR31","article-title":"[hgdownload.cse.ucsc.edu\/goldenPath\/gorGor3\/bigZips],
+        The assembly sequence for gorGor3"}],"container-title":["Gigascience"],"original-title":[],"language":"en","link":[{"URL":"http:\/\/link.springer.com\/content\/pdf\/10.1186\/s13742-015-0103-4.pdf","content-type":"application\/pdf","content-version":"vor","intended-application":"text-mining"},{"URL":"http:\/\/link.springer.com\/article\/10.1186\/s13742-015-0103-4\/fulltext.html","content-type":"text\/html","content-version":"vor","intended-application":"text-mining"},{"URL":"https:\/\/academic.oup.com\/gigascience\/article-pdf\/4\/1\/s13742-015-0103-4\/60713911\/gigascience_4_1_s13742-015-0103-4.pdf","content-type":"application\/pdf","content-version":"vor","intended-application":"syndication"},{"URL":"https:\/\/academic.oup.com\/gigascience\/article-pdf\/4\/1\/s13742-015-0103-4\/60713911\/gigascience_4_1_s13742-015-0103-4.pdf","content-type":"unspecified","content-version":"vor","intended-application":"similarity-checking"},{"URL":"http:\/\/link.springer.com\/content\/pdf\/10.1186\/s13742-015-0103-4.pdf","content-type":"application\/pdf","content-version":"vor","intended-application":"similarity-checking"}],"deposited":{"date-parts":[[2024,11,17]],"date-time":"2024-11-17T12:18:08Z","timestamp":1731845888000},"score":1,"resource":{"primary":{"URL":"https:\/\/academic.oup.com\/gigascience\/article\/doi\/10.1186\/s13742-015-0103-4\/2707526"}},"subtitle":[],"short-title":[],"issued":{"date-parts":[[2015,12,1]]},"references-count":31,"journal-issue":{"issue":"1","published-print":{"date-parts":[[2015,12,1]]}},"URL":"https:\/\/doi.org\/10.1186\/s13742-015-0103-4","relation":{},"ISSN":["2047-217X"],"issn-type":[{"value":"2047-217X","type":"electronic"}],"subject":[],"published-other":{"date-parts":[[2015,12]]},"published":{"date-parts":[[2015,12,1]]},"article-number":"s13742-015-0103-4"}}'
+    headers:
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json
+      Date:
+      - Thu, 03 Dec 2026 19:09:08 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+version: 1

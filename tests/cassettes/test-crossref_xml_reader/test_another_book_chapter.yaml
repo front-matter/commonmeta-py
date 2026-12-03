@@ -1,0 +1,448 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1007/978-3-319-75889-3_1/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"book_content\">10.1007/978-3-319-75889-3_1</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Springer Science
+        and Business Media LLC</crm-item>\r\n        <crm-item name=\"prefix-name\"
+        type=\"string\">Springer-Verlag</crm-item>\r\n        <crm-item name=\"member-id\"
+        type=\"number\">297</crm-item>\r\n        <crm-item name=\"citation-id\" type=\"number\">97878655</crm-item>\r\n
+        \       <crm-item name=\"book-id\" type=\"number\">3030015</crm-item>\r\n
+        \       <crm-item name=\"series-id\" type=\"number\">3030016</crm-item>\r\n
+        \       <crm-item name=\"deposit-timestamp\" type=\"number\">20180905073501450</crm-item>\r\n
+        \       <crm-item name=\"owner-prefix\" type=\"string\">10.1007</crm-item>\r\n
+        \       <crm-item name=\"last-update\" type=\"date\">2019-10-15T22:02:05Z</crm-item>\r\n
+        \       <crm-item name=\"created\" type=\"date\">2018-04-17T05:24:17Z</crm-item>\r\n
+        \       <crm-item name=\"citedby-count\" type=\"number\">3</crm-item>\r\n
+        \       <doi_record>\r\n          <crossref xmlns=\"http://www.crossref.org/xschema/1.1\"
+        xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n
+        \           <book book_type=\"other\">\r\n              <book_series_metadata>\r\n
+        \               <series_metadata>\r\n                  <titles>\r\n                    <title>SpringerBriefs
+        in Medical Earth Sciences</title>\r\n                  </titles>\r\n                  <issn
+        media_type=\"print\">2523-3610</issn>\r\n                  <issn media_type=\"electronic\">2523-3629</issn>\r\n
+        \               </series_metadata>\r\n                <contributors>\r\n                  <person_name
+        contributor_role=\"editor\" sequence=\"first\">\r\n                    <given_name>Yuri</given_name>\r\n
+        \                   <surname>Hosokawa</surname>\r\n                  </person_name>\r\n
+        \               </contributors>\r\n                <titles>\r\n                  <title>Human
+        Health and Physical Activity During Heat Exposure</title>\r\n                </titles>\r\n
+        \               <publication_date media_type=\"print\">\r\n                  <year>2018</year>\r\n
+        \               </publication_date>\r\n                <isbn media_type=\"print\">978-3-319-75888-6</isbn>\r\n
+        \               <isbn media_type=\"electronic\">978-3-319-75889-3</isbn>\r\n
+        \               <publisher>\r\n                  <publisher_name>Springer
+        International Publishing</publisher_name>\r\n                  <publisher_place>Cham</publisher_place>\r\n
+        \               </publisher>\r\n                <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                  <ai:license_ref>http://www.springer.com/tdm</ai:license_ref>\r\n
+        \               </ai:program>\r\n                <doi_data>\r\n                  <doi>10.1007/978-3-319-75889-3</doi>\r\n
+        \                 <resource>http://link.springer.com/10.1007/978-3-319-75889-3</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>http://link.springer.com/content/pdf/10.1007/978-3-319-75889-3</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                  <collection
+        property=\"text-mining\">\r\n                    <item>\r\n                      <resource
+        mime_type=\"application/pdf\">http://link.springer.com/content/pdf/10.1007/978-3-319-75889-3.pdf</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \             </book_series_metadata>\r\n              <content_item component_type=\"chapter\"
+        level_sequence_number=\"1\" publication_type=\"full_text\">\r\n                <contributors>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"first\">\r\n
+        \                   <given_name>Hunter M.</given_name>\r\n                    <surname>Jones</surname>\r\n
+        \                 </person_name>\r\n                </contributors>\r\n                <titles>\r\n
+        \                 <title>Climate Change and Increasing Risk of Extreme Heat</title>\r\n
+        \               </titles>\r\n                <component_number>Chapter 1</component_number>\r\n
+        \               <publication_date media_type=\"print\">\r\n                  <year>2018</year>\r\n
+        \               </publication_date>\r\n                <publication_date media_type=\"online\">\r\n
+        \                 <month>04</month>\r\n                  <day>18</day>\r\n
+        \                 <year>2018</year>\r\n                </publication_date>\r\n
+        \               <pages>\r\n                  <first_page>1</first_page>\r\n
+        \                 <last_page>13</last_page>\r\n                </pages>\r\n
+        \               <crossmark>\r\n                  <crossmark_version>1</crossmark_version>\r\n
+        \                 <crossmark_policy>10.1007/springer_crossmark_policy</crossmark_policy>\r\n
+        \                 <crossmark_domains>\r\n                    <crossmark_domain>\r\n
+        \                     <domain>link.springer.com</domain>\r\n                    </crossmark_domain>\r\n
+        \                 </crossmark_domains>\r\n                  <crossmark_domain_exclusive>false</crossmark_domain_exclusive>\r\n
+        \                 <custom_metadata>\r\n                    <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                      <ai:license_ref>http://www.springer.com/tdm</ai:license_ref>\r\n
+        \                   </ai:program>\r\n                  </custom_metadata>\r\n
+        \               </crossmark>\r\n                <doi_data>\r\n                  <doi>10.1007/978-3-319-75889-3_1</doi>\r\n
+        \                 <resource>http://link.springer.com/10.1007/978-3-319-75889-3_1</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>http://link.springer.com/content/pdf/10.1007/978-3-319-75889-3_1</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"1_CR1\">\r\n
+        \                   <unstructured_citation>Associated Press First heat, now
+        fog dogging Olympic event planning in Sochi (2014) The National [Internet].
+        2014 Feb 17; Available from: https://www.thenational.ae/sport/first-heat-now-fog-dogging-olympic-event-planning-in-sochi-1.280874</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR2\">\r\n
+        \                   <unstructured_citation>Styles R, Bhatia S (2016) Call
+        this the Summer Olympics? Torrential rain and high winds leave tennis delayed,
+        rowing canceled - and spectators drenched. Daily Mail [Internet]. Rio de Janeiro;
+        2016 Aug 10; Available from: http://www.dailymail.co.uk/news/article-3733434/It-s-washout-Olympics-battered-torrential-rain-high-winds-latest-misfortune-hit-Rio.html</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR3\">\r\n
+        \                   <unstructured_citation>Coonan C (2008) Beijing losing
+        battle against Olympic smog. The Independent [Internet]. Beijing; 2008 Jul
+        28; Available from: http://www.independent.co.uk/sport/olympics/beijing-losing-battle-against-olympic-smog-879421.html</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR4\">\r\n
+        \                   <unstructured_citation>Davey M. (2007) Death, Havoc and
+        Heat Mar Chicago Race. The New York Times [Internet]. Chicago, IL; 2007 Oct
+        8; Available from: http://www.nytimes.com/2007/10/08/us/08chicago.html</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR5\">\r\n
+        \                   <unstructured_citation>National Weather Service. Weather
+        Fatalities 2016 [Internet]. Natural Hazard Statistics. 2016 [cited 2017 Aug
+        22]. Available from: http://www.nws.noaa.gov/om/hazstats.shtml</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR6\">\r\n
+        \                   <journal_title>MMWR Surveill Summ</journal_title>\r\n
+        \                   <author>E Choudhary</author>\r\n                    <volume>63</volume>\r\n
+        \                   <issue>13</issue>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <unstructured_citation>Choudhary
+        E, Vaidyanathan A (2014) Heat stress illness hospitalizations \u2014 environmental
+        public health tracking program, 20 states, 2001\u20132010. MMWR Surveill Summ
+        63(13):1\u201310. Available from: https://www.cdc.gov/mmwr/pdf/ss/ss6313.pdf</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR7\">\r\n
+        \                   <journal_title>J Community Health</journal_title>\r\n
+        \                   <author>ED Fechter-Leggett</author>\r\n                    <volume>41</volume>\r\n
+        \                   <issue>1</issue>\r\n                    <first_page>57</first_page>\r\n
+        \                   <cYear>2016</cYear>\r\n                    <doi>10.1007/s10900-015-0064-7</doi>\r\n
+        \                   <unstructured_citation>Fechter-Leggett ED, Vaidyanathan
+        A, Choudhary E (2016) Heat stress illness emergency department visits in National
+        Environmental Public Health Tracking States, 2005\u20132010. J Community Health
+        41(1):57\u201369. Available from: http://link.springer.com/10.1007/s10900-015-0064-7</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR8\">\r\n
+        \                   <journal_title>Proc Natl Acad Sci</journal_title>\r\n
+        \                   <author>JL Schnell</author>\r\n                    <volume>114</volume>\r\n
+        \                   <issue>11</issue>\r\n                    <first_page>2854</first_page>\r\n
+        \                   <cYear>2017</cYear>\r\n                    <doi>10.1073/pnas.1614453114</doi>\r\n
+        \                   <unstructured_citation>Schnell JL, Prather MJ (2017) Co-occurrence
+        of extremes in surface ozone, particulate matter, and temperature over eastern
+        North America. Proc Natl Acad Sci 114(11):2854\u20132859. Available from:
+        http://www.pnas.org/lookup/doi/10.1073/pnas.1614453114</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR9\">\r\n
+        \                   <journal_title>Nat Geosci</journal_title>\r\n                    <author>DG
+        Miralles</author>\r\n                    <volume>7</volume>\r\n                    <issue>5</issue>\r\n
+        \                   <first_page>345</first_page>\r\n                    <cYear>2014</cYear>\r\n
+        \                   <doi>10.1038/ngeo2141</doi>\r\n                    <unstructured_citation>Miralles
+        DG, Teuling AJ, van Heerwaarden CC, Vil\xE0-Guerau de Arellano J (2014) Mega-heatwave
+        temperatures due to combined soil desiccation and atmospheric heat accumulation.
+        Nat Geosci 7(5):345\u2013349. Available from: http://www.nature.com/doifinder/10.1038/ngeo2141</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR10\">\r\n
+        \                   <journal_title>C R Biol</journal_title>\r\n                    <author>J-M
+        Robine</author>\r\n                    <volume>331</volume>\r\n                    <issue>2</issue>\r\n
+        \                   <first_page>171</first_page>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <doi>10.1016/j.crvi.2007.12.001</doi>\r\n                    <unstructured_citation>Robine
+        J-M, Cheung SLK, Le Roy S, Van Oyen H, Griffiths C, Michel J-P et al (2008)
+        Death toll exceeded 70,000 in Europe during the summer of 2003. C R Biol 331(2):171\u2013178.
+        Available from: http://linkinghub.elsevier.com/retrieve/pii/S1631069107003770</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR11\">\r\n
+        \                   <unstructured_citation>Gutterman S (2010) Heat, smoke
+        sent Russia deaths soaring in 2010: govt. Reuters [Internet]. Moscow; 2010
+        Oct 25; Available from: https://www.reuters.com/article/us-russia-heat-deaths-idUSTRE69O4LB20101025</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR12\">\r\n
+        \                   <doi provider=\"crossref\">10.7208/chicago/9780226276212.001.0001</doi>\r\n
+        \                   <unstructured_citation>Klinenberg E (2015) Heat wave:
+        a social autopsy of disaster in Chicago. University of Chicago Press, 328
+        p</unstructured_citation>\r\n                  </citation>\r\n                  <citation
+        key=\"1_CR13\">\r\n                    <unstructured_citation>Sullivan KD,
+        Auciello EP, Kremkau, Linda S, Adams, Christopher R, Feldt J, Franjevic M,
+        et al (1995) July 1995 Heat Wave Natural Disaster Survey Report</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR14\">\r\n
+        \                   <journal_title>Bull Am Meteorol Soc [Internet]</journal_title>\r\n
+        \                   <author>KE Kunkel</author>\r\n                    <volume>77</volume>\r\n
+        \                   <issue>7</issue>\r\n                    <first_page>1507</first_page>\r\n
+        \                   <cYear>1996</cYear>\r\n                    <doi>10.1175/1520-0477(1996)077&lt;1507:TJHWIT&gt;2.0.CO;2</doi>\r\n
+        \                   <unstructured_citation>Kunkel KE, Changnon SA, Reinke
+        BC, Arritt RW (1996) The July 1995 heat wave in the Midwest: a climatic perspective
+        and critical weather factors. Bull Am Meteorol Soc [Internet] 77(7):1507\u20131518.
+        Available from: http://journals.ametsoc.org/doi/abs/10.1175/1520-0477%281996%29077%3C1507%3ATJHWIT%3E2.0.CO%3B2</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR15\">\r\n
+        \                   <journal_title>Clim Res</journal_title>\r\n                    <author>D
+        Changnon</author>\r\n                    <volume>24</volume>\r\n                    <issue>3</issue>\r\n
+        \                   <first_page>243</first_page>\r\n                    <cYear>2003</cYear>\r\n
+        \                   <doi>10.3354/cr024243</doi>\r\n                    <unstructured_citation>Changnon
+        D, Sandstrom M, Schaffer C (2003) Relating changes in agricultural practices
+        to increasing dew points in extreme Chicago heat waves. Clim Res 24(3):243\u2013254</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR16\">\r\n
+        \                   <author>JM Melillo</author>\r\n                    <cYear>2014</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.7930/J0Z31WJ2</doi>\r\n
+        \                   <volume_title>Climate change impacts in the United States:
+        the third National Climate Assessment</volume_title>\r\n                    <unstructured_citation>Melillo
+        JM, Richmond TT, Yohe G (2014) Climate change impacts in the United States:
+        the third National Climate Assessment. Government Printing Office, Third National
+        Climate Assessment. U.S</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"1_CR17\">\r\n                    <journal_title>Science
+        (80- )</journal_title>\r\n                    <author>GA Meehl</author>\r\n
+        \                   <volume>305</volume>\r\n                    <issue>5686</issue>\r\n
+        \                   <first_page>994</first_page>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <doi>10.1126/science.1098704</doi>\r\n                    <unstructured_citation>Meehl
+        GA, Tebaldi C (2004) More intense, more frequent, and longer lasting heat
+        waves in the 21st century. Science (80- ) 305(5686):994\u2013997. Available
+        from: http://www.sciencemag.org/cgi/doi/10.1126/science.1098704</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR18\">\r\n
+        \                   <journal_title>Int J Environ Res Public Health</journal_title>\r\n
+        \                   <author>D Lowe</author>\r\n                    <volume>8</volume>\r\n
+        \                   <issue>12</issue>\r\n                    <first_page>4623</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <doi>10.3390/ijerph8124623</doi>\r\n
+        \                   <unstructured_citation>Lowe D, Ebi KL, Forsberg B (2011)
+        Heatwave early warning systems and adaptation advice to reduce human health
+        consequences of heatwaves. Int J Environ Res Public Health 8(12):4623\u20134648.
+        Available from: http://www.mdpi.com/1660-4601/8/12/4623/</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR19\">\r\n
+        \                   <journal_title>J Geophys Res</journal_title>\r\n                    <author>PM
+        Della-Marta</author>\r\n                    <volume>112</volume>\r\n                    <issue>D15</issue>\r\n
+        \                   <first_page>D15103</first_page>\r\n                    <cYear>2007</cYear>\r\n
+        \                   <doi>10.1029/2007JD008510</doi>\r\n                    <unstructured_citation>Della-Marta
+        PM, Haylock MR, Luterbacher J, Wanner H (2007) Doubled length of western European
+        summer heat waves since 1880. J Geophys Res 112(D15):D15103. Available from:
+        http://doi.wiley.com/10.1029/2007JD008510</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"1_CR20\">\r\n                    <doi provider=\"crossref\">10.1029/2003GL018857</doi>\r\n
+        \                   <unstructured_citation>Beniston M (2004) The 2003 heat
+        wave in Europe: A shape of things to come? An analysis based on Swiss climatological
+        data and model simulations. Geophys Res Lett [Internet] 31(2). Available from:
+        http://doi.wiley.com/10.1029/2003GL018857</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"1_CR21\">\r\n                    <journal_title>Clim
+        Change</journal_title>\r\n                    <author>C Tebaldi</author>\r\n
+        \                   <volume>79</volume>\r\n                    <issue>3</issue>\r\n
+        \                   <first_page>185</first_page>\r\n                    <cYear>2006</cYear>\r\n
+        \                   <doi>10.1007/s10584-006-9051-4</doi>\r\n                    <unstructured_citation>Tebaldi
+        C, Hayhoe K, Arblaster JM, Meehl GA (2006) Going to the extremes. Clim Change
+        79(3):185\u2013211. Available from: https://doi.org/10.1007/s10584-006-9051-4</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR22\">\r\n
+        \                   <journal_title>Science (80- )</journal_title>\r\n                    <author>D
+        Barriopedro</author>\r\n                    <volume>332</volume>\r\n                    <issue>6026</issue>\r\n
+        \                   <first_page>220</first_page>\r\n                    <cYear>2011</cYear>\r\n
+        \                   <doi>10.1126/science.1201224</doi>\r\n                    <unstructured_citation>Barriopedro
+        D, Fischer EM, Luterbacher J, Trigo RM, Garcia-Herrera R (2011) The hot summer
+        of 2010: redrawing the temperature record map of Europe. Science (80- ) 332(6026):220\u2013224.
+        Available from: http://www.sciencemag.org/cgi/doi/10.1126/science.1201224</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR23\">\r\n
+        \                   <journal_title>Nat Geosci</journal_title>\r\n                    <author>EM
+        Fischer</author>\r\n                    <volume>3</volume>\r\n                    <issue>6</issue>\r\n
+        \                   <first_page>398</first_page>\r\n                    <cYear>2010</cYear>\r\n
+        \                   <doi>10.1038/ngeo866</doi>\r\n                    <unstructured_citation>Fischer
+        EM, Sch\xE4r C (2010) Consistent geographical patterns of changes in high-impact
+        European heatwaves. Nat Geosci 3(6):398\u2013403. Available from: http://www.nature.com/doifinder/10.1038/ngeo866</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR24\">\r\n
+        \                   <doi provider=\"crossref\">10.1029/2012GL052979</doi>\r\n
+        \                   <unstructured_citation>Gershunov A, Guirguis K (2012)
+        California heat waves in the present and future. Geophys Res Lett [Internet]
+        39(18). Available from: http://doi.wiley.com/10.1029/2012GL052979</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR25\">\r\n
+        \                   <unstructured_citation>IPCC (2014) Climate change 2014:
+        impacts, adaptation, and vulnerability. Part B: regional aspects. Contribution
+        of working group II to the Fifth Assessment Report of the Intergovernmental
+        Panel on Climate Change [Barros, V.R., C.B. Field, D.J. Dokken, M.D. Mastrandrea,
+        K.J. Mach, T.E. Bilir, M. Chatterjee, K.L. Ebi, Y.O. Estrada, R.C. Genova,
+        B. Girma, E.S. Kissel, A.N. Levy, S. MacCracken, P.R. Mastrandrea, and L.L.White
+        (eds.)]. Cambridge University Press, Cambridge, United Kingdom and New York,
+        NY, USA, pp. 688</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"1_CR26\">\r\n                    <doi>10.7930/J0N29V45</doi>\r\n
+        \                   <unstructured_citation>Vose, R.S., D.R. Easterling, K.E.
+        Kunkel, A.N. LeGrande, and M.F. Wehner (2017) Temperature changes in the United
+        States. In: Climate Science Special Report: Fourth National Climate Assessment,
+        Volume I [Wuebbles, D.J., D.W. Fahey, K.A. Hibbard, D.J. Dokken, B.C. Stewart,
+        and T.K. Maycock (eds.)]. U.S. Global Change Research Program, Washington,
+        DC, USA, pp. 185\u2013206, doi: https://doi.org/10.7930/J0N29V45</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR27\">\r\n
+        \                   <doi provider=\"crossref\">10.1038/nclimate3357</doi>\r\n
+        \                   <unstructured_citation>Mauritsen T, Pincus R (2017) Committed
+        warming inferred from observations. Nat Clim Chang [Internet] Available from:
+        http://www.nature.com/doifinder/10.1038/nclimate3357</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR28\">\r\n
+        \                   <doi provider=\"crossref\">10.1038/nclimate3352</doi>\r\n
+        \                   <unstructured_citation>Raftery AE, Zimmer A, Frierson
+        DMW, Startz R, Liu P (2017) Less than 2 \xB0C warming by 2100 unlikely. Nat
+        Clim Chang [Internet] Available from: http://www.nature.com/doifinder/10.1038/nclimate3352</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR29\">\r\n
+        \                   <doi>10.7930/J0R49NQX</doi>\r\n                    <unstructured_citation>USGCRP
+        (2016) The impacts of climate change on human health in the United States:
+        a scientific assessment. Crimmins, A., J. Balbus, J.L. Gamble, C.B. Beard,
+        J.E. Bell, D. Dodgen, R.J. Eisen, N. Fann, M.D. Hawkins, S.C. Herring, L.
+        Jantarasami, D.M. Mills, S. Saha, M.C. Sarofim, J. Trtanj, and L. Ziska, Eds.
+        U.S. Global Change Research Program, Washington, DC, 312 pp. https://doi.org/10.7930/J0R49NQX</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR30\">\r\n
+        \                   <journal_title>Proc Natl Acad Sci</journal_title>\r\n
+        \                   <author>SC Sherwood</author>\r\n                    <volume>107</volume>\r\n
+        \                   <issue>21</issue>\r\n                    <first_page>9552</first_page>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <doi>10.1073/pnas.0913352107</doi>\r\n
+        \                   <unstructured_citation>Sherwood SC, Huber M (2010) An
+        adaptability limit to climate change due to heat stress. Proc Natl Acad Sci
+        107(21):9552\u20139555. Available from: http://www.pnas.org/cgi/doi/10.1073/pnas.0913352107</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR31\">\r\n
+        \                   <journal_title>Lancet</journal_title>\r\n                    <author>KR
+        Smith</author>\r\n                    <volume>388</volume>\r\n                    <issue>10045</issue>\r\n
+        \                   <first_page>642</first_page>\r\n                    <cYear>2016</cYear>\r\n
+        \                   <doi>10.1016/S0140-6736(16)31335-6</doi>\r\n                    <unstructured_citation>Smith
+        KR, Woodward A, Lemke B, Otto M, Chang CJ, Mance AA et al (2016) The last
+        summer Olympics? Climate change, health, and work outdoors. Lancet 388(10045):642\u2013644</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR32\">\r\n
+        \                   <unstructured_citation>Pal JS, Eltahir EAB (2015) Future
+        temperature in southwest Asia projected to exceed a threshold for human adaptability.
+        Nat Clim Chang [Internet] Available from: http://www.nature.com/doifinder/10.1038/nclimate2833</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR33\">\r\n
+        \                   <author>National Academies of Sciences, Engineering, and
+        Medicine</author>\r\n                    <cYear>2016</cYear>\r\n                    <volume_title>Next
+        generation earth system prediction: strategies for subseasonal to seasonal
+        forecasts</volume_title>\r\n                    <doi>10.17226/21873</doi>\r\n
+        \                   <unstructured_citation>National Academies of Sciences,
+        Engineering, and Medicine (2016) Next generation earth system prediction:
+        strategies for subseasonal to seasonal forecasts. The National Academies Press,
+        Washington, DC. https://doi.org/10.17226/21873</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR34\">\r\n
+        \                   <journal_title>J Appl Remote Sens</journal_title>\r\n
+        \                   <author>G Davis</author>\r\n                    <volume>1</volume>\r\n
+        \                   <issue>1</issue>\r\n                    <first_page>12504</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi>10.1117/1.2642347</doi>\r\n
+        \                   <unstructured_citation>Davis G (2007) History of the NOAA
+        satellite program. J Appl Remote Sens 1(1):12504. Available from: http://remotesensing.spiedigitallibrary.org/article.aspx?doi=10.1117/1.2642347</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR35\">\r\n
+        \                   <journal_title>J Oper Oceanogr</journal_title>\r\n                    <author>DM
+        Legler</author>\r\n                    <volume>8</volume>\r\n                    <issue>August
+        2017</issue>\r\n                    <first_page>s189</first_page>\r\n                    <cYear>2015</cYear>\r\n
+        \                   <doi>10.1080/1755876X.2015.1049883</doi>\r\n                    <unstructured_citation>Legler
+        DM, Freeland HJ, Lumpkin R, Ball G, McPhaden MJ, North S et al (2015) The
+        current status of the real-time in situ global ocean observing system for
+        operational oceanography. J Oper Oceanogr 8(August 2017):s189\u2013s200</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR36\">\r\n
+        \                   <doi provider=\"crossref\">10.7551/mitpress/10250.001.0001</doi>\r\n
+        \                   <unstructured_citation>Fleming JR (2016) Inventing atmospheric
+        science: Bjerknes, Rossby, Wexler, and the Foundations of Modern Meteorology
+        [Internet]. MIT Press. (Inventing Atmospheric Science). Available from: https://books.google.com/books?id=S0GNCwAAQBAJ</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR37\">\r\n
+        \                   <unstructured_citation>Edwards PN (2010) A vast machine:
+        computer models, climate data, and the politics of global warming [Internet].
+        MIT Press. (Infrastructures). Available from: https://books.google.com/books?id=K9_LsJBCqWMC</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR38\">\r\n
+        \                   <unstructured_citation>Miller PA, Barth MF, Benjamin LA,
+        Artz RS, Pendergrass WR (2005) The Meteorological Assimilation and Data Ingest
+        System (MADIS): Providing value-added observations to the meteorological community.
+        In: 21st Conference on Weather Analysis and Forecasting</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR39\">\r\n
+        \                   <journal_title>Bull Am Meteorol Soc</journal_title>\r\n
+        \                   <author>HW Reges</author>\r\n                    <volume>97</volume>\r\n
+        \                   <issue>10</issue>\r\n                    <first_page>1831</first_page>\r\n
+        \                   <cYear>2016</cYear>\r\n                    <doi>10.1175/BAMS-D-14-00213.1</doi>\r\n
+        \                   <unstructured_citation>Reges HW, Doesken N, Turner J,
+        Newman N, Bergantino A, Schwalbe Z (2016) CoCoRaHS: the evolution and accomplishments
+        of a volunteer rain gauge network. Bull Am Meteorol Soc 97(10):1831\u20131846.
+        Available from: https://doi.org/10.1175/bams-d-14-00213.1</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR40\">\r\n
+        \                   <unstructured_citation>Powner DA (2015) Launch Delayed;
+        NOAA Faces Key Decisions on Timing of Future Satellites [Internet]. Available
+        from: http://www.gao.gov/assets/680/674090.pdf</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR41\">\r\n
+        \                   <journal_title>Bull Am Meteorol Soc</journal_title>\r\n
+        \                   <author>K Yoneyama</author>\r\n                    <volume>94</volume>\r\n
+        \                   <issue>12</issue>\r\n                    <first_page>1871</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi>10.1175/BAMS-D-12-00157.1</doi>\r\n
+        \                   <unstructured_citation>Yoneyama K, Zhang C, Long CN (2013)
+        Tracking pulses of the madden\u2013Julian oscillation. Bull Am Meteorol Soc
+        94(12):1871\u20131891. Available from: http://journals.ametsoc.org/doi/abs/10.1175/BAMS-D-12-00157.1</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR42\">\r\n
+        \                   <doi provider=\"crossref\">10.1038/nclimate1536</doi>\r\n
+        \                   <unstructured_citation>Quesada B, Vautard R, Yiou P, Hirschi
+        M, Seneviratne SI (2012) Asymmetric European summer heat predictability from
+        wet and dry southern winters and springs. Nat Clim Chang [Internet]. Nature
+        Publishing Group; ;2(10):736\u2013741. Available from: http://www.nature.com/doifinder/10.1038/nclimate1536</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR43\">\r\n
+        \                   <unstructured_citation>National Academies of Sciences,
+        Engineering and M (2016) Next generation earth system prediction: strategies
+        for subseasonal to seasonal forecasts [Internet]. Washington, DC: The National
+        Academies Press. Available from: https://www.nap.edu/catalog/21873/next-generation-earth-system-prediction-strategies-for-subseasonal-to-seasonal</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"1_CR44\">\r\n
+        \                   <unstructured_citation>Tokyo monitors heatstroke risk
+        for 2020 Olympics [Internet]. BBC News. 2016 [cited 2017 Aug 22]. Available
+        from: http://www.bbc.com/news/blogs-news-from-elsewhere-37105873</unstructured_citation>\r\n
+        \                 </citation>\r\n                </citation_list>\r\n              </content_item>\r\n
+        \           </book>\r\n          </crossref>\r\n        </doi_record>\r\n
+        \     </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:41 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1007
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1007\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dc8968137527-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:41 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=oxCbbmh5NDtv1YWP2%2BjW6JFXTSsYwltdjT3DWYin2w3nI63sq9F7J38IYmkTD9nt1kiLHJv1HW0NtAofpUVteN3Hp0gXhgn3pPKHA8504DmCk57E9%2BI9YYGW0KjNGxnWhKaBapo%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

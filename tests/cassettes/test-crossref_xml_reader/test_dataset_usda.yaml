@@ -1,0 +1,159 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.2737/rds-2018-0001/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"dataset\">10.2737/RDS-2018-0001</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">USDA Forest Service</crm-item>\r\n
+        \       <crm-item name=\"prefix-name\" type=\"string\">USDA Forest Service,
+        Research &amp; Development</crm-item>\r\n        <crm-item name=\"member-id\"
+        type=\"number\">1450</crm-item>\r\n        <crm-item name=\"citation-id\"
+        type=\"number\">92231967</crm-item>\r\n        <crm-item name=\"book-id\"
+        type=\"number\">2005400</crm-item>\r\n        <crm-item name=\"deposit-timestamp\"
+        type=\"number\">202006041527</crm-item>\r\n        <crm-item name=\"owner-prefix\"
+        type=\"string\">10.2737</crm-item>\r\n        <crm-item name=\"last-update\"
+        type=\"date\">2021-07-01T18:10:21Z</crm-item>\r\n        <crm-item name=\"created\"
+        type=\"date\">2017-08-09T15:44:20Z</crm-item>\r\n        <crm-item name=\"citedby-count\"
+        type=\"number\">1</crm-item>\r\n        <doi_record>\r\n          <crossref
+        xmlns=\"http://www.crossref.org/xschema/1.1\" xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1
+        http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n            <database>\r\n
+        \             <database_metadata language=\"en\">\r\n                <titles>\r\n
+        \                 <title>Forest Service Research Data Archive</title>\r\n
+        \               </titles>\r\n                <publisher>\r\n                  <publisher_name>Forest
+        Service Research Data Archive</publisher_name>\r\n                  <publisher_place>Fort
+        Collins, CO</publisher_place>\r\n                </publisher>\r\n              </database_metadata>\r\n
+        \             <dataset dataset_type=\"collection\">\r\n                <contributors>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"first\">\r\n
+        \                   <given_name>Christine A.</given_name>\r\n                    <surname>Ribic</surname>\r\n
+        \                   <affiliation>U.S. Geological Survey</affiliation>\r\n
+        \                   <ORCID authenticated=\"true\">http://orcid.org/0000-0003-2583-1778</ORCID>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                    <given_name>Pamela J.</given_name>\r\n
+        \                   <surname>Pietz</surname>\r\n                    <affiliation>U.S.
+        Geological Survey</affiliation>\r\n                    <ORCID authenticated=\"true\">https://orcid.org/0000-0003-4606-044X</ORCID>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                    <given_name>Nicola</given_name>\r\n
+        \                   <surname>Koper</surname>\r\n                    <affiliation>University
+        of Manitoba</affiliation>\r\n                  </person_name>\r\n                  <person_name
+        contributor_role=\"author\" sequence=\"additional\">\r\n                    <given_name>Christoph
+        S.</given_name>\r\n                    <surname>Ng</surname>\r\n                    <affiliation>University
+        of Manitoba</affiliation>\r\n                  </person_name>\r\n                </contributors>\r\n
+        \               <titles>\r\n                  <title>Fledging times of grassland
+        birds</title>\r\n                </titles>\r\n                <program xmlns=\"http://www.crossref.org/fundref.xsd\">\r\n
+        \                 <assertion name=\"fundgroup\">\r\n                    <assertion
+        name=\"funder_name\">\r\n                      U.S. Forest Service\r\n                      <assertion
+        name=\"funder_identifier\">https://doi.org/10.13039/100006959</assertion>\r\n
+        \                   </assertion>\r\n                  </assertion>\r\n                </program>\r\n
+        \               <doi_data>\r\n                  <doi>10.2737/RDS-2018-0001</doi>\r\n
+        \                 <resource>https://www.fs.usda.gov/rds/archive/Catalog/RDS-2018-0001</resource>\r\n
+        \               </doi_data>\r\n                <citation_list>\r\n                  <citation
+        key=\"ref1\">\r\n                    <doi>10.5066/F7V98780</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref2\">\r\n                    <doi>10.1016/j.biocon.2016.11.002</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref3\">\r\n
+        \                   <doi>10.1642/0004-8038(2005)122[0618:EABNGB]2.0.CO;2</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref4\">\r\n
+        \                   <author>Ribic</author>\r\n                    <series_title>Studies
+        in Avian Biology</series_title>\r\n                    <volume_title>Bird
+        productivity and nest predation in agricultural grasslands</volume_title>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <volume>43</volume>\r\n
+        \                   <first_page>119</first_page>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref5\">\r\n                    <doi>10.1371/journal.pone.0059151</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref6\">\r\n
+        \                   <doi>10.1674/0003-0031-178.1.47</doi>\r\n                  </citation>\r\n
+        \               </citation_list>\r\n              </dataset>\r\n            </database>\r\n
+        \         </crossref>\r\n        </doi_record>\r\n      </query>\r\n    </body>\r\n
+        \ </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:23 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.2737
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.2737\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dc18dd8fc818-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:23 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=DsB0BoQpfmC6Tf8fPOTlx3nTq503V%2Bu6G6WhWW9oszps346PFEZ7KaaM7zjSZMruu5NyLY%2BKGO3xhLncoImrEEH17bgy0m%2F5ZX%2BP4Su6wAOPE0OHm1mSzGpoCc518qSyiaPmdxc%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

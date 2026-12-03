@@ -10,7 +10,7 @@ from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
 import orjson
-import pytest  # noqa: F401
+import pytest
 import zstandard
 from requests.exceptions import RequestException
 
@@ -72,10 +72,12 @@ def test_unzip_content():
     assert len(output) > len(input)
 
 
+@pytest.mark.vcr
 def test_download_file():
-    "download_file"
-    url = "https://zenodo.org/records/15461402/files/front-matter/commonmeta-v0.25.0.zip?download=1"
-    assert len(download_file(url)) == 18820287
+    """download_file, of a file small enough for its cassette: 156 KB, not
+    the 18 MB commonmeta release this used to fetch from Zenodo."""
+    url = "https://zenodo.org/records/24279853/files/commonmeta-fenner.pdf?download=1"
+    assert len(download_file(url)) == 156122
 
 
 def test_write_file():

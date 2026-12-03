@@ -35,6 +35,7 @@ def test_journal_article():
     assert lines[15] == "ER  - "
 
 
+@pytest.mark.vcr
 def test_with_pages():
     "with pages"
     subject = Metadata("https://doi.org/10.1155/2012/291294")

@@ -1586,6 +1586,7 @@ def test_citations_written_to_pidbox_field():
     assert dig(inveniordm, "custom_fields.rs:citations") is None
 
 
+@pytest.mark.vcr
 def test_write_pdf_defaults_to_false():
     """Records stay metadata-only unless a caller asks for a pdf."""
     from commonmeta.writers.inveniordm_writer import write_inveniordm
@@ -1594,6 +1595,7 @@ def test_write_pdf_defaults_to_false():
     assert write_inveniordm(subject)["files"] == {"enabled": False}
 
 
+@pytest.mark.vcr
 def test_write_pdf_without_content_keeps_files_disabled():
     """A record with no rs:content_html cannot produce a pdf.
 
@@ -1606,6 +1608,7 @@ def test_write_pdf_without_content_keeps_files_disabled():
     assert write_inveniordm(subject, write_pdf=True)["files"] == {"enabled": False}
 
 
+@pytest.mark.vcr
 def test_write_pdf_with_content_enables_files():
     """Content is what the pdf is rendered from, so files are enabled."""
     from commonmeta.writers.inveniordm_writer import write_inveniordm
@@ -1617,6 +1620,7 @@ def test_write_pdf_with_content_enables_files():
     assert output["custom_fields"]["rs:content_html"] == "<p>Some post content</p>"
 
 
+@pytest.mark.vcr
 def test_write_forwards_kwargs_to_the_writer():
     """Metadata.write passes options through to the json writers."""
     import orjson
@@ -1631,6 +1635,7 @@ def test_write_forwards_kwargs_to_the_writer():
     assert with_pdf["files"] == {"enabled": True}
 
 
+@pytest.mark.vcr
 def test_write_ignores_options_meant_for_another_writer():
     """Every json writer tolerates kwargs it does not use."""
     subject = Metadata("10.5281/zenodo.5244404", via="datacite")
@@ -1638,6 +1643,7 @@ def test_write_ignores_options_meant_for_another_writer():
         assert subject.write(to=fmt, write_pdf=True, style="apa") is not None
 
 
+@pytest.mark.vcr
 def test_push_inveniordm_forwards_write_pdf():
     """push_inveniordm passes the option down to upsert_record."""
     from commonmeta.writers import inveniordm_writer as w
@@ -1655,6 +1661,7 @@ def test_push_inveniordm_forwards_write_pdf():
     assert upsert.call_args.kwargs["write_pdf"] is True
 
 
+@pytest.mark.vcr
 def test_push_inveniordm_defaults_write_pdf_to_false():
     """Callers that say nothing keep metadata-only records."""
     from commonmeta.writers import inveniordm_writer as w
@@ -1681,6 +1688,7 @@ def test_push_inveniordm_defaults_write_pdf_to_false():
         {"status": "failed_rate_limited"},
     ],
 )
+@pytest.mark.vcr
 def test_communities_are_left_alone_without_a_published_record(record):
     """A new record whose draft could not be published has no published
     record behind its id, and reading one failed with PIDUnregistered."""
@@ -1695,6 +1703,7 @@ def test_communities_are_left_alone_without_a_published_record(record):
 
 
 @pytest.mark.parametrize("status", ["published", "unchanged", "draft_discarded"])
+@pytest.mark.vcr
 def test_communities_are_read_for_a_published_record(status):
     from commonmeta.writers import inveniordm_writer as w
 
@@ -3345,6 +3354,7 @@ def test_a_description_without_text_is_not_written():
 POST_RENDITION = Path(__file__).parent / "fixtures" / "10.63517_kshzw-ay335.pdf"
 
 
+@pytest.mark.vcr
 def test_a_rendition_is_read_as_the_record_it_carries():
     """Nothing here is read off the page, and nothing is fetched."""
     subject = Metadata(str(POST_RENDITION))
@@ -3360,6 +3370,7 @@ def test_a_rendition_is_read_as_the_record_it_carries():
     ]
 
 
+@pytest.mark.vcr
 def test_a_rendition_is_written_for_zenodo():
     """A post read from a pdf is written like one read from anywhere else."""
     subject = Metadata(str(POST_RENDITION))
@@ -3393,6 +3404,7 @@ def test_a_rendition_is_written_for_zenodo():
     assert inveniordm["files"] == {"enabled": True}
 
 
+@pytest.mark.vcr
 def test_a_rendition_is_deposited_on_zenodo():
     """Read a post from its pdf and push both to Zenodo.
 

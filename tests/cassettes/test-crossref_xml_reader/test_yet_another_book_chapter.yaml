@@ -1,0 +1,269 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.4018/978-1-4666-1891-6.ch004/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"book_content\">10.4018/978-1-4666-1891-6.ch004</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">IGI Global Scientific
+        Publishing</crm-item>\r\n        <crm-item name=\"prefix-name\" type=\"string\">IGI
+        Global Scientific Publishing</crm-item>\r\n        <crm-item name=\"member-id\"
+        type=\"number\">2432</crm-item>\r\n        <crm-item name=\"citation-id\"
+        type=\"number\">56987017</crm-item>\r\n        <crm-item name=\"book-id\"
+        type=\"number\">1131198</crm-item>\r\n        <crm-item name=\"deposit-timestamp\"
+        type=\"number\">20181119011259</crm-item>\r\n        <crm-item name=\"owner-prefix\"
+        type=\"string\">10.4018</crm-item>\r\n        <crm-item name=\"last-update\"
+        type=\"date\">2019-07-02T13:17:21Z</crm-item>\r\n        <crm-item name=\"created\"
+        type=\"date\">2012-08-08T16:54:07Z</crm-item>\r\n        <crm-item name=\"citedby-count\"
+        type=\"number\">0</crm-item>\r\n        <doi_record>\r\n          <crossref
+        xmlns=\"http://www.crossref.org/xschema/1.1\" xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1
+        http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n            <book book_type=\"monograph\">\r\n
+        \             <book_metadata>\r\n                <contributors>\r\n                  <person_name
+        sequence=\"first\" contributor_role=\"editor\">\r\n                    <given_name>Xiao</given_name>\r\n
+        \                   <surname>Bai</surname>\r\n                    <affiliation>Beihang
+        University, China</affiliation>\r\n                  </person_name>\r\n                  <person_name
+        sequence=\"additional\" contributor_role=\"editor\">\r\n                    <given_name>Jian</given_name>\r\n
+        \                   <surname>Cheng</surname>\r\n                    <affiliation>Chinese
+        Academy of Sciences, China</affiliation>\r\n                  </person_name>\r\n
+        \                 <person_name sequence=\"additional\" contributor_role=\"editor\">\r\n
+        \                   <given_name>Edwin</given_name>\r\n                    <surname>Hancock</surname>\r\n
+        \                   <affiliation>University of York, UK</affiliation>\r\n
+        \                 </person_name>\r\n                </contributors>\r\n                <titles>\r\n
+        \                 <title>Graph-Based Methods in Computer Vision</title>\r\n
+        \                 <subtitle>Developments and Applications</subtitle>\r\n                </titles>\r\n
+        \               <publication_date>\r\n                  <year>2013</year>\r\n
+        \               </publication_date>\r\n                <isbn>9781466618916</isbn>\r\n
+        \               <isbn media_type=\"electronic\">9781466618923</isbn>\r\n                <publisher>\r\n
+        \                 <publisher_name>IGI Global</publisher_name>\r\n                </publisher>\r\n
+        \               <doi_data>\r\n                  <doi>10.4018/978-1-4666-1891-6</doi>\r\n
+        \                 <resource>http://services.igi-global.com/resolvedoi/resolve.aspx?doi=10.4018/978-1-4666-1891-6</resource>\r\n
+        \               </doi_data>\r\n              </book_metadata>\r\n              <content_item
+        component_type=\"chapter\">\r\n                <contributors>\r\n                  <person_name
+        sequence=\"first\" contributor_role=\"author\">\r\n                    <given_name>Charles-Edmond</given_name>\r\n
+        \                   <surname>Bichot</surname>\r\n                    <affiliation>Universit\xE9
+        de Lyon, France</affiliation>\r\n                  </person_name>\r\n                </contributors>\r\n
+        \               <titles>\r\n                  <title>Unsupervised and Supervised
+        Image Segmentation Using Graph Partitioning</title>\r\n                  <subtitle
+        />\r\n                </titles>\r\n                <jats:abstract xmlns:jats=\"http://www.ncbi.nlm.nih.gov/JATS1\">\r\n
+        \                 <jats:p>Image segmentation is an important research area
+        in computer vision and its applications in different disciplines, such as
+        medicine, are of great importance. It is often one of the very first steps
+        of computer vision or pattern recognition methods. This is because segmentation
+        helps to locate objects and boundaries into images. The objective of segmenting
+        an image is to partition it into disjoint and homogeneous sets of pixels.
+        When segmenting an image it is natural to try to use graph partitioning, because
+        segmentation and partitioning share the same high-level objective, to partition
+        a set into disjoints subsets. However, when using graph partitioning for segmenting
+        an image, several big questions remain: What is the best way to convert an
+        image into a graph? Or to convert image segmentation objectives into graph
+        partitioning objectives (not to mention what are image segmentation objectives)?
+        What are the best graph partitioning methods and algorithms for segmenting
+        an image? In this chapter, the author tries to answer these questions, both
+        for unsupervised and supervised image segmentation approach, by presenting
+        methods and algorithms and by comparing them.</jats:p>\r\n                </jats:abstract>\r\n
+        \               <component_number>chapter 4</component_number>\r\n                <pages>\r\n
+        \                 <first_page>72</first_page>\r\n                  <last_page>94</last_page>\r\n
+        \               </pages>\r\n                <doi_data>\r\n                  <doi>10.4018/978-1-4666-1891-6.ch004</doi>\r\n
+        \                 <resource>http://services.igi-global.com/resolvedoi/resolve.aspx?doi=10.4018/978-1-4666-1891-6.ch004</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>https://www.igi-global.com/viewtitle.aspx?TitleId=69071</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-1\">\r\n
+        \                   <doi>10.1016/0095-8956(85)90092-9</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-2\">\r\n                    <journal_title>A
+        geodesic framework for fast interactive image and video segmentation and matting</journal_title>\r\n
+        \                   <author>X.Bai</author>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-3\">\r\n                    <doi>10.1002/cpe.4330060203</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-4\">\r\n
+        \                   <doi>10.1007/s10852-010-9126-0</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-5\">\r\n                    <unstructured_citation>Bichot,
+        C.-E., &amp; Siarry, P. (\xC9ds.). (2011). Graph partitioning. ISTE - Wiley.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-6\">\r\n
+        \                   <doi provider=\"crossref\">10.1007/978-3-540-24670-1_33</doi>\r\n
+        \                   <unstructured_citation>Blake, A., Rother, C., Brown, M.,
+        Perez, P., &amp; Torr, P. (2004). Interactive image segmentation using an
+        adaptive GMMRF model. In T. Pajdla, &amp; J. Matas (Eds.), Proceedings of
+        the European Conference on Computer Vision (ECCV) (Vol. 3021, pp. 428-441).
+        Berlin, Germany Springer.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-7\">\r\n                    <doi
+        provider=\"crossref\">10.1109/ICCV.2003.1238310</doi>\r\n                    <unstructured_citation>Boykov,
+        Y., &amp; Kolmogorov, V. (2003). Computing geodesics and minimal surfaces
+        via graph cuts. Proceedings of the Ninth IEEE International Conference on
+        Computer Vision, Vol. 2, (pp. 26-33). IEEE Computer Society.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-8\">\r\n
+        \                   <doi provider=\"crossref\">10.1109/ICCV.2001.937505</doi>\r\n
+        \                   <unstructured_citation>Boykov, Y. Y., &amp; Jolly, M.-P.
+        (2001). Interactive graph cuts for optimal boundary &amp; region segmentation
+        of objects in N-D images. Proceedings of the Eighth IEEE International Conference
+        on Computer Vision, Vol. 1, (pp. 105-112).</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-9\">\r\n                    <doi>10.1023/A:1007979827043</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-10\">\r\n
+        \                   <doi provider=\"crossref\">10.1109/ICCV.2009.5459284</doi>\r\n
+        \                   <unstructured_citation>Couprie, C., Grady, L., Najman,
+        L., &amp; Talbot, H. (2009). Power watersheds: A new image segmentation framework
+        extending graph cuts, random walker and optimal spanning forest, (pp. 731-738).</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-11\">\r\n
+        \                   <doi provider=\"crossref\">10.1109/CVPR.2005.332</doi>\r\n
+        \                   <unstructured_citation>Cour, T., Benezit, F., &amp; Shi,
+        J. (2005). Spectral segmentation with multiscale graph decomposition. Proceedings
+        of the 2005 IEEE Computer Society Conference on Computer Vision and Pattern
+        Recognition (pp. 1124-1131).</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-12\">\r\n                    <doi>10.1109/TPAMI.2008.173</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-13\">\r\n
+        \                   <doi>10.1109/TPAMI.2007.1115</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-14\">\r\n                    <journal_title>IBM
+        Technical Disclosure Bulletin</journal_title>\r\n                    <author>W.Donath</author>\r\n
+        \                   <volume>15</volume>\r\n                    <first_page>938</first_page>\r\n
+        \                   <cYear>1972</cYear>\r\n                    <article_title>Algorithms
+        for partitioning graphs and computer logic based on eigenvectors of connection
+        matrices.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"978-1-4666-1891-6.ch004.-15\">\r\n                    <doi>10.1147/rd.175.0420</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-16\">\r\n
+        \                   <doi>10.1007/s00224-003-1083-9</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-17\">\r\n                    <unstructured_citation>Fiduccia,
+        C. M., &amp; Mattheyses, R. M. (1982). A linear-time heuristic for improving
+        network partitions. Proceedings of the 19th Design Automation Conference,
+        (pp. 175-181).</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-18\">\r\n                    <doi
+        provider=\"crossref\">10.1109/CVPR.2005.143</doi>\r\n                    <unstructured_citation>Freedman,
+        D., &amp; Drineas, P. (2005). Energy minimization via graph cuts: Settling
+        what is possible. Proceedings of the 2005 IEEE Computer Society Conference
+        on Computer Vision and Pattern Recognition, (pp. 939-946).</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-19\">\r\n
+        \                   <journal_title>Matrix computations</journal_title>\r\n
+        \                   <author>G.Golub</author>\r\n                    <cYear>1996</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-20\">\r\n
+        \                   <doi>10.1109/TPAMI.2006.233</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-21\">\r\n                    <doi>10.1137/S0895479896312262</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-22\">\r\n
+        \                   <doi>10.1016/S0734-189X(85)90153-7</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-23\">\r\n                    <doi
+        provider=\"crossref\">10.1145/224170.224228</doi>\r\n                    <unstructured_citation>Hendrickson,
+        B., &amp; Leland, R. W. (1995). A multilevel algorithm for partitioning graphs.
+        Proceedings of Supercomputing.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-24\">\r\n                    <doi
+        provider=\"crossref\">10.1145/224170.224229</doi>\r\n                    <unstructured_citation>Karypis,
+        G., &amp; Kumar, V. (1995). Analysis of multilevel graph partitioning. Proceedings
+        of Supercomputing.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-25\">\r\n                    <doi>10.1137/S1064827595287997</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-26\">\r\n
+        \                   <doi>10.1006/jpdc.1997.1404</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-27\">\r\n                    <journal_title>The
+        Bell System Technical Journal</journal_title>\r\n                    <author>B.
+        W.Kernighan</author>\r\n                    <volume>49</volume>\r\n                    <first_page>291</first_page>\r\n
+        \                   <cYear>1970</cYear>\r\n                    <doi provider=\"crossref\">10.1002/j.1538-7305.1970.tb01770.x</doi>\r\n
+        \                   <article_title>an efficient heuristic procedure for partitioning
+        graphs.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"978-1-4666-1891-6.ch004.-28\">\r\n                    <journal_title>A
+        database of human segmented natural images and its application to evaluating
+        segmentation algorithms and measuring ecological statistics. Technical report</journal_title>\r\n
+        \                   <author>D. R.Martin</author>\r\n                    <first_page>416</first_page>\r\n
+        \                   <cYear>2001</cYear>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-29\">\r\n                    <doi>10.1145/1015706.1015720</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-30\">\r\n
+        \                   <doi>10.1109/34.868688</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-31\">\r\n                    <doi
+        provider=\"crossref\">10.1109/ICCV.2007.4408927</doi>\r\n                    <unstructured_citation>Sinop,
+        A. K., &amp; Grady, L. (2007). A seeded image segmentation framework unifying
+        graph cuts and random walker which yields a new algorithm. Proceedings of
+        the 2007 International Conference on Computer Vision, (pp. 1-8).</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"978-1-4666-1891-6.ch004.-32\">\r\n
+        \                   <doi>10.1137/S1064827598337373</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"978-1-4666-1891-6.ch004.-33\">\r\n                    <doi>10.1016/j.cviu.2007.08.003</doi>\r\n
+        \                 </citation>\r\n                </citation_list>\r\n              </content_item>\r\n
+        \           </book>\r\n          </crossref>\r\n        </doi_record>\r\n
+        \     </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:44 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.4018
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.4018\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dca2996bf809-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:45 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=um4Fz2NYd9jDUdxvcoiZmeZD6VgGjw%2F7W6T15hcRQ4t1j1970%2FTRbxEDxKH0CqHNwo8UMgd7qWE7vJASez1x00lcKZREKRnIwFmOsktam3fHFXbToJV836Dv7HmmsVc5hBnVLiM%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

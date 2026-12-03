@@ -1,0 +1,133 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.2210
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.2210\",\n    \"RA\": \"DataCite\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644daa64a69c7c7-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:07:24 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lh7LPkfK%2BSAbmpzaRErYYhDnBJT7fyzCmG3BwmdbPlQkAE01OGAzbkLQOQXCuL10QieBsSygqHBV5zzElsqpdUPlsoQw3I6NJXkCA2OCEvyCuCE6pxitp43zJbpAmFiZaygySPA%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.datacite.org/dois/10.2210/pdb4hhb/pdb?include=media,client
+  response:
+    body:
+      string: '{"data":{"id":"10.2210/pdb4hhb/pdb","type":"dois","attributes":{"doi":"10.2210/pdb4hhb/pdb","prefix":"10.2210","suffix":"pdb4hhb/pdb","identifiers":[{"identifier":"4hhb","identifierType":"PDB
+        accession code"},{"identifier":"pdb_00004hhb","identifierType":"PDB accession
+        code"}],"alternateIdentifiers":[{"alternateIdentifierType":"PDB accession
+        code","alternateIdentifier":"4hhb"},{"alternateIdentifierType":"PDB accession
+        code","alternateIdentifier":"pdb_00004hhb"}],"creators":[{"name":"Fermi, G.","nameType":"Personal","givenName":"G.","familyName":"Fermi","affiliation":[],"nameIdentifiers":[]},{"name":"Perutz,
+        M.F.","nameType":"Personal","givenName":"M.F.","familyName":"Perutz","affiliation":[],"nameIdentifiers":[]}],"titles":[{"lang":"en","title":"THE
+        CRYSTAL STRUCTURE OF HUMAN DEOXYHAEMOGLOBIN AT 1.74 ANGSTROMS RESOLUTION"}],"publisher":"Worldwide
+        Protein Data Bank","container":{},"publicationYear":1984,"subjects":[],"contributors":[],"dates":[{"date":"1984-07-17","dateType":"Available","dateInformation":"Release
+        date"},{"date":"1984-03-07","dateType":"Submitted","dateInformation":"Deposition
+        date"},{"date":"2026-08-12","dateType":"Updated","dateInformation":"Latest
+        revision date"}],"language":null,"types":{"ris":"DATA","bibtex":"misc","citeproc":"dataset","schemaOrg":"Dataset","resourceType":"PDB
+        Data","resourceTypeGeneral":"Dataset"},"relatedIdentifiers":[{"relationType":"IsReferencedBy","relatedIdentifier":"10.1016/0022-2836(84)90472-8","relatedIdentifierType":"DOI"}],"relatedItems":[],"sizes":[],"formats":["application/xml","application/pdf","chemical/x-mmcif","chemical/x-pdb"],"version":"4.3","rightsList":[],"descriptions":[{"lang":"en","description":"EXPERIMENTAL","descriptionType":"Methods"},{"lang":"en","description":"Released","descriptionType":"Other"}],"geoLocations":[],"fundingReferences":[],"xml":"PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMjIxMC9QREI0SEhCL1BEQjwvaWRlbnRpZmllcj4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+RmVybWksIEcuPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5HLjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5GZXJtaTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5QZXJ1dHosIE0uRi48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPk0uRi48L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+UGVydXR6PC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZSB4bWw6bGFuZz0iZW4iPlRIRSBDUllTVEFMIFNUUlVDVFVSRSBPRiBIVU1BTiBERU9YWUhBRU1PR0xPQklOIEFUIDEuNzQgQU5HU1RST01TIFJFU09MVVRJT048L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXIgcHVibGlzaGVySWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA0N3F5NTc0OCIgcHVibGlzaGVySWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZy8iIHhtbDpsYW5nPSJlbiI+V29ybGR3aWRlIFByb3RlaW4gRGF0YSBCYW5rPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4xOTg0PC9wdWJsaWNhdGlvblllYXI+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ij5QREIgRGF0YTwvcmVzb3VyY2VUeXBlPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiIGRhdGVJbmZvcm1hdGlvbj0iUmVsZWFzZSBkYXRlIj4xOTg0LTA3LTE3PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJEZXBvc2l0aW9uIGRhdGUiPjE5ODQtMDMtMDc8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJMYXRlc3QgcmV2aXNpb24gZGF0ZSI+MjAyNi0wOC0xMjwvZGF0ZT4KICA8L2RhdGVzPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJQREIgYWNjZXNzaW9uIGNvZGUiPjRoaGI8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iUERCIGFjY2Vzc2lvbiBjb2RlIj5wZGJfMDAwMDRoaGI8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzUmVmZXJlbmNlZEJ5Ij4xMC4xMDE2LzAwMjItMjgzNig4NCk5MDQ3Mi04PC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8c2l6ZXMvPgogIDxmb3JtYXRzPgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi94bWw8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vcGRmPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmNoZW1pY2FsL3gtbW1jaWY8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+Y2hlbWljYWwveC1wZGI8L2Zvcm1hdD4KICA8L2Zvcm1hdHM+CiAgPHZlcnNpb24+NC4zPC92ZXJzaW9uPgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24geG1sOmxhbmc9ImVuIiBkZXNjcmlwdGlvblR5cGU9Ik1ldGhvZHMiPkVYUEVSSU1FTlRBTDwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24geG1sOmxhbmc9ImVuIiBkZXNjcmlwdGlvblR5cGU9Ik90aGVyIj5SZWxlYXNlZDwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+Cg==","url":"https://www.wwpdb.org/pdb?id=pdb_00004hhb","contentUrl":null,"metadataVersion":0,"schemaVersion":"http://datacite.org/schema/kernel-4","source":"api","isActive":true,"state":"findable","reason":null,"viewCount":0,"viewsOverTime":[],"downloadCount":0,"downloadsOverTime":[],"referenceCount":0,"citationCount":1,"citationsOverTime":[{"year":"2026","total":1}],"partCount":0,"partOfCount":0,"versionCount":0,"versionOfCount":0,"created":"2026-11-16T23:17:55.000Z","registered":"2026-11-16T23:17:55.000Z","published":"1984","updated":"2026-11-16T23:17:55.000Z"},"relationships":{"client":{"data":{"id":"ryng.eocfuh","type":"clients"}},"provider":{"data":{"id":"ryng","type":"providers"}},"media":{"data":{"id":"10.2210/pdb4hhb/pdb","type":"media"}},"references":{"data":[]},"citations":{"data":[{"id":"10.1016/0022-2836(84)90472-8","type":"dois"}]},"parts":{"data":[]},"partOf":{"data":[]},"versions":{"data":[]},"versionOf":{"data":[]}}},"included":[{"id":"ryng.eocfuh","type":"clients","attributes":{"name":"Worldwide
+        Protein Data Bank","symbol":"RYNG.EOCFUH","year":2026,"alternateName":"Protein
+        Data Bank","description":"Since 1971, the Protein Data Bank archive (PDB)
+        has served as the single repository of information about the 3D structures
+        of proteins, nucleic acids, and complex assemblies. The Worldwide Protein
+        Data Bank (wwPDB) organization manages the PDB archive and ensures that the
+        PDB is freely and publicly available to the global community. The wwPDB partnership
+        consists of the RCSB PDB (U.S.), PDBe (U.K.), PDBj (Japan), PDBc (People''s
+        Republic of China), BMRB (U.S. \u0026 Japan), and EMDB (U.K.). Within the
+        wwPDB, the RCSB PDB serves as the Archive Keeper of the PDB.","language":[],"clientType":"repository","domains":"*","re3data":null,"opendoar":null,"issn":{},"url":"https://www.wwpdb.org","created":"2026-08-18T13:31:24.000Z","updated":"2026-11-17T19:32:23.000Z","isActive":true},"relationships":{"provider":{"data":{"id":"ryng","type":"providers"}},"prefixes":{"data":[{"id":"10.2210","type":"prefixes"}]}}}]}'
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - Accept,Access-Control-Allow-Origin,Access-Control-Expose-Headers,Access-Control-Allow-Methods,Access-Control-Allow-Headers,Authorization,Cache-Control,Content-Type,DNT,If-Modified-Since,Keep-Alive,Origin,User-Agent,X-Mx-ReqToken,X-Requested-With
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, PATCH, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - Authorization
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 03 Dec 2026 19:07:24 GMT
+      Server:
+      - nginx/1.28.3 + Phusion Passenger(R) 6.2.1
+      Status:
+      - 200 OK
+      Transfer-Encoding:
+      - chunked
+      X-LupoVersion:
+      - '5.97'
+      X-Powered-By:
+      - Phusion Passenger(R) 6.2.1
+      cache-control:
+      - no-cache
+      referrer-policy:
+      - strict-origin-when-cross-origin
+      vary:
+      - Accept,X-Requested-With,Accept-Encoding
+      x-anonymous-consumer:
+      - 'true'
+      x-content-type-options:
+      - nosniff
+      x-frame-options:
+      - SAMEORIGIN
+      x-permitted-cross-domain-policies:
+      - none
+      x-request-id:
+      - 399db2f6-6c73-449a-98cc-6d6a57cb4db0
+      x-runtime:
+      - '0.017611'
+      x-xss-protection:
+      - '0'
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -166,6 +166,7 @@ def test_doi_with_data_citation():
 #     end
 
 
+@pytest.mark.vcr
 def test_with_pages():
     "with pages"
     subject = Metadata("10.1155/2012/291294")
@@ -201,6 +202,7 @@ def test_with_pages():
     assert "copyright" not in csl
 
 
+@pytest.mark.vcr
 def test_only_first_page():
     "only first page"
     subject = Metadata("10.1371/journal.pone.0214986")
@@ -229,6 +231,7 @@ def test_only_first_page():
     assert "copyright" not in csl
 
 
+@pytest.mark.vcr
 def test_missing_creator():
     "missing creator"
     subject = Metadata("10.3390/publications6020015")
@@ -326,6 +329,7 @@ def test_missing_creator():
 #     end
 
 
+@pytest.mark.vcr
 def test_organization_author():
     "organization author"
     subject = Metadata("10.1186/s13742-015-0103-4")

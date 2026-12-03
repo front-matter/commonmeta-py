@@ -1,0 +1,158 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1007
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1007\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644da6e0cac7166-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:07:15 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=B2bruKGU7CC2vXKwSwE%2B%2B26UMkQKEh%2BDkzgmkBx52SYUOs%2BBHN052AuizNR%2Fdh4WngPNIKsjQaYhJ6mBkeL%2BqAMNiSp6u%2Fzuhf9v6x3pedaQBiudDZjt91kz4kkFCsF8BIxNAyY%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1007/978-3-642-33191-6_49
+  response:
+    body:
+      string: ''
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:07:15 GMT
+    status:
+      code: 429
+      message: Too Many Requests
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1007/978-3-642-33191-6_49
+  response:
+    body:
+      string: '{"status":"ok","message-type":"work","message-version":"1.0.0","message":{"indexed":{"date-parts":[[2026,11,11]],"date-time":"2026-11-11T20:31:37Z","timestamp":1794429097808,"version":"4.9.1"},"publisher-location":"Berlin,
+        Heidelberg","reference-count":11,"publisher":"Springer Berlin Heidelberg","isbn-type":[{"value":"9783642331909","type":"print"},{"value":"9783642331916","type":"electronic"}],"content-domain":{"domain":[],"crossmark-restriction":false},"short-container-title":[],"published-print":{"date-parts":[[2012]]},"DOI":"10.1007\/978-3-642-33191-6_49","type":"book-chapter","created":{"date-parts":[[2012,8,21]],"date-time":"2012-08-21T15:47:07Z","timestamp":1345564027000},"page":"499-508","source":"Crossref","is-referenced-by-count":4,"title":["Human
+        Body Orientation Estimation in Multiview Scenarios"],"prefix":"10.1007","author":[{"given":"Lili","family":"Chen","sequence":"first","affiliation":[],"role":[{"vocabulary":"crossref","role":"author"}]},{"given":"Giorgio","family":"Panin","sequence":"additional","affiliation":[],"role":[{"vocabulary":"crossref","role":"author"}]},{"given":"Alois","family":"Knoll","sequence":"additional","affiliation":[],"role":[{"vocabulary":"crossref","role":"author"}]}],"member":"297","reference":[{"key":"49_CR1","doi-asserted-by":"crossref","unstructured":"Khan,
+        S., Javed, O., Rasheed, Z., Shah, M.: Human tracking in multiple cameras.
+        In: Proceedings of the 8th IEEE International Conference on Computer Vision,
+        Vancouver, Canada, pp. 331\u2013336 (2001)","DOI":"10.1109\/ICCV.2001.937537"},{"key":"49_CR2","series-title":"Lecture
+        Notes in Computer Science","doi-asserted-by":"publisher","first-page":"28","DOI":"10.1007\/978-3-540-24670-1_3","volume-title":"Computer
+        Vision - ECCV 2004","author":"K. Okuma","year":"2004","unstructured":"Okuma,
+        K., Taleghani, A., de Freitas, N., Little, J.J., Lowe, D.G.: A Boosted Particle
+        Filter: Multitarget Detection and Tracking. In: Pajdla, T., Matas, J(G.) (eds.)
+        ECCV 2004. LNCS, vol.\u00a03021, pp. 28\u201339. Springer, Heidelberg (2004)"},{"key":"49_CR3","doi-asserted-by":"publisher","first-page":"247","DOI":"10.1007\/s11263-006-0027-7","volume":"75","author":"B.
+        Wu","year":"2007","unstructured":"Wu, B., Nevatia, R.: Detection and tracking
+        of multiple, partially occluded humans by bayesian combination of edgelet
+        based part detectors. International Journal of Computer Vision\u00a075, 247\u2013266
+        (2007)","journal-title":"International Journal of Computer Vision"},{"key":"49_CR4","doi-asserted-by":"crossref","unstructured":"Leibe,
+        B., Schindler, K., Van Gool, L.: Coupled detection and trajectory estimation
+        for multi-object tracking. In: International Conference on Computer Vision
+        (2007)","DOI":"10.1109\/ICCV.2007.4408936"},{"key":"49_CR5","doi-asserted-by":"crossref","unstructured":"Andriluka,
+        M., Roth, S., Schiele, B.: Monocular 3d pose estimation and tracking by detection.
+        In: IEEE Conference on Computer Vision and Pattern Recognition, CVPR (2010)","DOI":"10.1109\/CVPR.2010.5540156"},{"key":"49_CR6","doi-asserted-by":"crossref","unstructured":"Lee,
+        M.W., Nevatia, R.: Body part detection for human pose estimation and tracking.
+        In: IEEE Workshop on Motion and Video Computing (2007)","DOI":"10.1109\/WMVC.2007.10"},{"key":"49_CR7","unstructured":"Yao,
+        J., Odobez, J.: Multi-camera 3d person tracking with particle filter in a
+        surveillance environment. In: 8th European Signal Processing Conference, EUSIPCO
+        (2008)"},{"key":"49_CR8","doi-asserted-by":"crossref","unstructured":"Gandhi,
+        T., Trivedi, M.: Image based estimation of pedestrian orientation for improving
+        path prediction. In: IEEE IV Symposium, pp. 506\u2013511 (2008)","DOI":"10.1109\/IVS.2008.4621257"},{"key":"49_CR9","doi-asserted-by":"crossref","unstructured":"Chen,
+        C., Heili, A., Odobez, J.: Combined estimation of location and body pose in
+        surveillance video. In: IEEE Conf. on Advanced Video and Signal Based Surveillance,
+        AVSS (2011)","DOI":"10.1109\/AVSS.2011.6027284"},{"key":"49_CR10","doi-asserted-by":"crossref","unstructured":"Chen,
+        L., Panin, G., Knoll, A.: Multi-camera people tracking with hierarchical likelihood
+        grids. In: Proceedings of the 6th International Conference on Computer Vision
+        Theory and Applications, pp. 474\u2013483 (2011)","DOI":"10.5220\/0003316904740483"},{"key":"49_CR11","unstructured":"Griesser,
+        A., Roeck, D.S., Neubeck, A., Van Gool, L.: Gpu-based foreground-background
+        segmentation using an extended colinearity criterion. In: Proc. of Vison,
+        Modeling, and Visualization (VMV), pp. 319\u2013326 (2005)"}],"container-title":["Lecture
+        Notes in Computer Science","Advances in Visual Computing"],"original-title":[],"link":[{"URL":"http:\/\/link.springer.com\/content\/pdf\/10.1007\/978-3-642-33191-6_49.pdf","content-type":"unspecified","content-version":"vor","intended-application":"similarity-checking"}],"deposited":{"date-parts":[[2025,4,6]],"date-time":"2025-04-06T21:34:27Z","timestamp":1743975267000},"score":1,"resource":{"primary":{"URL":"http:\/\/link.springer.com\/10.1007\/978-3-642-33191-6_49"}},"subtitle":[],"short-title":[],"issued":{"date-parts":[[2012]]},"ISBN":["9783642331909","9783642331916"],"references-count":11,"URL":"https:\/\/doi.org\/10.1007\/978-3-642-33191-6_49","relation":{"is-part-of":[{"id-type":"doi","id":"https:\/\/doi.org\/10.1007\/978-3-642-33191-6","asserted-by":"object"}]},"ISSN":["0302-9743","1611-3349"],"issn-type":[{"value":"0302-9743","type":"print"},{"value":"1611-3349","type":"electronic"}],"subject":[],"published":{"date-parts":[[2012]]}}}'
+    headers:
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json
+      Date:
+      - Thu, 03 Dec 2026 19:07:16 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+version: 1

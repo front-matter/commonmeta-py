@@ -374,6 +374,7 @@ def test_inveniordm_dataset():
     }
 
 
+@pytest.mark.vcr
 def test_article_with_pages():
     "article with pages"
     text = "https://doi.org/10.1371/journal.ppat.1008184"

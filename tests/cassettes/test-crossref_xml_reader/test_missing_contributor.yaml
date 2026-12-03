@@ -1,0 +1,255 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.3390/publications6020015/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"journal_article\">10.3390/publications6020015</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">MDPI AG</crm-item>\r\n
+        \       <crm-item name=\"prefix-name\" type=\"string\">MDPI AG</crm-item>\r\n
+        \       <crm-item name=\"member-id\" type=\"number\">1968</crm-item>\r\n        <crm-item
+        name=\"citation-id\" type=\"number\">97733696</crm-item>\r\n        <crm-item
+        name=\"journal-id\" type=\"number\">194665</crm-item>\r\n        <crm-item
+        name=\"deposit-timestamp\" type=\"number\">202406101125551689</crm-item>\r\n
+        \       <crm-item name=\"owner-prefix\" type=\"string\">10.3390</crm-item>\r\n
+        \       <crm-item name=\"last-update\" type=\"date\">2025-10-11T15:00:02Z</crm-item>\r\n
+        \       <crm-item name=\"created\" type=\"date\">2018-04-10T13:06:08Z</crm-item>\r\n
+        \       <crm-item name=\"citedby-count\" type=\"number\">5</crm-item>\r\n
+        \       <crm-item name=\"relation\" type=\"doi\" claim=\"hasPreprint\">10.20944/preprints201802.0149.v2</crm-item>\r\n
+        \       <crm-item name=\"relation\" type=\"doi\" claim=\"hasPreprint\">10.20944/preprints201802.0149.v1</crm-item>\r\n
+        \       <doi_record>\r\n          <crossref xmlns=\"http://www.crossref.org/xschema/1.1\"
+        xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n
+        \           <journal>\r\n              <journal_metadata language=\"en\">\r\n
+        \               <full_title>Publications</full_title>\r\n                <abbrev_title>Publications</abbrev_title>\r\n
+        \               <issn media_type=\"electronic\">2304-6775</issn>\r\n              </journal_metadata>\r\n
+        \             <journal_issue>\r\n                <publication_date media_type=\"online\">\r\n
+        \                 <month>6</month>\r\n                  <year>2018</year>\r\n
+        \               </publication_date>\r\n                <journal_volume>\r\n
+        \                 <volume>6</volume>\r\n                </journal_volume>\r\n
+        \               <issue>2</issue>\r\n              </journal_issue>\r\n              <journal_article
+        publication_type=\"full_text\">\r\n                <titles>\r\n                  <title>Converting
+        the Literature of a Scientific Field to Open Access through Global Collaboration:
+        The Experience of SCOAP3 in Particle Physics</title>\r\n                </titles>\r\n
+        \               <contributors>\r\n                  <person_name sequence=\"first\"
+        contributor_role=\"author\">\r\n                    <given_name>Alexander</given_name>\r\n
+        \                   <surname>Kohls</surname>\r\n                    <affiliations>\r\n
+        \                     <institution>\r\n                        <institution_name>CERN,
+        CH-1211 Geneva 23, Switzerland</institution_name>\r\n                      </institution>\r\n
+        \                   </affiliations>\r\n                    <ORCID>http://orcid.org/0000-0002-3836-8885</ORCID>\r\n
+        \                 </person_name>\r\n                  <person_name sequence=\"additional\"
+        contributor_role=\"author\">\r\n                    <given_name>Salvatore</given_name>\r\n
+        \                   <surname>Mele</surname>\r\n                    <affiliations>\r\n
+        \                     <institution>\r\n                        <institution_name>CERN,
+        CH-1211 Geneva 23, Switzerland</institution_name>\r\n                      </institution>\r\n
+        \                   </affiliations>\r\n                    <ORCID>http://orcid.org/0000-0003-0762-2235</ORCID>\r\n
+        \                 </person_name>\r\n                </contributors>\r\n                <jats:abstract
+        xmlns:jats=\"http://www.ncbi.nlm.nih.gov/JATS1\">\r\n                  <jats:p>Gigantic
+        particle accelerators, incredibly complex detectors, an antimatter factory
+        and the discovery of the Higgs boson\u2014this is part of what makes CERN
+        famous. Only a few know that CERN also hosts the world largest Open Access
+        initiative: SCOAP3. The Sponsoring Consortium for Open Access Publishing in
+        Particle Physics started operation in 2014 and has since supported the publication
+        of 20,000 Open Access articles in the field of particle physics, at no direct
+        cost, nor burden, for individual authors worldwide. SCOAP3 is made possible
+        by a 3000-institute strong partnership, where libraries re-direct funds previously
+        used for subscriptions to \u2018flip\u2019 articles to \u2018Gold Open Access\u2019.
+        With its recent expansion, the initiative now covers about 90% of the journal
+        literature of the field. This article describes the economic principles of
+        SCOAP3, the collaborative approach of the partnership, and finally summarizes
+        financial results after four years of successful operation.</jats:p>\r\n                </jats:abstract>\r\n
+        \               <publication_date media_type=\"online\">\r\n                  <month>04</month>\r\n
+        \                 <day>09</day>\r\n                  <year>2018</year>\r\n
+        \               </publication_date>\r\n                <pages>\r\n                  <first_page>15</first_page>\r\n
+        \               </pages>\r\n                <publisher_item>\r\n                  <identifier
+        id_type=\"pii\">publications6020015</identifier>\r\n                </publisher_item>\r\n
+        \               <crossmark>\r\n                  <crossmark_policy>10.3390/mdpi_crossmark_policy</crossmark_policy>\r\n
+        \                 <custom_metadata>\r\n                    <program xmlns=\"http://www.crossref.org/AccessIndicators.xsd\">\r\n
+        \                     <free_to_read />\r\n                      <license_ref
+        applies_to=\"vor\">https://creativecommons.org/licenses/by/4.0/</license_ref>\r\n
+        \                   </program>\r\n                  </custom_metadata>\r\n
+        \               </crossmark>\r\n                <doi_data>\r\n                  <doi>10.3390/publications6020015</doi>\r\n
+        \                 <resource>https://www.mdpi.com/2304-6775/6/2/15</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>https://www.mdpi.com/2304-6775/6/2/15/pdf</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"ref_1\">\r\n
+        \                   <unstructured_citation>(2018, February 20). CERN Convention
+        for the Establishment of a European Organization for Nuclear Research. Available
+        online: https://council.web.cern.ch/en/content/convention-establishment-european-organization-nuclear-research.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_2\">\r\n
+        \                   <unstructured_citation>(2018, February 20). CERN Member
+        States. Available online: http://www.webcitation.org/6xNGDH2oU.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_3\">\r\n
+        \                   <unstructured_citation>(2018, February 20). CERN Distribution
+        of all CERN Users by Location of Institutes on 5 July 2017. Available online:
+        https://cds.cern.ch/record/2290407.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref_4\">\r\n                    <author>Heuer</author>\r\n
+        \                   <article_title>Innovation in Scholarly Communication:
+        Vision and Projects from High-Energy Physics</article_title>\r\n                    <journal_title>Inf.
+        Serv. Use</journal_title>\r\n                    <cYear>2008</cYear>\r\n                    <volume>28</volume>\r\n
+        \                   <first_page>83</first_page>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref_5\">\r\n                    <unstructured_citation>Goldschmidt-Clermont,
+        L. (2018, February 21). Communication Patterns in High-Energy Physics. Available
+        online: http://webzine.web.cern.ch/webzine/6/papers/1/index.html.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_6\">\r\n
+        \                   <doi provider=\"crossref\">10.1038/nphys3862</doi>\r\n
+        \                   <unstructured_citation>(2016). Editorial: Keep Posting.
+        Nat. Phys., 12, 719. Available online: https://www.nature.com/articles/nphys3862.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_7\">\r\n
+        \                   <unstructured_citation>Berners-Lee, T.J. (2018, February
+        20). Information Management: A Proposal. Available online: https://cds.cern.ch/record/369245.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_8\">\r\n
+        \                   <doi provider=\"crossref\">10.21428/93b40405.a0e5410c</doi>\r\n
+        \                   <unstructured_citation>Suber, P. (2012). What is Open
+        Access. Open Access, MIT Press.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref_9\">\r\n                    <author>Mele</author>\r\n
+        \                   <article_title>Citing and Reading Behaviours in High-Energy
+        Physics</article_title>\r\n                    <journal_title>Scientometrics</journal_title>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <doi provider=\"crossref\">10.1007/s11192-009-0111-1</doi>\r\n
+        \                   <volume>84</volume>\r\n                    <first_page>345</first_page>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_10\">\r\n
+        \                   <unstructured_citation>Bianco, S., Ellestad, O.H., Ferreira,
+        P., Friend, F., Gargiulo, P., Hanania, R., Henrot-Versille, S., Holtkamp,
+        A., Igo-Kemenes, P., and Jarroux-Declais, D. (2018, February 21). Towards
+        Open Access Publishing in High Energy Physics: Report of the SCOAP3 Working
+        Party. Available online: https://scoap3.org/files/Working_Party_Report.pdf.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_11\">\r\n
+        \                   <unstructured_citation>(2018, February 20). SCOAP3 Invitation
+        to Tender\u2014Technical Specification. Available online: https://scoap3.org/files/Technical_Specification.pdf.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_12\">\r\n
+        \                   <unstructured_citation>(2018, January 17). RCUK Policy
+        on Open Access. Available online: http://www.rcuk.ac.uk/documents/documents/rcukopenaccesspolicy-pdf/.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_13\">\r\n
+        \                   <unstructured_citation>(2018, February 20). FWF Open Access
+        Policy. Available online: http://www.webcitation.org/6xNFwtASf.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_14\">\r\n
+        \                   <unstructured_citation>Krause, J., Lindqvist, C.M., and
+        Mele, S. (2018, February 20). Quantitative Study of the Geographical Distribution
+        of the Authorship of High-Energy Physics Journals. Available online: https://cds.cern.ch/record/1033099.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_15\">\r\n
+        \                   <unstructured_citation>(2018, February 20). SCOAP3 Participating
+        Countries. Available online: http://www.webcitation.org/6xNFlBz9R.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_16\">\r\n
+        \                   <unstructured_citation>(2018, February 20). What is SCOAP3:
+        Governance. Available online: http://www.webcitation.org/6xNFpARKE.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_17\">\r\n
+        \                   <unstructured_citation>Romeu, C., Gentil-Beccot, A., Kohls,
+        A., Mansuy, A., Mele, S., and Vesper, M. (2018, February 20). The SCOAP3 Initiative
+        and the Open Access Article-Processing-Charge Market: Global Partnership and
+        Competition Improve Value in the Dissemination of Science. Available online:
+        https://cds.cern.ch/record/1735210/.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref_18\">\r\n                    <unstructured_citation>(2018,
+        February 20). SCOAP3 Phase 1 Journals. Available online: http://www.webcitation.org/6xNG2CUt1.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_19\">\r\n
+        \                   <unstructured_citation>Ahlborn, B., Ambler, C., Andrae,
+        M., Apel, J., Becker, H.-G., Bertelmann, R., Beucke, D., Blume, P., Blumtritt,
+        U., and Braun, K. (2018). Datasets on Fee-Based Open Access Publishing across
+        German Institutions, Bielefeld University.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref_20\">\r\n                    <unstructured_citation>Shamash,
+        K. (2018, January 15). Article Processing Charges (APCs) and Subscriptions\u2014Monitoring
+        Open Access Costs. Available online: https://www.jisc.ac.uk/sites/default/files/apc-and-subscriptions-report.pdf.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_21\">\r\n
+        \                   <unstructured_citation>(2018, January 15). SCOAP3 Forum
+        2017 Presentation. Available online: https://scoap3.org/wp-content/uploads/2017/12/Webinar-Dec-2017.pdf.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_22\">\r\n
+        \                   <unstructured_citation>(2018, January 17). InspireHEP.
+        Available online: http://inspirehep.net/?ln=en.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref_23\">\r\n
+        \                   <unstructured_citation>(2018, February 20). SCOAP3 News:
+        APS Joins SCOAP3. Available online: http://www.webcitation.org/6xNFQb5iD.</unstructured_citation>\r\n
+        \                 </citation>\r\n                </citation_list>\r\n              </journal_article>\r\n
+        \           </journal>\r\n          </crossref>\r\n        </doi_record>\r\n
+        \     </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:46 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.3390
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.3390\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dcaa18eff950-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:47 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=S6SsOqio775IKpUZU9IVBvwumqkSu4viCzXRU2pAI5inhQV1VRGOLorM3H1FISt%2Ft3FATur2FgNuX78DSaVOqjxF6C%2B5Zcw8tbVTgOsoP%2FTEkX0fkI3f404C4CQrIhajZL1wqU8%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -1,0 +1,797 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1163/1937240x-00002096/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"journal_article\">10.1163/1937240X-00002096</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Oxford University
+        Press (OUP)</crm-item>\r\n        <crm-item name=\"prefix-name\" type=\"string\">Oxford
+        University Press</crm-item>\r\n        <crm-item name=\"member-id\" type=\"number\">286</crm-item>\r\n
+        \       <crm-item name=\"citation-id\" type=\"number\">58684473</crm-item>\r\n
+        \       <crm-item name=\"journal-id\" type=\"number\">55701</crm-item>\r\n
+        \       <crm-item name=\"deposit-timestamp\" type=\"number\">201509251124380000</crm-item>\r\n
+        \       <crm-item name=\"owner-prefix\" type=\"string\">10.1093</crm-item>\r\n
+        \       <crm-item name=\"last-update\" type=\"date\">2024-05-01T11:38:01Z</crm-item>\r\n
+        \       <crm-item name=\"created\" type=\"date\">2012-11-20T13:22:49Z</crm-item>\r\n
+        \       <crm-item name=\"citedby-count\" type=\"number\">26</crm-item>\r\n
+        \       <doi_record>\r\n          <crossref xmlns=\"http://www.crossref.org/xschema/1.1\"
+        xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n
+        \           <journal>\r\n              <journal_metadata language=\"en\">\r\n
+        \               <full_title xmlns:foaf=\"http://xmlns.com/foaf/0.1/\" xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\">Journal
+        of Crustacean Biology</full_title>\r\n                <issn xmlns:foaf=\"http://xmlns.com/foaf/0.1/\"
+        xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\" media_type=\"print\">0278-0372</issn>\r\n
+        \               <issn xmlns:foaf=\"http://xmlns.com/foaf/0.1/\" xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\"
+        media_type=\"electronic\">1937-240X</issn>\r\n              </journal_metadata>\r\n
+        \             <journal_issue>\r\n                <publication_date xmlns:foaf=\"http://xmlns.com/foaf/0.1/\"
+        xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\" media_type=\"print\">\r\n
+        \                 <month>01</month>\r\n                  <day>01</day>\r\n
+        \                 <year>2012</year>\r\n                </publication_date>\r\n
+        \               <journal_volume>\r\n                  <volume xmlns:foaf=\"http://xmlns.com/foaf/0.1/\"
+        xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\">32</volume>\r\n                </journal_volume>\r\n
+        \               <issue xmlns:foaf=\"http://xmlns.com/foaf/0.1/\" xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\">6</issue>\r\n
+        \             </journal_issue>\r\n              <journal_article publication_type=\"full_text\">\r\n
+        \               <titles xmlns:foaf=\"http://xmlns.com/foaf/0.1/\" xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\">\r\n
+        \                 <title>Global distribution of Fabaeformiscandona subacuta:
+        an\_exotic\_invasive Ostracoda on the Iberian Peninsula?</title>\r\n                </titles>\r\n
+        \               <contributors xmlns:foaf=\"http://xmlns.com/foaf/0.1/\" xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\">\r\n
+        \                 <person_name sequence=\"additional\" contributor_role=\"author\">\r\n
+        \                   <given_name>Francesc</given_name>\r\n                    <surname>Mesquita-Joanes</surname>\r\n
+        \                 </person_name>\r\n                  <person_name sequence=\"additional\"
+        contributor_role=\"author\">\r\n                    <given_name>Josep A.</given_name>\r\n
+        \                   <surname>Aguilar-Alberola</surname>\r\n                  </person_name>\r\n
+        \                 <person_name sequence=\"additional\" contributor_role=\"author\">\r\n
+        \                   <given_name>Eugene I.</given_name>\r\n                    <surname>Schornikov</surname>\r\n
+        \                 </person_name>\r\n                  <person_name sequence=\"additional\"
+        contributor_role=\"author\">\r\n                    <given_name>Juan</given_name>\r\n
+        \                   <surname>Rueda</surname>\r\n                  </person_name>\r\n
+        \                 <person_name sequence=\"additional\" contributor_role=\"author\">\r\n
+        \                   <given_name>Robin J.</given_name>\r\n                    <surname>Smith</surname>\r\n
+        \                 </person_name>\r\n                  <person_name sequence=\"first\"
+        contributor_role=\"author\">\r\n                    <given_name>Andreu</given_name>\r\n
+        \                   <surname>Escriv\xE0</surname>\r\n                  </person_name>\r\n
+        \                 <person_name sequence=\"additional\" contributor_role=\"author\">\r\n
+        \                   <given_name>Takahiro</given_name>\r\n                    <surname>Kamiya</surname>\r\n
+        \                 </person_name>\r\n                  <person_name sequence=\"additional\"
+        contributor_role=\"author\">\r\n                    <given_name>Ivana</given_name>\r\n
+        \                   <surname>Karanovic</surname>\r\n                  </person_name>\r\n
+        \               </contributors>\r\n                <publication_date xmlns:foaf=\"http://xmlns.com/foaf/0.1/\"
+        xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\" media_type=\"print\">\r\n
+        \                 <month>01</month>\r\n                  <day>01</day>\r\n
+        \                 <year>2012</year>\r\n                </publication_date>\r\n
+        \               <pages xmlns:foaf=\"http://xmlns.com/foaf/0.1/\" xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\">\r\n
+        \                 <first_page>949</first_page>\r\n                  <last_page>961</last_page>\r\n
+        \               </pages>\r\n                <doi_data xmlns:foaf=\"http://xmlns.com/foaf/0.1/\"
+        xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\">\r\n                  <doi>10.1163/1937240X-00002096</doi>\r\n
+        \                 <resource>https://academic.oup.com/jcb/article-lookup/doi/10.1163/1937240X-00002096</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>http://academic.oup.com/jcb/article-pdf/32/6/949/10336473/jcb0949.pdf</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"bibr1\">\r\n
+        \                   <journal_title>Rozpravy Ceskoslovenske Akademie Ved, Rada
+        Matematickych A Prirodnich Ved</journal_title>\r\n                    <author>Absolon</author>\r\n
+        \                   <volume>88</volume>\r\n                    <issue>5</issue>\r\n
+        \                   <first_page>1</first_page>\r\n                    <cYear>1978</cYear>\r\n
+        \                   <article_title>Die Gattung Candonaim Quartar von Europa</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr2\">\r\n
+        \                   <journal_title>Oecologia aquatica</journal_title>\r\n
+        \                   <author>Armengol</author>\r\n                    <volume>3</volume>\r\n
+        \                   <first_page>3</first_page>\r\n                    <cYear>1978</cYear>\r\n
+        \                   <article_title>Los crust\xE1ceos del plancton de los embalses
+        espa\xF1oles</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr3\">\r\n                    <journal_title>Archiv f\xFCr Hydrobiologie/Suppl.</journal_title>\r\n
+        \                   <author>Baltan\xE1s</author>\r\n                    <volume>90</volume>\r\n
+        \                   <first_page>419</first_page>\r\n                    <cYear>1992</cYear>\r\n
+        \                   <article_title>A contribution to the knowledge of cypridid
+        ostracode fauna (Crustacea, Ostracoda, Cyprididae) on the Iberian peninsula,
+        and a comparison with adjacent areas</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr4\">\r\n                    <volume_title>Lista
+        faun\xEDstica y Bibliogr\xE1fica de los ostr\xE1codos no marinos (Crustacea,
+        Ostracoda) de la Pen\xEDnsula Ib\xE9rica, Islas Baleares e Islas Canarias</volume_title>\r\n
+        \                   <author>Baltan\xE1s</author>\r\n                    <cYear>1996</cYear>\r\n
+        \                   <series_title>Listas de la Flora y Fauna de las Aguas
+        Continentales de la Pen\xEDnsula Ib\xE9rica, N\xB0\_12</series_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr5\">\r\n
+        \                   <journal_title>Ethology Ecology and Evolution</journal_title>\r\n
+        \                   <author>Beisel</author>\r\n                    <volume>13</volume>\r\n
+        \                   <first_page>193</first_page>\r\n                    <cYear>2001</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1080/08927014.2001.9522785</doi>\r\n
+        \                   <article_title>The elusive model of a biological invasion
+        process: time to take differences among aquatic and terrestrial ecosystems
+        into account?</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr6\">\r\n                    <journal_title>Annual Review of Ecology
+        and Systematics</journal_title>\r\n                    <author>Bilton</author>\r\n
+        \                   <volume>32</volume>\r\n                    <first_page>159</first_page>\r\n
+        \                   <cYear>2001</cYear>\r\n                    <doi provider=\"crossref\">10.1146/annurev.ecolsys.32.081501.114016</doi>\r\n
+        \                   <article_title>Dispersal in freshwater invertebrates</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr7\">\r\n
+        \                   <volume_title>Freshwater Ostracoda. Fauna of the USSR,
+        Crustacea</volume_title>\r\n                    <author>Bronshtein</author>\r\n
+        \                   <volume>Vol. II</volume>\r\n                    <cYear>1947</cYear>\r\n
+        \                   <series_title>Russian Translations Series 64</series_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr8\">\r\n
+        \                   <journal_title>Oecologia</journal_title>\r\n                    <author>C\xE1ceres</author>\r\n
+        \                   <volume>131</volume>\r\n                    <first_page>402</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi provider=\"crossref\">10.1007/s00442-002-0897-5</doi>\r\n
+        \                   <article_title>Blowing in the wind: a field test of overland
+        dispersal and colonization by aquatic invertebrates</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr9\">\r\n                    <journal_title>Zootaxa</journal_title>\r\n
+        \                   <author>Chang</author>\r\n                    <volume>3161</volume>\r\n
+        \                   <first_page>1</first_page>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.11646/zootaxa.3161.1.1</doi>\r\n
+        \                   <article_title>Nonmarine ostracods (Crustacea) from South
+        Korea, including a description of a new species of TanycyprisTriebel (Cyprididae,
+        Cypricercinae)</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr10\">\r\n                    <journal_title>Hydrobiologia</journal_title>\r\n
+        \                   <author>Chapman</author>\r\n                    <volume>22</volume>\r\n
+        \                   <first_page>1</first_page>\r\n                    <cYear>1963</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1007/BF00039679</doi>\r\n
+        \                   <article_title>A review of the freshwater ostracods of
+        New Zealand</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr11\">\r\n                    <volume_title>Atlas of Animals in China,
+        Crustacea, Subclass, Ostracoda</volume_title>\r\n                    <author>Chen</author>\r\n
+        \                   <first_page>48</first_page>\r\n                    <cYear>1982</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr12\">\r\n
+        \                   <volume_title>Bio-invasi\xF3n del Mejill\xF3n Dorado en
+        el Continente Americano</volume_title>\r\n                    <author>Costa
+        Fernandes</author>\r\n                    <first_page>43</first_page>\r\n
+        \                   <cYear>2006</cYear>\r\n                    <article_title>Agua
+        de lastre como v\xEDa de introducci\xF3n de especies a nivel global</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr13\">\r\n
+        \                   <volume_title>United States Exploring Expedition During
+        the Years 1838, 1839, 1840, 1841, 1842, Under the Command of Charles Wilkes,
+        U.S.N.</volume_title>\r\n                    <author>Dana</author>\r\n                    <volume>Vol.\_13</volume>\r\n
+        \                   <cYear>1852</cYear>\r\n                    <article_title>Crustacea.
+        Part I</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr14\">\r\n                    <journal_title>Zoologischer Anzeiger</journal_title>\r\n
+        \                   <author>Dubowsky</author>\r\n                    <volume>65</volume>\r\n
+        \                   <first_page>269</first_page>\r\n                    <cYear>1926</cYear>\r\n
+        \                   <article_title>Bemerkungen \xFCber einige Ostracoden des
+        Sewerny-Donetz-Bassins</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr15\">\r\n                    <journal_title>Proceedings
+        of the Zoological Society of London</journal_title>\r\n                    <author>Dunker</author>\r\n
+        \                   <volume>24</volume>\r\n                    <first_page>358</first_page>\r\n
+        \                   <cYear>1856</cYear>\r\n                    <article_title>Mytilacea
+        nova collectionis Cumingianae</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr16\">\r\n                    <journal_title>Freshwater
+        Biology</journal_title>\r\n                    <author>Elvira</author>\r\n
+        \                   <volume>33</volume>\r\n                    <first_page>103</first_page>\r\n
+        \                   <cYear>1995</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1365-2427.1995.tb00390.x</doi>\r\n
+        \                   <article_title>Native and exotic freshwater fishes in
+        Spanish river basins</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr17\">\r\n                    <journal_title>Journal
+        of Fish Biology</journal_title>\r\n                    <author>Elvira</author>\r\n
+        \                   <volume>59</volume>\r\n                    <first_page>323</first_page>\r\n
+        \                   <cYear>2001</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1095-8649.2001.tb01393.x</doi>\r\n
+        \                   <article_title>Freshwater fish introductions in Spain:
+        facts and figures at the beginning of the 21st century</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr18\">\r\n
+        \                   <volume_title>Biodiversitat del Zoopl\xE0ncton i Microzoobentos
+        a les Aig\xFCes Continentals de Vinar\xF2s i el Baix Maestrat</volume_title>\r\n
+        \                   <author>Escriv\xE0</author>\r\n                    <cYear>2011</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr19\">\r\n
+        \                   <journal_title>Fauna Hungariae, Magyarorsz\xE1g \xC1llatvil\xE1ga</journal_title>\r\n
+        \                   <author>Farkas</author>\r\n                    <volume>39</volume>\r\n
+        \                   <issue>4/3</issue>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1958</cYear>\r\n                    <article_title>Kagyl\xF3sr\xE1kok
+        (Ostracoda)</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr20\">\r\n                    <journal_title>Freshwater Biology</journal_title>\r\n
+        \                   <author>Figuerola</author>\r\n                    <volume>47</volume>\r\n
+        \                   <first_page>483</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1046/j.1365-2427.2002.00829.x</doi>\r\n
+        \                   <article_title>Dispersal of aquatic organisms by waterbirds:
+        a review of past research and priorities for future studies</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr21\">\r\n
+        \                   <journal_title>Aquatic Sciences</journal_title>\r\n                    <author>Frisch</author>\r\n
+        \                   <volume>69</volume>\r\n                    <first_page>568</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi provider=\"crossref\">10.1007/s00027-007-0915-0</doi>\r\n
+        \                   <article_title>High dispersal capacity of a broad spectrum
+        of aquatic invertebrates via waterbirds</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr22\">\r\n                    <volume_title>Neumark-Gr\xF6bern.
+        Beitr\xE4ge zur Jagd des mittlepal\xE4olithischen Menschen</volume_title>\r\n
+        \                   <author>Fuhrmann</author>\r\n                    <first_page>161</first_page>\r\n
+        \                   <cYear>1990</cYear>\r\n                    <series_title>Ver\xF6ffentlichungen
+        des Landesmuseums f\xFCr Vorgeschichte 43</series_title>\r\n                    <article_title>Die
+        Aussage der Ostrakodenfauna zum Sedimentationsablauf im Intergalzialbecken,
+        zur klimatischen Entwicklung und zur stratigraphischen Stellung des Interglazials
+        von Neumark-Nord (Geiseltal)</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr23\">\r\n                    <volume_title>Biological
+        Invaders in Inland Waters: Profiles, Distribution and Threats</volume_title>\r\n
+        \                   <author>Garc\xEDa-Berthou</author>\r\n                    <first_page>123</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi provider=\"crossref\">10.1007/978-1-4020-6029-8_6</doi>\r\n
+        \                   <article_title>Non-indigenous animal species naturalized
+        in Iberian inland waters</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr24\">\r\n                    <journal_title>Biological
+        Invasions</journal_title>\r\n                    <author>Geiger</author>\r\n
+        \                   <volume>7</volume>\r\n                    <first_page>49</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <doi provider=\"crossref\">10.1007/s10530-004-9635-8</doi>\r\n
+        \                   <article_title>Impacts of an introduced Crustacean on
+        the trophic webs of Mediterranean wetlands</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr25\">\r\n                    <volume_title>Biological
+        Invaders in Inland Waters: Profiles, Distribution and Threats</volume_title>\r\n
+        \                   <author>Gherardi</author>\r\n                    <first_page>3</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi provider=\"crossref\">10.1007/978-1-4020-6029-8_1</doi>\r\n
+        \                   <article_title>Biological invasions in inland waters:
+        an overview</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr26\">\r\n                    <journal_title>Proceedings of the Academy
+        of Natural Sciences of Philadelphia</journal_title>\r\n                    <author>Girard</author>\r\n
+        \                   <volume>6</volume>\r\n                    <first_page>87</first_page>\r\n
+        \                   <cYear>1852</cYear>\r\n                    <article_title>A
+        revision of the North American Astaci, with observations on their habits and
+        geographic distribution</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr27\">\r\n                    <journal_title>Acta
+        Oecologica</journal_title>\r\n                    <author>Green</author>\r\n
+        \                   <volume>23</volume>\r\n                    <first_page>177</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi provider=\"crossref\">10.1016/S1146-609X(02)01149-9</doi>\r\n
+        \                   <article_title>Implications of waterbird ecology for the
+        dispersal of aquatic organisms</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr28\">\r\n                    <journal_title>Freshwater
+        Biology</journal_title>\r\n                    <author>Green</author>\r\n
+        \                   <volume>53</volume>\r\n                    <first_page>380</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1365-2427.2007.01901.x</doi>\r\n
+        \                   <article_title>The potential role of waterbirds in dispersing
+        invertebrates and plants in arid Australia</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr29\">\r\n                    <journal_title>Scopolia</journal_title>\r\n
+        \                   <author>Griffiths</author>\r\n                    <volume>34</volume>\r\n
+        \                   <first_page>1</first_page>\r\n                    <cYear>1995</cYear>\r\n
+        \                   <article_title>European quaternary freshwater Ostracoda:
+        a biostratigraphic and palaeobiographic primer</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr30\">\r\n                    <journal_title>Miscellanea
+        Zoologica Hungarica</journal_title>\r\n                    <author>Gy\xF6re</author>\r\n
+        \                   <volume>3</volume>\r\n                    <first_page>65</first_page>\r\n
+        \                   <cYear>1985</cYear>\r\n                    <article_title>Three
+        ostracod species from Lake Velence new to the fauna of Hungary</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr31\">\r\n
+        \                   <journal_title>Sitzungsberichte der Gesellschaft Naturforschender
+        Freunde zu Berlin</journal_title>\r\n                    <author>Hartwig</author>\r\n
+        \                   <volume>1900</volume>\r\n                    <issue>5</issue>\r\n
+        \                   <first_page>149</first_page>\r\n                    <cYear>1900</cYear>\r\n
+        \                   <article_title>\xDCber eine neue Candonader Provinz Brandenburg:
+        Candona holzkampfinov. spec.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr32\">\r\n                    <journal_title>Sitzungsberichte
+        der Gesellschaft Naturforschender Freunde zu Berlin</journal_title>\r\n                    <author>Hartwig</author>\r\n
+        \                   <volume>1901</volume>\r\n                    <issue>4</issue>\r\n
+        \                   <first_page>87</first_page>\r\n                    <cYear>1901</cYear>\r\n
+        \                   <article_title>Die Arten der Ostracoden. Unterfamilie
+        Candoninae der Provinz Brandenburg</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr33\">\r\n                    <journal_title>Bulletin
+        Fran\xE7ais de la P\xEAche et de la Pisciculture</journal_title>\r\n                    <author>Holdich</author>\r\n
+        \                   <volume>367</volume>\r\n                    <issue>4</issue>\r\n
+        \                   <first_page>611</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1051/kmae:2002055</doi>\r\n
+        \                   <article_title>Distribution of crayfish in Europe and
+        some adjoining countries</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr34\">\r\n                    <volume_title>Biological
+        Invaders in Inland Waters: Profiles, Distribution and Threats</volume_title>\r\n
+        \                   <author>Holdich</author>\r\n                    <first_page>29</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi provider=\"crossref\">10.1007/978-1-4020-6029-8_2</doi>\r\n
+        \                   <article_title>Invasive crustaceans in European inland
+        waters</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr35\">\r\n                    <journal_title>Bollettino della Societa
+        Paleontologica Italiana</journal_title>\r\n                    <author>Horne</author>\r\n
+        \                   <volume>43</volume>\r\n                    <issue>1-2</issue>\r\n
+        \                   <first_page>297</first_page>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <article_title>First British record of Potamocypris humilis(Sars,
+        1924), a freshwater ostracod with a disjunct distribution in northern Europe
+        and southern Africa</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr36\">\r\n                    <journal_title>Zoological Journal of
+        the Linnean Society</journal_title>\r\n                    <author>Horne</author>\r\n
+        \                   <volume>142</volume>\r\n                    <first_page>253</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1096-3642.2004.00134.x</doi>\r\n
+        \                   <article_title>The first British record and a new species
+        of the superfamily Terrestricytheroidea (Crustacea, Ostracoda): morphology,
+        ontogeny, lifestyle and phylogeny</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr37\">\r\n                    <volume_title>Cretaceous-Quaternary
+        Ostracode Fauna from Jiangsu</volume_title>\r\n                    <author>Hou</author>\r\n
+        \                   <cYear>1982</cYear>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr38\">\r\n                    <journal_title>Memoirs
+        Institute of Geology and Paleontology, Academia Sinica</journal_title>\r\n
+        \                   <author>Huang</author>\r\n                    <volume>21</volume>\r\n
+        \                   <first_page>86</first_page>\r\n                    <cYear>1985</cYear>\r\n
+        \                   <article_title>Pleistocene Ostracoda from middle and lower
+        reaches of Sanggan River Valley and its geographical significance</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr39\">\r\n
+        \                   <journal_title>Acta Palaeontologica Sinica</journal_title>\r\n
+        \                   <author>Huang</author>\r\n                    <volume>30</volume>\r\n
+        \                   <first_page>728</first_page>\r\n                    <cYear>1991</cYear>\r\n
+        \                   <article_title>Ostracod from late Pleistocene deposits
+        in Sanggan river valley</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr40\">\r\n                    <journal_title>Eesti
+        NSV Teaduste Akadeemia Toimetised, Bioloogia</journal_title>\r\n                    <author>J\xE4rvek\xFClg</author>\r\n
+        \                   <volume>8</volume>\r\n                    <first_page>2</first_page>\r\n
+        \                   <cYear>1959</cYear>\r\n                    <article_title>Andmeid
+        Eesti magevete karpv\xE4hiliste (Ostracoda) fauna kohta</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr41\">\r\n
+        \                   <volume_title>The Biodiversity Crisis and Crustacea</volume_title>\r\n
+        \                   <author>Ja\u017Ad\u017Aewski</author>\r\n                    <first_page>55</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <series_title>Crustacean
+        Issues 12</series_title>\r\n                    <article_title>Immigration
+        history and present distribution of alien crustaceans in Polish waters</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr42\">\r\n
+        \                   <journal_title>Biological Conservation</journal_title>\r\n
+        \                   <author>Johnson</author>\r\n                    <volume>78</volume>\r\n
+        \                   <first_page>23</first_page>\r\n                    <cYear>1996</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1016/0006-3207(96)00015-8</doi>\r\n
+        \                   <article_title>Geographic spread of exotic species: ecological
+        lessons and opportunities from the invasion of the zebra mussel</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr43\">\r\n
+        \                   <journal_title>Aquatic Sciences</journal_title>\r\n                    <author>Juli\xE0</author>\r\n
+        \                   <volume>60</volume>\r\n                    <first_page>279</first_page>\r\n
+        \                   <cYear>1998</cYear>\r\n                    <doi provider=\"crossref\">10.1007/s000270050042</doi>\r\n
+        \                   <article_title>Origin and recent trophic evolution in
+        the Spanish mountain lake La Cruz</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr44\">\r\n                    <volume_title>Histoiredes
+        Monocles qui se Trouvent aux Environs de Gen\xE8ve</volume_title>\r\n                    <author>Jurine</author>\r\n
+        \                   <cYear>1820</cYear>\r\n                    <doi provider=\"crossref\">10.5962/bhl.title.10137</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr45\">\r\n
+        \                   <volume_title>Candoninae Ostracodes from the Pilbara Region
+        in Western Australia</volume_title>\r\n                    <author>Karanovic</author>\r\n
+        \                   <volume>7</volume>\r\n                    <cYear>2007</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1163/ej.9789004156937.i-434</doi>\r\n
+        \                   <series_title>Crustaceana Monographs</series_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr46\">\r\n
+        \                   <journal_title>Annales de Limnologie-International Journal
+        of Limnology</journal_title>\r\n                    <author>Karanovic</author>\r\n
+        \                   <volume>48</volume>\r\n                    <first_page>63</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <doi provider=\"crossref\">10.1051/limn/2011061</doi>\r\n
+        \                   <article_title>When anthropogenic translocation meets
+        cryptic speciation globalised bouillon originates; molecular variability of
+        the cosmopolitan freshwater cyclopoid Macrocyclops albidus(Crustacea: Copepoda)</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr47\">\r\n
+        \                   <journal_title>Biological Invasions</journal_title>\r\n
+        \                   <author>Karatayev</author>\r\n                    <volume>9</volume>\r\n
+        \                   <first_page>161</first_page>\r\n                    <cYear>2007</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1007/s10530-006-9013-9</doi>\r\n
+        \                   <article_title>Changes in global economies and trade:
+        the potential spread of exotic freshwater bivalves</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr48\">\r\n                    <journal_title>Molecular
+        Ecology</journal_title>\r\n                    <author>Kelly</author>\r\n
+        \                   <volume>15</volume>\r\n                    <first_page>3641</first_page>\r\n
+        \                   <cYear>2006</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1365-294X.2006.03012.x</doi>\r\n
+        \                   <article_title>Contrasting patterns in genetic diversity
+        following multiple invasions of fresh and brackish waters</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr49\">\r\n
+        \                   <journal_title>Sonderver\xF6ffentlichungen des Geologischen
+        Institut der Universit\xE4t zu K\xF6ln</journal_title>\r\n                    <author>Kempf</author>\r\n
+        \                   <volume>38</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1980</cYear>\r\n                    <article_title>Index
+        and bibliography of nonmarine Ostracoda. Bibliography A. Part 4</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr50\">\r\n
+        \                   <journal_title>Sonderver\xF6ffentlichungen des Geologischen
+        Institut der Universit\xE4t zu K\xF6ln</journal_title>\r\n                    <author>Kempf</author>\r\n
+        \                   <volume>35</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1980</cYear>\r\n                    <article_title>Index
+        and bibliography of nonmarine Ostracoda. Index\_A. Part 1</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr51\">\r\n
+        \                   <journal_title>Sonderver\xF6ffentlichungen des Geologischen
+        Institut der Universit\xE4t zu K\xF6ln</journal_title>\r\n                    <author>Kempf</author>\r\n
+        \                   <volume>36</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1980</cYear>\r\n                    <article_title>Index
+        and bibliography of nonmarine Ostracoda. Index\_B. Part 2</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr52\">\r\n
+        \                   <journal_title>Sonderver\xF6ffentlichungen des Geologischen
+        Institut der Universit\xE4t zu K\xF6ln</journal_title>\r\n                    <author>Kempf</author>\r\n
+        \                   <volume>37</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1980</cYear>\r\n                    <article_title>Index
+        and bibliography of nonmarine Ostracoda. Index\_C. Part 3</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr53\">\r\n
+        \                   <journal_title>Sonderver\xF6ffentlichungen des Geologischen
+        Institut der Universit\xE4t zu K\xF6ln</journal_title>\r\n                    <author>Kempf</author>\r\n
+        \                   <volume>77</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1991</cYear>\r\n                    <article_title>Index
+        and bibliography of nonmarine Ostracoda. Bibliography B. Part 5</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr54\">\r\n
+        \                   <journal_title>Sonderver\xF6ffentlichungen des Geologischen
+        Institut der Universit\xE4t zu K\xF6ln</journal_title>\r\n                    <author>Kempf</author>\r\n
+        \                   <volume>112</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <article_title>Index
+        and bibliography of nonmarine Ostracoda. Bibliography C. Part 9</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr55\">\r\n
+        \                   <journal_title>Sonderver\xF6ffentlichungen des Geologischen
+        Institut der Universit\xE4t zu K\xF6ln</journal_title>\r\n                    <author>Kempf</author>\r\n
+        \                   <volume>109</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <article_title>Index
+        and bibliography of nonmarine Ostracoda. Index A Supplement. Part 6</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr56\">\r\n
+        \                   <journal_title>Sonderver\xF6ffentlichungen des Geologischen
+        Institut der Universit\xE4t zu K\xF6ln</journal_title>\r\n                    <author>Kempf</author>\r\n
+        \                   <volume>110</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <article_title>Index
+        and bibliography of nonmarine Ostracoda. Index\_B Supplement 1. Part 7</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr57\">\r\n
+        \                   <journal_title>Sonderver\xF6ffentlichungen des Geologischen
+        Institut der Universit\xE4t zu K\xF6ln</journal_title>\r\n                    <author>Kempf</author>\r\n
+        \                   <volume>111</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <article_title>Index
+        and bibliography of nonmarine Ostracoda. Index\_C Supplement 1. Part 8</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr58\">\r\n
+        \                   <author>Kempf</author>\r\n                    <cYear>2002</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr59\">\r\n
+        \                   <author>Kempf</author>\r\n                    <cYear>2006</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr60\">\r\n
+        \                   <journal_title>Arbeiten Der Biolischen Wolga Station</journal_title>\r\n
+        \                   <author>Klie</author>\r\n                    <volume>9</volume>\r\n
+        \                   <first_page>35</first_page>\r\n                    <cYear>1926</cYear>\r\n
+        \                   <article_title>Zweiter Beitrag zur Kenntnis der S\xFCsswasser.
+        Ostracoden Russlands</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr61\">\r\n                    <journal_title>Die
+        Tierwelt Deutschlands und der angrenzenden Meersteile nach ihren Merkmalen
+        und nach ihrer Lebensweise</journal_title>\r\n                    <author>Klie</author>\r\n
+        \                   <volume>34</volume>\r\n                    <issue>1-4</issue>\r\n
+        \                   <first_page>1</first_page>\r\n                    <cYear>1938</cYear>\r\n
+        \                   <article_title>Krebstiere oder Crustacea, III: Ostracoda,
+        Muschelkrebse</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr62\">\r\n                    <journal_title>Journal of Vector Ecology</journal_title>\r\n
+        \                   <author>Kling</author>\r\n                    <volume>32</volume>\r\n
+        \                   <first_page>207</first_page>\r\n                    <cYear>2007</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.3376/1081-1710(2007)32[207:LMCIDV]2.0.CO;2</doi>\r\n
+        \                   <article_title>Larval mosquito communities in discarded
+        vehicle tires in a forested and unforested site: detritus type, amount, and
+        water nutrient differences</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr63\">\r\n                    <journal_title>Polskie
+        Archiwum Hydrobiologii</journal_title>\r\n                    <author>Kosmal</author>\r\n
+        \                   <volume>15</volume>\r\n                    <first_page>87</first_page>\r\n
+        \                   <cYear>1968</cYear>\r\n                    <article_title>On
+        the distribution of Ostracoda in the littoral of Lake Kisajno (Masurian Lake
+        District)</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr64\">\r\n                    <journal_title>Poseb Izd, Srp Akad
+        Nauka Umet, Odelene Prir-Math Nauka</journal_title>\r\n                    <author>Krsti\u0107</author>\r\n
+        \                   <volume>39</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1972</cYear>\r\n                    <article_title>Rod
+        Candona(Ostracoda) iz kongerijskikh slojeva juzhnog dela Panonskog Basena</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr65\">\r\n
+        \                   <volume_title>Histoire naturelle des animaux sans vertebres</volume_title>\r\n
+        \                   <author>Lamarck</author>\r\n                    <volume>Vol.\_6</volume>\r\n
+        \                   <cYear>1822</cYear>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr66\">\r\n                    <journal_title>Journal
+        of the Geological Society of Korea</journal_title>\r\n                    <author>Lee</author>\r\n
+        \                   <volume>36</volume>\r\n                    <first_page>435</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <article_title>Ostracod
+        fauna from the East Sea coast of Korea and their distribution. Preliminary
+        study on Ostracoda as an indicator of water pollution</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr67\">\r\n
+        \                   <journal_title>Journal of Vector Ecology</journal_title>\r\n
+        \                   <author>Madon</author>\r\n                    <volume>27</volume>\r\n
+        \                   <first_page>149</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <article_title>Introduction of Aedes albopictus(Skuse)
+        in southern California and potential for its establishment</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr68\">\r\n
+        \                   <author>Marco-Barba</author>\r\n                    <cYear>2010</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr69\">\r\n
+        \                   <volume_title>Encyclopedia of Inland Waters</volume_title>\r\n
+        \                   <author>Martens</author>\r\n                    <first_page>405</first_page>\r\n
+        \                   <cYear>2009</cYear>\r\n                    <doi provider=\"crossref\">10.1016/B978-012370626-3.00184-8</doi>\r\n
+        \                   <article_title>Ostracoda</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr70\">\r\n                    <journal_title>Hydrobiologia</journal_title>\r\n
+        \                   <author>Martens</author>\r\n                    <volume>595</volume>\r\n
+        \                   <first_page>185</first_page>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1007/s10750-007-9245-4</doi>\r\n
+        \                   <article_title>Global diversity of ostracods (Ostracoda,
+        Crustacea) in freshwater</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr71\">\r\n                    <author>Mazepova</author>\r\n
+        \                   <cYear>1990</cYear>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr72\">\r\n                    <journal_title>Journal
+        of Crustacean Biology</journal_title>\r\n                    <author>McKenzie</author>\r\n
+        \                   <volume>6</volume>\r\n                    <first_page>181</first_page>\r\n
+        \                   <cYear>1986</cYear>\r\n                    <doi provider=\"crossref\">10.2307/1547979</doi>\r\n
+        \                   <article_title>Man as an agent of crustacean passive dispersal
+        via useful plants \u2013 exemplified by Ostracoda ospiti esteriof the Italian
+        ricefiels ecosystem \u2013 and implications arising therefrom</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr73\">\r\n
+        \                   <volume_title>Freshwater Ostracoda of Western and Central
+        Europe</volume_title>\r\n                    <author>Meisch</author>\r\n                    <cYear>2000</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr74\">\r\n
+        \                   <journal_title>Crustaceana</journal_title>\r\n                    <author>Mezquita</author>\r\n
+        \                   <volume>70</volume>\r\n                    <first_page>504</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <doi provider=\"crossref\">10.1163/156854097X00087</doi>\r\n
+        \                   <article_title>New records of the genus FabaeformiscandonaKrsti\u0107,
+        1972 (Ostracoda) from the Iberian Peninsula</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr75\">\r\n                    <journal_title>Journal
+        of Crustacean Biology</journal_title>\r\n                    <author>Mezquita</author>\r\n
+        \                   <volume>19</volume>\r\n                    <first_page>344</first_page>\r\n
+        \                   <cYear>1999</cYear>\r\n                    <doi provider=\"crossref\">10.2307/1549241</doi>\r\n
+        \                   <article_title>Ecology and distribution of ostracods associated
+        with flowing waters in eastern Iberian Peninsula</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr76\">\r\n                    <volume_title>Das
+        Tierreich</volume_title>\r\n                    <author>M\xFCller</author>\r\n
+        \                   <volume>Vol.\_31</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1912</cYear>\r\n                    <article_title>Crustacea.
+        Ostracoda</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr77\">\r\n                    <author>M\xFCller</author>\r\n                    <cYear>1774</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr78\">\r\n
+        \                   <volume_title>Zoologiae danicae prodomus seu animalium
+        daniae et norvegiae indigenarum charactere, nomina et synonyma imprimis popularium</volume_title>\r\n
+        \                   <author>M\xFCller</author>\r\n                    <cYear>1776</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.5962/bhl.title.13268</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr79\">\r\n
+        \                   <journal_title>Journal of Animal Ecology</journal_title>\r\n
+        \                   <author>Myers</author>\r\n                    <volume>3</volume>\r\n
+        \                   <first_page>146</first_page>\r\n                    <cYear>1934</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.2307/1138</doi>\r\n                    <article_title>The
+        arthropod fauna of a Rice-Ship, trading from Burma to the West Indies</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr80\">\r\n
+        \                   <volume_title>The Migration Ecology of Birds</volume_title>\r\n
+        \                   <author>Newton</author>\r\n                    <cYear>2008</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr81\">\r\n
+        \                   <journal_title>Bulletin of the Biogeographical Society
+        of Japan</journal_title>\r\n                    <author>Okubo</author>\r\n
+        \                   <volume>45</volume>\r\n                    <first_page>39</first_page>\r\n
+        \                   <cYear>1990</cYear>\r\n                    <article_title>Sixteen
+        species of freshwater Ostracoda from Japan (freshwater Ostracoda from Japan,
+        XV)</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr82\">\r\n                    <author>Okubo</author>\r\n                    <cYear>2004</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr83\">\r\n
+        \                   <journal_title>Bulletin of the Biogeographical Society
+        of Japan</journal_title>\r\n                    <author>Okubo</author>\r\n
+        \                   <volume>44</volume>\r\n                    <first_page>105</first_page>\r\n
+        \                   <cYear>1989</cYear>\r\n                    <article_title>Freshwater
+        Ostracoda from Gunma Prefecture, Japan</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr84\">\r\n                    <volume_title>Reise
+        durch verschiedene Provinzen des Russischen Reichs</volume_title>\r\n                    <author>Pallas</author>\r\n
+        \                   <volume>Vol. 1</volume>\r\n                    <cYear>1771</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr85\">\r\n
+        \                   <journal_title>Travaux Scientifiques du Mus\xE9e National
+        d\u2019Histoire Naturelle de Luxembourg</journal_title>\r\n                    <author>Petkovski</author>\r\n
+        \                   <volume>23</volume>\r\n                    <first_page>57</first_page>\r\n
+        \                   <cYear>1996</cYear>\r\n                    <article_title>Species
+        of the genus StenocyprisSars, 1889 from the rice-fields of Macedonia</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr86\">\r\n
+        \                   <journal_title>Aquatic Conservation: Marine and Freshwater
+        Ecosystems</journal_title>\r\n                    <author>Poquet</author>\r\n
+        \                   <volume>18</volume>\r\n                    <first_page>280</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <doi provider=\"crossref\">10.1002/aqc.831</doi>\r\n
+        \                   <article_title>Loss of Ostracoda biodiversity in Western
+        Mediterranean wetlands</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr87\">\r\n                    <journal_title>Magazine
+        Gesellschaft Naturforschender Freunde zu Berlin, Neuesten Entdeckungen Gesammter
+        Naturkunde</journal_title>\r\n                    <author>Ramdohr</author>\r\n
+        \                   <volume>2</volume>\r\n                    <first_page>83</first_page>\r\n
+        \                   <cYear>1808</cYear>\r\n                    <article_title>\xDCber
+        die gattung CyprisM\xFCller und drei zu derselben geh\xF6rigen neue arten</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr88\">\r\n
+        \                   <journal_title>The Holocene</journal_title>\r\n                    <author>Reed</author>\r\n
+        \                   <volume>11</volume>\r\n                    <first_page>707</first_page>\r\n
+        \                   <cYear>2001</cYear>\r\n                    <doi provider=\"crossref\">10.1191/09596830195735</doi>\r\n
+        \                   <article_title>A multi-proxy record of Holocene climatic
+        change in southwestern Spain: the Laguna de Medina, C\xE1diz</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr89\">\r\n
+        \                   <journal_title>Journal of Limnology</journal_title>\r\n
+        \                   <author>Rossi</author>\r\n                    <volume>62</volume>\r\n
+        \                   <first_page>1</first_page>\r\n                    <cYear>2003</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.4081/jlimnol.2003.1</doi>\r\n
+        \                   <article_title>Ostracoda of the Italian ricefields thirty
+        years on: new synthesis and hypothesis</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr90\">\r\n                    <journal_title>Bolet\xEDn
+        de la Asociaci\xF3n Espa\xF1ola de Entomolog\xEDa</journal_title>\r\n                    <author>Rueda</author>\r\n
+        \                   <volume>30</volume>\r\n                    <first_page>9</first_page>\r\n
+        \                   <cYear>2006</cYear>\r\n                    <article_title>Contribuci\xF3n
+        al conocimiento de los crust\xE1ceos (Arthropoda, Crustacea) de las Malladas
+        de la Devesa del Parque Natural de la Albufera (Valencia)</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr91\">\r\n
+        \                   <journal_title>Annual Review of Ecology and Systematics</journal_title>\r\n
+        \                   <author>Sakai</author>\r\n                    <volume>32</volume>\r\n
+        \                   <first_page>305</first_page>\r\n                    <cYear>2001</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1146/annurev.ecolsys.32.081501.114037</doi>\r\n
+        \                   <article_title>The population biology of invasive species</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr92\">\r\n
+        \                   <volume_title>The Freshwater Entomostraca of the Cape
+        Province (Union of South Africa). Ostracoda</volume_title>\r\n                    <author>Sars</author>\r\n
+        \                   <cYear>1924</cYear>\r\n                    <series_title>Annals
+        of the South African Museum 20</series_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr93\">\r\n                    <journal_title>Journal
+        of Natural History</journal_title>\r\n                    <author>Savatenalinton</author>\r\n
+        \                   <volume>43</volume>\r\n                    <first_page>259</first_page>\r\n
+        \                   <cYear>2009</cYear>\r\n                    <doi provider=\"crossref\">10.1080/00222930802590885</doi>\r\n
+        \                   <article_title>On a freshwater species of the genus SanyuaniaZhao
+        and Han, 1980 (Crustacea, Ostracoda, Loxoconchidae) from Thailand, with a
+        discussion on morphological evolution of the freshwater Loxoconchidae</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr94\">\r\n
+        \                   <journal_title>Medical and Veterinary Entomology</journal_title>\r\n
+        \                   <author>Scholte</author>\r\n                    <volume>22</volume>\r\n
+        \                   <first_page>352</first_page>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1111/j.1365-2915.2008.00763.x</doi>\r\n
+        \                   <article_title>Accidental importation of the mosquito
+        Aedes albopictusinto the Netherlands: a survey of mosquito distribution and
+        the presence of dengue virus</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr95\">\r\n                    <volume_title>Far-Eastern
+        Marine Biosphere Reserve. Biota</volume_title>\r\n                    <author>Schornikov</author>\r\n
+        \                   <volume>Vol.\_2</volume>\r\n                    <first_page>458</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <article_title>Classis
+        Ostracoda \u2013 shelled Crustacea. Chapter III. Annotated list of biota of
+        the islands</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr96\">\r\n                    <volume_title>The State of Environment
+        and Biota of the Southwestern Part of Peter The Great Bay and the Tumen River
+        Mouth</volume_title>\r\n                    <author>Schornikov</author>\r\n
+        \                   <volume>Vol. 3</volume>\r\n                    <first_page>56</first_page>\r\n
+        \                   <cYear>2001</cYear>\r\n                    <article_title>Ostracods
+        of brackish and fresh waters of southwestern coast of Peter The Great Bay</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr97\">\r\n
+        \                   <journal_title>Inland Water Biology</journal_title>\r\n
+        \                   <author>Semenova</author>\r\n                    <volume>5</volume>\r\n
+        \                   <first_page>61</first_page>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1134/S199508291104016X</doi>\r\n
+        \                   <article_title>Ostracods (Crustacea and Ostracoda) in
+        the zooperiphyton of waterbodies and watercourses of Tyumen oblast (Western
+        Siberia)</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr98\">\r\n                    <journal_title>Journal of Natural History</journal_title>\r\n
+        \                   <author>Smith</author>\r\n                    <volume>42</volume>\r\n
+        \                   <first_page>2865</first_page>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1080/00222930802361030</doi>\r\n
+        \                   <article_title>Recent species of the Family Candonidae
+        (Ostracoda, Crustacea) from the ancient Lake Biwa, Central Japan</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr99\">\r\n
+        \                   <journal_title>Hydrobiologia</journal_title>\r\n                    <author>Smith</author>\r\n
+        \                   <volume>585</volume>\r\n                    <first_page>225</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi provider=\"crossref\">10.1007/s10750-007-0640-7</doi>\r\n
+        \                   <article_title>Copulatory behaviour and sexual morphology
+        of three FabaeformiscandonaKrsti\u0107, 1972 (Candoninae, Ostracoda, Crustacea)
+        species from Japan, including descriptions of two new species</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr100\">\r\n
+        \                   <volume_title>Fauna Slodkowodna Polski, Warzawa, Pozna\u0144</volume_title>\r\n
+        \                   <author>Sywula</author>\r\n                    <volume>Vol.
+        24</volume>\r\n                    <first_page>1</first_page>\r\n                    <cYear>1974</cYear>\r\n
+        \                   <article_title>Malzoraczki (Ostracoda)</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr101\">\r\n
+        \                   <journal_title>Revista de la Academia Colombiana de Ciencias</journal_title>\r\n
+        \                   <author>Torres Saldarriaga</author>\r\n                    <volume>34</volume>\r\n
+        \                   <issue>132</issue>\r\n                    <first_page>397</first_page>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <article_title>Ecology
+        of non-marine ostracoda from La Fe reservoir (El Retiro, Antioquia) and their
+        potential application in paleoenvironmental studies</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr102\">\r\n                    <journal_title>Conservation
+        Biology</journal_title>\r\n                    <author>Trombulak</author>\r\n
+        \                   <volume>14</volume>\r\n                    <first_page>18</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <doi provider=\"crossref\">10.1046/j.1523-1739.2000.99084.x</doi>\r\n
+        \                   <article_title>Review of ecological effects of roads on
+        terrestrial and aquatic communities</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr103\">\r\n                    <volume_title>The
+        Biodiversity Crisis and Crustacea</volume_title>\r\n                    <author>van\_der\_Velde</author>\r\n
+        \                   <first_page>3</first_page>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <series_title>Crustacean Issues 12</series_title>\r\n
+        \                   <article_title>Ecological impact of crustacean invaders:
+        general considerations and examples from the Rhine River</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr104\">\r\n
+        \                   <journal_title>Freshwater Biology</journal_title>\r\n
+        \                   <author>Vanschoenwinkel</author>\r\n                    <volume>53</volume>\r\n
+        \                   <first_page>2264</first_page>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1111/j.1365-2427.2008.02071.x</doi>\r\n
+        \                   <article_title>Dispersal of freshwater invertebrates by
+        large terrestrial mammals, a case study with wild boar ( Sus scrofa) in Mediterranean
+        wetlands</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr105\">\r\n                    <volume_title>Die S\xFCsswasserfauna
+        Deutschlands, eine Exkursionsfauna</volume_title>\r\n                    <author>V\xE1vra</author>\r\n
+        \                   <volume>Vol.\_11(2)</volume>\r\n                    <cYear>1909</cYear>\r\n
+        \                   <article_title>Ostracoda, Muschelkrebse, pp. 85-136</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr106\">\r\n
+        \                   <journal_title>American Midland Naturalist</journal_title>\r\n
+        \                   <author>Vinyard</author>\r\n                    <volume>102</volume>\r\n
+        \                   <first_page>108</first_page>\r\n                    <cYear>1979</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.2307/2425084</doi>\r\n                    <article_title>An
+        ostracod ( Cypridopsis vidua) can reduce predation from fish by resisting
+        digestion</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"bibr107\">\r\n                    <journal_title>Annales de la Soci\xE9t\xE9
+        G\xE9ologique de Belgique</journal_title>\r\n                    <author>Wansard</author>\r\n
+        \                   <volume>120</volume>\r\n                    <first_page>183</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <article_title>Reconstruction
+        pal\xE9oenvironnmentale des derniers 30.000 ans de la s\xE9quence de La Draga
+        (Banyoles, Espagne), d\xE9duite des rapports (Sr/Ca) et (Mg/Ca) des valves
+        d\u2019ostracodes lacustres</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr108\">\r\n                    <journal_title>Aquatic
+        Conservation: Marine and Freshwater Ecosystems</journal_title>\r\n                    <author>Waterkeyn</author>\r\n
+        \                   <volume>20</volume>\r\n                    <first_page>580</first_page>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <doi provider=\"crossref\">10.1002/aqc.1122</doi>\r\n
+        \                   <article_title>Unintentional dispersal of aquatic invertebrates
+        via foot wear and motor vehicles in a Mediterranean wetland area</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr109\">\r\n
+        \                   <volume_title>Proceedings of the Symposium \u201CInvertebrates
+        of Belgium\u201D</volume_title>\r\n                    <author>Wouters</author>\r\n
+        \                   <first_page>153</first_page>\r\n                    <cYear>1989</cYear>\r\n
+        \                   <article_title>Check-list of the recent non-marine Ostracoda
+        (Crustacea) of Belgium</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"bibr110\">\r\n                    <volume_title>Biodiversitat
+        i Ecologia dels Invertebrats Aqu\xE0tics Continentals de la Marina Alta i
+        el Seu Valor com a Indicadors de la Qualitat de les Aig\xFCes de la Comarca</volume_title>\r\n
+        \                   <author>Zamora</author>\r\n                    <cYear>2005</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"bibr111\">\r\n
+        \                   <volume_title>Ecological Studies and the State of the
+        Razdolnaya River (Sea of Japan)</volume_title>\r\n                    <author>Zenina</author>\r\n
+        \                   <volume>Vol. 1</volume>\r\n                    <first_page>156</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <article_title>Ostracod
+        assemblages of the freshened part of Amursky Bay and lower reaches of Razdolnaya
+        River (Sea of Japan)</article_title>\r\n                  </citation>\r\n
+        \               </citation_list>\r\n              </journal_article>\r\n            </journal>\r\n
+        \         </crossref>\r\n        </doi_record>\r\n      </query>\r\n    </body>\r\n
+        \ </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:18 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1163
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1163\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dbf6dae8f815-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:18 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=jq%2BIqMoE2u7Pd%2FfDHnP%2BQtGi%2Fc3Ep5Dp0WKWYwmQ3hZ3OYY3GCnf4GPkx5QMCD39lSrM6fmnWGB46tpHkmIH1%2BQMZPQmxCw2Wy6VCveaspyLYvorAO9fXTRyPWa7ZC%2BVK1AjVmY%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

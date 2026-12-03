@@ -25,6 +25,7 @@ def with_issn(container: dict | None) -> dict:
     }
 
 
+@pytest.mark.vcr
 def test_write_crossref_xml_header():
     """Write crossref_xml header"""
     string = "https://doi.org/10.1371/journal.pone.0000030"
@@ -42,6 +43,7 @@ def test_write_crossref_xml_header():
     )
 
 
+@pytest.mark.vcr
 def test_write_metadata_as_crossref_xml():
     """Write metadata as crossref_xml"""
     string = path.join(path.dirname(__file__), "fixtures", "crossref.xml")
@@ -2169,6 +2171,7 @@ def test_error_invalid_metadata():
     assert "No valid input found" in str(exc_info.value)
 
 
+@pytest.mark.vcr
 def test_error_unsupported_type():
     """Test error handling for unsupported content type"""
     with pytest.raises(CrossrefError) as exc_info:
@@ -2181,6 +2184,7 @@ def test_error_unsupported_type():
     assert subject.id in str(exc_info.value)
 
 
+@pytest.mark.vcr
 def test_error_missing_doi():
     """Test error handling for missing DOI"""
     with pytest.raises(CrossrefError) as exc_info:
@@ -2192,6 +2196,7 @@ def test_error_missing_doi():
     assert "DOI or URL missing for Crossref XML" in str(exc_info.value)
 
 
+@pytest.mark.vcr
 def test_error_metadata_with_read_errors():
     """Test error handling for metadata that failed to validate when read"""
     with pytest.raises(CrossrefError) as exc_info:
@@ -2248,6 +2253,7 @@ def test_archive_locations_are_one_element():
     assert get_archive_locations({"archive_locations": []}) is None
 
 
+@pytest.mark.vcr
 def test_deposit_body_is_checked_before_xml():
     """A body the Crossref 5.5.0 schema refuses is not written as XML; the
     error names the field."""
@@ -2270,6 +2276,7 @@ def test_deposit_body_is_checked_before_xml():
         tostring(output)
 
 
+@pytest.mark.vcr
 def test_deposit_list_names_each_refused_record():
     """A list is checked record by record: the error names every record the
     Crossref 5.5.0 schema refuses, by its DOI (or position without one), and

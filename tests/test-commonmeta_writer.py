@@ -41,6 +41,7 @@ def test_journal_article():
     assert commonmeta["provider"] == "Crossref"
 
 
+@pytest.mark.vcr
 def test_journal_article_crossref_xml():
     "journal article crossref_xml"
     subject = Metadata("10.7554/elife.01567", via="crossref_xml")

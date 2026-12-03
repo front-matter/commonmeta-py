@@ -1,0 +1,1037 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1017/9781108348843/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"book_title\">10.1017/9781108348843</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Cambridge University
+        Press (CUP)</crm-item>\r\n        <crm-item name=\"prefix-name\" type=\"string\">Cambridge
+        University Press</crm-item>\r\n        <crm-item name=\"member-id\" type=\"number\">56</crm-item>\r\n
+        \       <crm-item name=\"citation-id\" type=\"number\">108013930</crm-item>\r\n
+        \       <crm-item name=\"book-id\" type=\"number\">3360861</crm-item>\r\n
+        \       <crm-item name=\"deposit-timestamp\" type=\"number\">2019070610192239891</crm-item>\r\n
+        \       <crm-item name=\"owner-prefix\" type=\"string\">10.1017</crm-item>\r\n
+        \       <crm-item name=\"last-update\" type=\"date\">2024-07-20T08:19:50Z</crm-item>\r\n
+        \       <crm-item name=\"created\" type=\"date\">2019-07-01T00:08:07Z</crm-item>\r\n
+        \       <crm-item name=\"citedby-count\" type=\"number\">10</crm-item>\r\n
+        \       <doi_record>\r\n          <crossref xmlns=\"http://www.crossref.org/xschema/1.1\"
+        xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n
+        \           <book book_type=\"monograph\">\r\n              <book_metadata>\r\n
+        \               <contributors>\r\n                  <person_name sequence=\"first\"
+        contributor_role=\"author\">\r\n                    <given_name>Vincent S.</given_name>\r\n
+        \                   <surname>Leung</surname>\r\n                  </person_name>\r\n
+        \               </contributors>\r\n                <titles>\r\n                  <title>The
+        Politics of the Past in Early China</title>\r\n                </titles>\r\n
+        \               <edition_number>1</edition_number>\r\n                <publication_date
+        media_type=\"online\">\r\n                  <month>07</month>\r\n                  <day>01</day>\r\n
+        \                 <year>2019</year>\r\n                </publication_date>\r\n
+        \               <publication_date media_type=\"print\">\r\n                  <month>07</month>\r\n
+        \                 <day>18</day>\r\n                  <year>2019</year>\r\n
+        \               </publication_date>\r\n                <isbn media_type=\"electronic\">9781108348843</isbn>\r\n
+        \               <isbn media_type=\"print\">9781108425728</isbn>\r\n                <isbn
+        media_type=\"print\">9781108443241</isbn>\r\n                <publisher>\r\n
+        \                 <publisher_name>Cambridge University Press</publisher_name>\r\n
+        \               </publisher>\r\n                <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                  <ai:license_ref start_date=\"2019-07-01\">https://www.cambridge.org/core/terms</ai:license_ref>\r\n
+        \               </ai:program>\r\n                <doi_data>\r\n                  <doi>10.1017/9781108348843</doi>\r\n
+        \                 <resource>https://www.cambridge.org/core/product/identifier/9781108348843/type/book</resource>\r\n
+        \               </doi_data>\r\n                <citation_list>\r\n                  <citation
+        key=\"9781108348843#EMT-rl-1_BIBe-r-273\">\r\n                    <journal_title>Qilu
+        xuekan</journal_title>\r\n                    <article_title>Lu Jia de lishi
+        yishi ji qi wenhua yiyi</article_title>\r\n                    <volume>5</volume>\r\n
+        \                   <first_page>67</first_page>\r\n                    <cYear>1997</cYear>\r\n
+        \                   <author>Qiusheng</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-271\">\r\n
+        \                   <volume_title>Han Fei sixiang de lishi yanjiu</volume_title>\r\n
+        \                   <cYear>1986</cYear>\r\n                    <author>Zhang</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-270\">\r\n
+        \                   <volume_title>Qin Han bei shu</volume_title>\r\n                    <cYear>1990</cYear>\r\n
+        \                   <author>Yuan</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-269\">\r\n
+        \                   <volume_title>Zhongguo gudai shenhua</volume_title>\r\n
+        \                   <cYear>1960</cYear>\r\n                    <author>Yuan</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-266\">\r\n
+        \                   <doi>10.1093/acprof:oso/9780199367344.001.0001</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-264\">\r\n
+        \                   <volume_title>Shuihudi Qin jian yanjiu</volume_title>\r\n
+        \                   <cYear>1993</cYear>\r\n                    <author>Fuchang</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-261\">\r\n
+        \                   <volume_title>Sima Qian jing ji si xiang yan jiu</volume_title>\r\n
+        \                   <cYear>1995</cYear>\r\n                    <author>Wei</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-259\">\r\n
+        \                   <volume_title>Records of the Grand Historian: Qin Dynasty</volume_title>\r\n
+        \                   <cYear>1993</cYear>\r\n                    <author>Watson</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-258\">\r\n
+        \                   <volume_title>Records of the Grand Historian: Han Dynasty</volume_title>\r\n
+        \                   <cYear>1993</cYear>\r\n                    <author>Watson</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-257\">\r\n
+        \                   <volume_title>Han Feizi: Basic Writings</volume_title>\r\n
+        \                   <cYear>2003</cYear>\r\n                    <author>Watson</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-256\">\r\n
+        \                   <volume_title>The Analects of Confucius</volume_title>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <author>Watson</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-255\">\r\n
+        \                   <volume_title>Kodai Ch\u016Bgoku shis\u014D no kenky\u016B:
+        K\u014Dshi den no keisei to Ju Boku sh\u016Bdan no shis\u014D to k\u014Dd\u014D</volume_title>\r\n
+        \                   <cYear>1973</cYear>\r\n                    <author>Takashi</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-253\">\r\n
+        \                   <volume_title>Zhongguo shixue shi gangyao</volume_title>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <author>Shumin</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-252\">\r\n
+        \                   <volume_title>Turning Points in Historiography: A Cross-cultural
+        Perspective</volume_title>\r\n                    <cYear>2001</cYear>\r\n
+        \                   <author>Wang</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-251\">\r\n
+        \                   <journal_title>Journal of East Asian Archaeology</journal_title>\r\n
+        \                   <article_title>Western Zhou Remembering and Forgetting</article_title>\r\n
+        \                   <volume>1</volume>\r\n                    <first_page>231</first_page>\r\n
+        \                   <cYear>1999</cYear>\r\n                    <author>Wang</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-247\">\r\n
+        \                   <journal_title>Oriens Extremus</journal_title>\r\n                    <article_title>Getting
+        the Terms Right: Political Realism, Politics, and the State in Ancient China</article_title>\r\n
+        \                   <volume>55</volume>\r\n                    <first_page>39</first_page>\r\n
+        \                   <cYear>2016</cYear>\r\n                    <author>Vogelsang</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-241\">\r\n
+        \                   <doi>10.1017/CBO9780511606960.009</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-239\">\r\n
+        \                   <volume_title>Confucius and the Analects: New Essays</volume_title>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi provider=\"crossref\">10.1093/oso/9780195133950.001.0001</doi>\r\n
+        \                   <author>Van Norden</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-238\">\r\n
+        \                   <doi>10.1017/CHOL9780521243278</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-237\">\r\n
+        \                   <volume_title>The Marx\u2013Engels Reader</volume_title>\r\n
+        \                   <cYear>1978</cYear>\r\n                    <author>Tucker</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-234\">\r\n
+        \                   <doi>10.2307/1398936</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-230\">\r\n
+        \                   <volume_title>Confucius beyond the Analects</volume_title>\r\n
+        \                   <volume>41</volume>\r\n                    <first_page>465</first_page>\r\n
+        \                   <cYear>2017</cYear>\r\n                    <author>Slingerland</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-229\">\r\n
+        \                   <volume_title>Confucius and the Analects: New Essays</volume_title>\r\n
+        \                   <first_page>53</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1093/oso/9780195133950.003.0003</doi>\r\n
+        \                   <author>Shun</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-254\">\r\n
+        \                   <volume_title>Xian Qin fajia sixiang shilun</volume_title>\r\n
+        \                   <cYear>1991</cYear>\r\n                    <author>Xiaobo</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-224\">\r\n
+        \                   <volume_title>Sources of Western Zhou History: Inscribed
+        Bronze Vessels</volume_title>\r\n                    <cYear>1991</cYear>\r\n
+        \                   <author>Shaughnessy</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-222\">\r\n
+        \                   <volume_title>The World of Thought in Ancient China</volume_title>\r\n
+        \                   <cYear>1985</cYear>\r\n                    <doi provider=\"crossref\">10.4159/9780674043312</doi>\r\n
+        \                   <author>Schwartz</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-221\">\r\n
+        \                   <volume_title>A Dictionary of Early Zhou Chinese</volume_title>\r\n
+        \                   <cYear>1987</cYear>\r\n                    <author>Sch\xFCssler</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-218\">\r\n
+        \                   <doi>10.1163/ej.9789004194854.i-354.54</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-215\">\r\n
+        \                   <doi>10.2307/j.ctt1tg5npx</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-214\">\r\n
+        \                   <volume_title>The Oxford History of Historical Writing,
+        Volume 1: Beginnings to AD 600</volume_title>\r\n                    <first_page>392</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <author>Schaberg</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-211\">\r\n
+        \                   <journal_title>Journal of the American Oriental Society</journal_title>\r\n
+        \                   <article_title>Rituals That Don\u2019t Reach, Punishments
+        That Don\u2019t Impugn: Jia Yi on the Exclusions from Punishment and Ritual</article_title>\r\n
+        \                   <volume>125</volume>\r\n                    <first_page>31</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <author>Sanft</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-209\">\r\n
+        \                   <volume_title>Original Tao: Inward Training (Nei-Yeh)
+        and the Foundations of Taoist Mysticism</volume_title>\r\n                    <cYear>1999</cYear>\r\n
+        \                   <author>Roth</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-272\">\r\n
+        \                   <volume_title>Shiji yanjiu</volume_title>\r\n                    <cYear>2011</cYear>\r\n
+        \                   <author>Dake</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-208\">\r\n
+        \                   <volume_title>Historical Truth, Historical Criticism,
+        and Ideology: Chinese Historiography and Historical Culture from a New Comparative
+        Perspective</volume_title>\r\n                    <first_page>80</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <author>Roetz</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-205\">\r\n
+        \                   <doi>10.1163/156852006778388754</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-202\">\r\n
+        \                   <volume_title>Jiazi tanwei</volume_title>\r\n                    <cYear>1969</cYear>\r\n
+        \                   <author>Yuzhang</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-199\">\r\n
+        \                   <volume_title>The Huainanzi and Textual Production in
+        Early China</volume_title>\r\n                    <first_page>267</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <author>193Puett</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-198\">\r\n
+        \                   <journal_title>Oriens Extremus</journal_title>\r\n                    <article_title>Listening
+        to Sages: Divination, Omens, and the Rhetoric of Antiquity in Wang Chong\u2019s
+        Lunheng</article_title>\r\n                    <volume>45</volume>\r\n                    <first_page>271</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <author>Puett</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-197\">\r\n
+        \                   <volume_title>The Ambivalence of Creation: Debates Concerning
+        Innovation and Artifice in Early China</volume_title>\r\n                    <cYear>2001</cYear>\r\n
+        \                   <author>Puett</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-196\">\r\n
+        \                   <volume_title>From Herodotus to H-Net: The Story of Historiography</volume_title>\r\n
+        \                   <cYear>2015</cYear>\r\n                    <author>Popkin</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-194\">\r\n
+        \                   <doi>10.1007/978-94-007-4318-2_4</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-191\">\r\n
+        \                   <doi>10.1007/978-94-007-4318-2_2</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-190\">\r\n
+        \                   <volume_title>Foundations of Confucian Thought: Intellectual
+        Life in the Chunqiu Period, 722\u2013453 BCE</volume_title>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1515/9780824862572</doi>\r\n
+        \                   <author>Pines</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-189\">\r\n
+        \                   <volume_title>The Book of Lord Shang: Apologetics of State
+        Power in Early China</volume_title>\r\n                    <cYear>2017</cYear>\r\n
+        \                   <author>Pines</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-188\">\r\n
+        \                   <journal_title>Oriens Extremus</journal_title>\r\n                    <article_title>Biases
+        and Their Sources: Qin History in the Shiji</article_title>\r\n                    <volume>45</volume>\r\n
+        \                   <first_page>10</first_page>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <author>Pines</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-184\">\r\n
+        \                   <journal_title>Frontiers of Philosophy in China</journal_title>\r\n
+        \                   <article_title>The Laozi and the Cosmogonic Turn in Classical
+        Chinese Philosophy</article_title>\r\n                    <volume>11</volume>\r\n
+        \                   <first_page>185</first_page>\r\n                    <cYear>2016</cYear>\r\n
+        \                   <author>Perkins</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-242\">\r\n
+        \                   <volume_title>La formation du l\xE9gisme: Recherche sur
+        la constitution d\u2019une philosophie politique caract\xE9ristique de la
+        Chine ancienne</volume_title>\r\n                    <cYear>1965</cYear>\r\n
+        \                   <author>Vandermeersch</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-183\">\r\n
+        \                   <doi>10.1017/eac.2015.7</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-180\">\r\n
+        \                   <volume_title>Jia Yi ji qi Xinshu yanjiu</volume_title>\r\n
+        \                   <cYear>2017</cYear>\r\n                    <author>Pan</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-179\">\r\n
+        \                   <doi>10.2307/3558570</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-178\">\r\n
+        \                   <volume_title>An Anthology of Chinese Literature: Beginnings
+        to 1911</volume_title>\r\n                    <cYear>1996</cYear>\r\n                    <author>Owen</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-177\">\r\n
+        \                   <volume_title>Dubious Facts: The Evidence of Early Chinese
+        Historiography</volume_title>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1353/book21286</doi>\r\n
+        \                   <author>Olberding</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-176\">\r\n
+        \                   <doi>10.4324/9780203804599</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-175\">\r\n
+        \                   <doi>10.1111/j.1540-6253.2008.00508.x</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-173\">\r\n
+        \                   <volume_title>Shin Kan h\u014Dseishi no kenky\u016B</volume_title>\r\n
+        \                   <cYear>1982</cYear>\r\n                    <author>Osamu</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-172\">\r\n
+        \                   <volume_title>Qin Han fazhishi yanjiu</volume_title>\r\n
+        \                   <cYear>2017</cYear>\r\n                    <author>Osamu</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-169\">\r\n
+        \                   <journal_title>East Asian Science, Technology, and Medicine</journal_title>\r\n
+        \                   <article_title>Mapping Time in the Shiji and Hanshu Tables
+        \u8868</article_title>\r\n                    <volume>43</volume>\r\n                    <first_page>61</first_page>\r\n
+        \                   <cYear>2016</cYear>\r\n                    <doi provider=\"crossref\">10.1163/26669323-04301004</doi>\r\n
+        \                   <author>Nylan</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-167\">\r\n
+        \                   <doi>10.2307/2928520</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-165\">\r\n
+        \                   <doi>10.2307/2719108</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-164\">\r\n
+        \                   <volume_title>Mirroring the Past: The Writing and Use
+        of History in Imperial China</volume_title>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1515/9780824843205</doi>\r\n
+        \                   <author>Ng</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-163\">\r\n
+        \                   <volume_title>Ch\u016Bgoku rekishi rinen no kongen</volume_title>\r\n
+        \                   <cYear>1943</cYear>\r\n                    <author>Nakoto</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-161\">\r\n
+        \                   <volume_title>Learning Places: The Afterlives of Area
+        Studies</volume_title>\r\n                    <cYear>2002</cYear>\r\n                    <author>Masao</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-160\">\r\n
+        \                   <volume_title>Riku Ka \u201CShingo\u201D no kenky\xFB</volume_title>\r\n
+        \                   <cYear>1965</cYear>\r\n                    <author>Ichisada</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-159\">\r\n
+        \                   <journal_title>T\u014Dh\u014D gaku</journal_title>\r\n
+        \                   <article_title>Riku Ka Shingo d\u014Dki hen no kenky\u016B\u201D
+        \u9678\u8CC8\u65B0\u8A9E\u9053\u57FA\u7DE8\u306E\u7814\u7A76</article_title>\r\n
+        \                   <volume>25</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1963</cYear>\r\n                    <author>Ichisada</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-181\">\r\n
+        \                   <volume_title>Law and Morality in Ancient China: The Silk
+        Manuscripts of Huang-Lao</volume_title>\r\n                    <cYear>1993</cYear>\r\n
+        \                   <author>Peerenboom</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-158\">\r\n
+        \                   <volume_title>Philosophy on Bamboo: Text and the Production
+        of Meaning in Early China</volume_title>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1163/9789004208087</doi>\r\n
+        \                   <author>Meyer</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-157\">\r\n
+        \                   <volume_title>Capital: A Critique of Political Economy,
+        Volume Three</volume_title>\r\n                    <cYear>1981</cYear>\r\n
+        \                   <author>Marx</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-156\">\r\n
+        \                   <volume_title>The Huainanzi: A Guide to the Theory and
+        Practice of Government in Early Han China, by Liu An, King of Huainan</volume_title>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <author>Major</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-152\">\r\n
+        \                   <volume_title>Early Chinese Texts: A Bibliographical Guide</volume_title>\r\n
+        \                   <cYear>1993</cYear>\r\n                    <author>Loewe</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-151\">\r\n
+        \                   <volume_title>Adversaries and Authorities: Investigations
+        into Ancient Greek and Chinese Science</volume_title>\r\n                    <cYear>1996</cYear>\r\n
+        \                   <author>Lloyd</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-150\">\r\n
+        \                   <journal_title>Kong\u2013Meng Yuekan</journal_title>\r\n
+        \                   <article_title>Han-chu rusheng Lu Jia de shengping ji
+        qi zhushu\u201D \u6F22\u521D\u5112\u751F\u9678\u8CC8\u7684\u751F\u5E73\u53CA\u5176\u8457\u8FF0</article_title>\r\n
+        \                   <volume>7</volume>\r\n                    <first_page>21</first_page>\r\n
+        \                   <cYear>1969</cYear>\r\n                    <author>Rongmao</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-149\">\r\n
+        \                   <volume_title>Zhongguo lishi wenxuan</volume_title>\r\n
+        \                   <volume>2</volume>\r\n                    <first_page>352</first_page>\r\n
+        \                   <cYear>1962</cYear>\r\n                    <author>Liang</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-147\">\r\n
+        \                   <volume_title>The Readability of the Past in Early Chinese
+        Historiography</volume_title>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <author>Wai-yee</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-213\">\r\n
+        \                   <doi>10.1017/S0362502800003667</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-203\">\r\n
+        \                   <doi>10.1007/s11466-009-0006-5</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-144\">\r\n
+        \                   <volume_title>Bureaucracy and the State in Early China:
+        Governing the Western Zhou</volume_title>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <author>Li</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-143\">\r\n
+        \                   <volume_title>Sima Qian zhi renge yu fengge</volume_title>\r\n
+        \                   <cYear>1963</cYear>\r\n                    <author>Li</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-142\">\r\n
+        \                   <volume_title>Writing and Authority in Early China</volume_title>\r\n
+        \                   <cYear>1999</cYear>\r\n                    <author>Lewis</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-141\">\r\n
+        \                   <doi>10.1017/CHOL9780521470308.011</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-195\">\r\n
+        \                   <volume_title>Perceptions of Antiquity in Chinese Civilization</volume_title>\r\n
+        \                   <first_page>85</first_page>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <author>Poo</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-135\">\r\n
+        \                   <volume_title>Mencius</volume_title>\r\n                    <cYear>1970</cYear>\r\n
+        \                   <author>Lau</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-134\">\r\n
+        \                   <volume_title>Reassembling the Social: An Introduction
+        to Actor-Network Theory</volume_title>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1093/oso/9780199256044.001.0001</doi>\r\n
+        \                   <author>Latour</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-226\">\r\n
+        \                   <volume_title>Deep History: The Architecture of Past and
+        Present</volume_title>\r\n                    <cYear>2011</cYear>\r\n                    <doi
+        provider=\"crossref\">10.1525/9780520949669</doi>\r\n                    <author>Shryock</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-122\">\r\n
+        \                   <doi>10.1163/9789004343504</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-130\">\r\n
+        \                   <doi>10.2307/2652033</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-233\">\r\n
+        \                   <volume_title>Shiki kaich\u016B k\u014Dsh\u014D</volume_title>\r\n
+        \                   <cYear>1958</cYear>\r\n                    <author>Kametar\u014D</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-185\">\r\n
+        \                   <doi>10.5790/hongkong/9789888028931.003.0004</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-212\">\r\n
+        \                   <doi>10.1353/mln.2000.0075</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-050\">\r\n
+        \                   <volume_title>Xi Zhou tongqi duandai</volume_title>\r\n
+        \                   <volume>2</volume>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <author>Mengjia</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-070\">\r\n
+        \                   <volume_title>Empires</volume_title>\r\n                    <cYear>1986</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.7591/9781501734137</doi>\r\n
+        \                   <author>Doyle</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-145\">\r\n
+        \                   <volume_title>Landscape and Power in Early China: The
+        Crisis and Fall of the Western Zhou, 1045\u2013771 BC</volume_title>\r\n                    <cYear>2006</cYear>\r\n
+        \                   <author>Li</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-099\">\r\n
+        \                   <volume_title>Thinking through Confucius</volume_title>\r\n
+        \                   <cYear>1987</cYear>\r\n                    <author>Hall</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-067\">\r\n
+        \                   <volume_title>Specters of Marx: The State of the Debt,
+        the Work of Mourning and the New International</volume_title>\r\n                    <cYear>1994</cYear>\r\n
+        \                   <author>Derrida</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-039\">\r\n
+        \                   <doi>10.21313/hawaii/9780824833862.001.0001</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-260\">\r\n
+        \                   <volume_title>Ssu-Ma Ch\u2019ien, Grand Historian of China</volume_title>\r\n
+        \                   <cYear>1958</cYear>\r\n                    <author>Watson</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-217\">\r\n
+        \                   <doi>10.2307/2652717</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-155\">\r\n
+        \                   <doi>10.4159/9780674040458</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-138\">\r\n
+        \                   <volume_title>The Early Chinese Empires: Qin and Han</volume_title>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <author>Lewis</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-042\">\r\n
+        \                   <doi>10.1163/9789004246201_006</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-036\">\r\n
+        \                   <doi>10.2307/j.ctt1dnnb5m</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-201\">\r\n
+        \                   <volume_title>Historians of China and Japan</volume_title>\r\n
+        \                   <first_page>135</first_page>\r\n                    <cYear>1961</cYear>\r\n
+        \                   <author>Pulleyblank</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-249\">\r\n
+        \                   <doi>10.1017/eac.2014.20</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-132\">\r\n
+        \                   <doi>10.1007/978-94-007-7113-0_5</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-055\">\r\n
+        \                   <doi>10.1017/S0041977X00036399</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-235\">\r\n
+        \                   <doi>10.1093/past/38.1.56</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-081\">\r\n
+        \                   <volume_title>Caesar\u2019s Calendar: Ancient Time and
+        the Beginnings of History</volume_title>\r\n                    <cYear>2007</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1525/9780520933767</doi>\r\n
+        \                   <author>Feeney</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-032\">\r\n
+        \                   <volume_title>Mencius</volume_title>\r\n                    <cYear>2009</cYear>\r\n
+        \                   <author>Bloom</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-057\">\r\n
+        \                   <volume_title>The Bamboo Texts of Guodian: A Study and
+        Complete Translation</volume_title>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <author>Cook</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-034\">\r\n
+        \                   <volume_title>The Uses of History: Essays in Intellectual
+        and Social History, Presented to William J. Bossenbrook</volume_title>\r\n
+        \                   <cYear>1968</cYear>\r\n                    <author>William
+        John</author>\r\n                  </citation>\r\n                  <citation
+        key=\"9781108348843#EMT-rl-1_BIBe-r-166\">\r\n                    <volume_title>Mencius:
+        Contexts and Interpretations</volume_title>\r\n                    <first_page>282</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <author>Nivison</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-162\">\r\n
+        \                   <volume_title>Time and Eastern Man</volume_title>\r\n
+        \                   <cYear>1965</cYear>\r\n                    <author>Needham</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-123\">\r\n
+        \                   <doi>10.1007/978-94-007-7113-0_2</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-193\">\r\n
+        \                   <volume_title>Birth of an Empire: The State of Qin Revisited</volume_title>\r\n
+        \                   <first_page>258</first_page>\r\n                    <cYear>2014</cYear>\r\n
+        \                   <author>Pines</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-117\">\r\n
+        \                   <volume_title>Jia Yi yanjiu</volume_title>\r\n                    <cYear>1958</cYear>\r\n
+        \                   <author>Jiang Runxun</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-148\">\r\n
+        \                   <volume_title>Yinbingshi heji</volume_title>\r\n                    <first_page>35</first_page>\r\n
+        \                   <cYear>1996</cYear>\r\n                    <author>Liang</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-227\">\r\n
+        \                   <doi>10.1017/CBO9780511606960.010</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-9\">\r\n                    <volume_title>Kinbun
+        ts\u016Bshaku</volume_title>\r\n                    <volume>7</volume>\r\n
+        \                   <cYear>1964</cYear>\r\n                    <author>Shirakawa</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-265\">\r\n
+        \                   <volume_title>Liang Han sixiang shi</volume_title>\r\n
+        \                   <cYear>1975</cYear>\r\n                    <author>Fuguang</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-096\">\r\n
+        \                   <volume_title>Studies in Chinese Philosophy and Philosophical
+        Literature</volume_title>\r\n                    <first_page>283</first_page>\r\n
+        \                   <cYear>1990</cYear>\r\n                    <author>Graham</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-6\">\r\n
+        \                   <volume_title>Guanzi jiaozhu</volume_title>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <author>Xiangfeng</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-116\">\r\n
+        \                   <volume_title>Ethics in the Confucian Tradition: The Thought
+        of Mencius and Wang Yang-ming</volume_title>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <author>Ivanhoe</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-064\">\r\n
+        \                   <journal_title>Asia Major</journal_title>\r\n                    <article_title>The
+        Profit That Does Not Profit: Paradoxes with \u2018Li\u2019 in Early Chinese
+        Texts</article_title>\r\n                    <volume>21</volume>\r\n                    <first_page>153</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <author>Defoort</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-048\">\r\n
+        \                   <volume_title>Interpretation and Intellectual Change:
+        Chinese Hermeneutics in Historical Perspective</volume_title>\r\n                    <first_page>33</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <author>Chen</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-029\">\r\n
+        \                   <volume_title>Mencius on Becoming Human</volume_title>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <author>Behuniak</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-231\">\r\n
+        \                   <doi>10.1111/j.1540-6253.1999.tb00531.x</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-243\">\r\n
+        \                   <journal_title>Papers on Far Eastern History</journal_title>\r\n
+        \                   <article_title>Boyi and Shuqi: Worthy Men of Old?</article_title>\r\n
+        \                   <volume>28</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1983</cYear>\r\n                    <author>Vervoorn</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-7\">\r\n
+        \                   <volume_title>Shangshu jishi</volume_title>\r\n                    <cYear>1983</cYear>\r\n
+        \                   <author>Wanli</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-080\">\r\n
+        \                   <doi>10.2307/j.ctvdmwwt6</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-037\">\r\n
+        \                   <doi>10.2307/j.ctt1dnnb3k</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-090\">\r\n
+        \                   <doi>10.26530/OAPEN_625891</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-18\">\r\n
+        \                   <volume_title>Mengzi yizhu</volume_title>\r\n                    <cYear>1981</cYear>\r\n
+        \                   <author>Yang</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-174\">\r\n
+        \                   <doi>10.4159/9780674915992</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-182\">\r\n
+        \                   <volume_title>Zhongguo huobi shi</volume_title>\r\n                    <cYear>1958</cYear>\r\n
+        \                   <author>Xinwei</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-192\">\r\n
+        \                   <unstructured_citation>Pines, Yuri , \u201CLegalism in
+        Chinese Philosophy,\u201D The Stanford Encyclopedia of Philosophy, 2017 https://plato.stanford.edu/archives/spr2017/entries/chinese-legalism,
+        accessed May 31, 2018</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-204\">\r\n
+        \                   <volume_title>Between History and Philosophy: Anecdotes
+        in Early China</volume_title>\r\n                    <cYear>2017</cYear>\r\n
+        \                   <author>Queen</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-240\">\r\n
+        \                   <doi>10.1017/CBO9780511497995</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-1\">\r\n                    <unstructured_citation>Ban
+        Gu \u73ED\u56FA, Hanshu \u6F22\u66F8 (Beijing: Zhonghua shuju, 1962)</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-051\">\r\n
+        \                   <journal_title>Journal of Chinese Humanities</journal_title>\r\n
+        \                   <article_title>The Difference between Confucian and Mencian
+        Benevolence</article_title>\r\n                    <volume>2</volume>\r\n
+        \                   <first_page>217</first_page>\r\n                    <cYear>2016</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1163/23521341-12340035</doi>\r\n
+        \                   <author>Chen</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-268\">\r\n
+        \                   <volume_title>Xi Zhou Wei Shi Jia Zu Qing Tong Qi Qun
+        Yan Jiu</volume_title>\r\n                    <cYear>1992</cYear>\r\n                    <author>Shengping</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-171\">\r\n
+        \                   <doi>10.1017/S0362502800000985</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-098\">\r\n
+        \                   <volume_title>Gushibian</volume_title>\r\n                    <volume>7</volume>\r\n
+        \                   <first_page>63</first_page>\r\n                    <cYear>1982</cYear>\r\n
+        \                   <author>Jiegang</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-040\">\r\n
+        \                   <doi>10.1111/j.1540-6253.2011.01648.x</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-068\">\r\n
+        \                   <doi>10.1017/CBO9780511511967</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-10\">\r\n
+        \                   <volume_title>Shuihudi Qin mu zhujian</volume_title>\r\n
+        \                   <cYear>1990</cYear>\r\n                    <author>Shuihudi
+        Qin mu zhujian</author>\r\n                  </citation>\r\n                  <citation
+        key=\"9781108348843#EMT-rl-1_BIBe-r-126\">\r\n                    <volume_title>Mozi:
+        A Study and Translation of the Ethical and Political Writings</volume_title>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi provider=\"crossref\">10.2307/jj.7762608</doi>\r\n
+        \                   <author>Knoblock</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-094\">\r\n
+        \                   <volume_title>Disputers of the Tao: Philosophical Argument
+        in Ancient China</volume_title>\r\n                    <cYear>1989</cYear>\r\n
+        \                   <author>Graham</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-146\">\r\n
+        \                   <journal_title>Xueshu tanshuo</journal_title>\r\n                    <article_title>Qin
+        \u2018fazhi\u2019 de Lilun Kunjin Touxi: Yi Shuihudi Qin Jian \u2018Yushu\u2019
+        \u2018Wei Li Zhi Dao\u2019 Wei Zhongxin\u201D \u79E6\u201C\u6CD5\u6CBB\u201D\u7684\u7406\u8AD6\u56F0\u5883\u900F\u6790\u2014\u2014\u4EE5\u7761\u864E\u5730\u79E6\u7B80\u300A\u8A9E\u66F8\u300B\u3001\u300A\u70BA\u540F\u4E4B\u9053\u300B\u70BA\u4E2D\u5FC3</article_title>\r\n
+        \                   <volume>11</volume>\r\n                    <first_page>28</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <author>Li</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-027\">\r\n
+        \                   <volume_title>H\u014Dka shis\u014D no genry\u016B</volume_title>\r\n
+        \                   <cYear>1980</cYear>\r\n                    <author>\u014Ctsuka</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-128\">\r\n
+        \                   <volume_title>Between History and Philosophy: Anecdotes
+        in Early China</volume_title>\r\n                    <first_page>347</first_page>\r\n
+        \                   <cYear>2017</cYear>\r\n                    <author>Krijgsman</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-200\">\r\n
+        \                   <journal_title>Bulletin of the Museum of Far Eastern Antiquities</journal_title>\r\n
+        \                   <article_title>Violent Misreadings: The Hermeneutics of
+        Cosmology in the Huainanzi</article_title>\r\n                    <volume>72</volume>\r\n
+        \                   <first_page>29</first_page>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <author>Puett</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-170\">\r\n
+        \                   <journal_title>Asiatische Studien\u2013\xC9tudes asiatiques</journal_title>\r\n
+        \                   <article_title>On the Antique Rhetoric of Friendship</article_title>\r\n
+        \                   <volume>68</volume>\r\n                    <first_page>1225</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <doi provider=\"crossref\">10.1515/asia-2014-0052</doi>\r\n
+        \                   <author>Nylan</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-187\">\r\n
+        \                   <volume_title>Ways with Words: Writing about Reading Texts
+        from Early China</volume_title>\r\n                    <first_page>31</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <author>Peterson</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-079\">\r\n
+        \                   <doi>10.1353/pew.2012.0041</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-052\">\r\n
+        \                   <doi>10.2307/j.ctt1dnn9vg</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-244\">\r\n
+        \                   <journal_title>East Asian history</journal_title>\r\n
+        \                   <article_title>Friendship in Ancient China</article_title>\r\n
+        \                   <volume>27</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <author>Vervoorn</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-121\">\r\n
+        \                   <volume_title>The Stele Inscriptions of Ch\u2019in Shih-Huang:
+        Text and Ritual in Early Chinese Imperial Representation</volume_title>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <author>Kern</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-20\">\r\n
+        \                   <volume_title>Shangjunshu jiegu dingben</volume_title>\r\n
+        \                   <cYear>1956</cYear>\r\n                    <author>Zhu</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-262\">\r\n
+        \                   <volume_title>Confucius and the Analects: New Essays</volume_title>\r\n
+        \                   <first_page>94</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1093/oso/9780195133950.003.0005</doi>\r\n
+        \                   <author>Wilson</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-236\">\r\n
+        \                   <volume_title>The Shen Tzu Fragments</volume_title>\r\n
+        \                   <cYear>1979</cYear>\r\n                    <author>Thompson</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-16\">\r\n
+        \                   <volume_title>Xinshu jiaozhu</volume_title>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <author>Zhenyi</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-093\">\r\n
+        \                   <doi>10.1111/j.1540-6253.2010.01629.x</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-228\">\r\n
+        \                   <volume_title>Mencius and Early Chinese Thought</volume_title>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <author>195Shun</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-14\">\r\n
+        \                   <volume_title>Xinyu jiaozhu</volume_title>\r\n                    <cYear>1986</cYear>\r\n
+        \                   <author>Wang</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-186\">\r\n
+        \                   <doi>10.1080/02549948.1995.11731268</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-263\">\r\n
+        \                   <volume_title>A Global History of History</volume_title>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <author>Woolf</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-097\">\r\n
+        \                   <volume_title>Gushibian</volume_title>\r\n                    <volume>7</volume>\r\n
+        \                   <first_page>43</first_page>\r\n                    <cYear>1982</cYear>\r\n
+        \                   <author>Jiegang</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-088\">\r\n
+        \                   <doi>10.17875/gup2009-452</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-225\">\r\n
+        \                   <doi>10.1353/jas.2015.0022</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-232\">\r\n
+        \                   <volume_title>A Chinese Bestiary: Strange Creatures from
+        the Guideways through Mountains and Seas = [Shan Hai Jing]</volume_title>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi provider=\"crossref\">10.1525/9780520922785</doi>\r\n
+        \                   <author>Strassberg</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-087\">\r\n
+        \                   <volume_title>Chinese Traditional Historiography</volume_title>\r\n
+        \                   <cYear>1938</cYear>\r\n                    <author>Gardner</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-246\">\r\n
+        \                   <volume_title>Geschichte als Problem: Entstehung, Formen
+        und Funktionen von Geschichtsschreibung im alten China</volume_title>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <author>Vogelsang</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-216\">\r\n
+        \                   <doi>10.1017/S0362502800003266</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-103\">\r\n
+        \                   <doi>10.7312/harr17766</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-139\">\r\n
+        \                   <volume_title>The Oxford History of Historical Writing</volume_title>\r\n
+        \                   <first_page>440</first_page>\r\n                    <cYear>2011</cYear>\r\n
+        \                   <author>Lewis</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-219\">\r\n
+        \                   <volume_title>Historical Truth, Historical Criticism,
+        and Ideology: Chinese Historiography and Historical Culture from a New Comparative
+        Perspective</volume_title>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1163/9789047406914</doi>\r\n
+        \                   <author>Schmidt-Glintzer</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-114\">\r\n
+        \                   <doi>10.1163/15685322-10013p02</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-038\">\r\n
+        \                   <doi>10.1111/j.1540-6253.2007.00426.x</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-2\">\r\n                    <volume_title>Han
+        Feizi jishi</volume_title>\r\n                    <cYear>1974</cYear>\r\n
+        \                   <author>Chen</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-3\">\r\n                    <volume_title>L\xFCshi
+        Chunqiu jiaoshi</volume_title>\r\n                    <cYear>1984</cYear>\r\n
+        \                   <author>Chen</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-104\">\r\n
+        \                   <volume_title>Xi Han zhengzhi sixiang lunji</volume_title>\r\n
+        \                   <cYear>1988</cYear>\r\n                    <author>He
+        Lingxu \u8CC0\u51CC\u865B</author>\r\n                  </citation>\r\n                  <citation
+        key=\"9781108348843#EMT-rl-1_BIBe-r-136\">\r\n                    <volume_title>Tao
+        Te Ching</volume_title>\r\n                    <cYear>2003</cYear>\r\n                    <author>Lau</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-4\">\r\n
+        \                   <volume_title>The Bamboo Texts of Guodian: A Study and
+        Complete Translation</volume_title>\r\n                    <first_page>164</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <author>Cook</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-065\">\r\n
+        \                   <volume_title>The Mozi as an Evolving Text: Different
+        Voices in Early Chinese Thought</volume_title>\r\n                    <cYear>2013</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1163/9789004246201</doi>\r\n
+        \                   <author>Defoort</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-207\">\r\n
+        \                   <volume_title>Confucian Ethics of the Axial Age: A Reconstruction
+        under the Aspect of the Breakthrough toward Postconventional Thinking</volume_title>\r\n
+        \                   <cYear>1993</cYear>\r\n                    <author>Roetz</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-11\">\r\n
+        \                   <volume_title>Shiji</volume_title>\r\n                    <cYear>1956</cYear>\r\n
+        \                   <author>Sima Qian</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-250\">\r\n
+        \                   <volume_title>The Book of Songs: The Ancient Chinese Classic
+        of Poetry</volume_title>\r\n                    <cYear>1996</cYear>\r\n                    <author>Waley</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-12\">\r\n
+        \                   <volume_title>Mozi jian gu</volume_title>\r\n                    <cYear>2001</cYear>\r\n
+        \                   <author>Sun</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-13\">\r\n
+        \                   <volume_title>Shang Zhou jinwen</volume_title>\r\n                    <cYear>2006</cYear>\r\n
+        \                   <author>Hui</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-8\">\r\n                    <volume_title>Shijing
+        quanshi</volume_title>\r\n                    <cYear>1983</cYear>\r\n                    <author>Wanli</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-060\">\r\n
+        \                   <volume_title>Shen Pu-Hai: A Chinese Political Philosopher
+        of the Fourth Century B.C</volume_title>\r\n                    <cYear>1974</cYear>\r\n
+        \                   <author>Creel</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-15\">\r\n
+        \                   <volume_title>Zhuangzi ji jie</volume_title>\r\n                    <cYear>1987</cYear>\r\n
+        \                   <author>Wang</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-17\">\r\n
+        \                   <volume_title>Lunyu yizhu</volume_title>\r\n                    <cYear>1980</cYear>\r\n
+        \                   <author>Yang</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-120\">\r\n
+        \                   <volume_title>The Ancestral Landscape: Time, Space, and
+        Community in Late Shang China, ca. 1200\u20131045 B.C</volume_title>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.2307/jj.14904978</doi>\r\n
+        \                   <author>Keightley</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-21\">\r\n
+        \                   <volume_title>Laozi jiaoshi</volume_title>\r\n                    <cYear>1984</cYear>\r\n
+        \                   <author>Qianzhi</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-022\">\r\n
+        \                   <doi>10.1111/j.1540-6253.1976.tb00388.x</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-109\">\r\n
+        \                   <volume_title>The Invention of Tradition</volume_title>\r\n
+        \                   <first_page>1</first_page>\r\n                    <cYear>1983</cYear>\r\n
+        \                   <author>Hobsbawm</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-023\">\r\n
+        \                   <volume_title>The Art of Rulership: A Study in Ancient
+        Chinese Political Thought</volume_title>\r\n                    <cYear>1983</cYear>\r\n
+        \                   <author>Ames</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-025\">\r\n
+        \                   <volume_title>The Dialogic Imagination: Four Essays</volume_title>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <author>Bakhtin</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-026\">\r\n
+        \                   <volume_title>Chinese Civilization and Bureaucracy: Variations
+        on a Theme</volume_title>\r\n                    <cYear>1964</cYear>\r\n                    <author>Balazs</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-076\">\r\n
+        \                   <volume_title>Zuo Traditions = Zuozhuan: Commentary on
+        the \u201CSpring and Autumn Annals\u201D</volume_title>\r\n                    <volume>3</volume>\r\n
+        \                   <cYear>2016</cYear>\r\n                    <author>Durrant</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-153\">\r\n
+        \                   <volume_title>The Government of the Qin and Han Empires:
+        221 BCE\u2013220 CE</volume_title>\r\n                    <cYear>2006</cYear>\r\n
+        \                   <author>Loewe</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-028\">\r\n
+        \                   <volume_title>Historians of China and Japan, Historical
+        Writing on the Peoples of Asia</volume_title>\r\n                    <cYear>1961</cYear>\r\n
+        \                   <author>Beasley</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-092\">\r\n
+        \                   <volume_title>Between History and Philosophy: Anecdotes
+        in Early China</volume_title>\r\n                    <first_page>54</first_page>\r\n
+        \                   <cYear>2017</cYear>\r\n                    <author>Goldin</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-030\">\r\n
+        \                   <volume_title>Mencius: Contexts and Interpretations</volume_title>\r\n
+        \                   <first_page>91</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <author>Bloom</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-031\">\r\n
+        \                   <doi>10.2307/1400248</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-083\">\r\n
+        \                   <volume_title>A Short History of Chinese Philosophy</volume_title>\r\n
+        \                   <cYear>1948</cYear>\r\n                    <author>Feng</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-033\">\r\n
+        \                   <volume_title>China\u2019s First Unifier: A Study of the
+        Ch\u2019in Dynasty as Seen in the Life of Li Ss\u016D (280?\u2013208 B.C.)</volume_title>\r\n
+        \                   <cYear>1938</cYear>\r\n                    <author>Bodde</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-035\">\r\n
+        \                   <volume_title>Readings in Economic Sociology</volume_title>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <author>Bourdieu</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-069\">\r\n
+        \                   <volume_title>The Book of Mencius and Its Reception in
+        China and Beyond</volume_title>\r\n                    <first_page>189</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <author>D\xF6ring</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-107\">\r\n
+        \                   <volume_title>Lao Tzu\u2019s Tao Te Ching: A Translation
+        of the Startling New Documents Found at Guodian</volume_title>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <author>Henricks</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-041\">\r\n
+        \                   <volume_title>The Original Analects: Sayings of Confucius
+        and His Successors</volume_title>\r\n                    <cYear>1998</cYear>\r\n
+        \                   <author>Brooks</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-082\">\r\n
+        \                   <doi>10.1353/nlh.2011.0045</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-043\">\r\n
+        \                   <volume_title>Qin Han guanliao zhidu</volume_title>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <author>Xianqun</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-024\">\r\n
+        \                   <doi>10.18399/acta.2017.20.1.001</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-111\">\r\n
+        \                   <unstructured_citation>Huang Peirong \u9EC3\u6C9B\u69AE,
+        \u201CZhoushu yanjiu\u201D \u5468\u66F8\u7814\u7A76, PhD dissertation (Guoli
+        Taiwan daxue zhongwen yanjiusuo \u570B\u7ACB\u53F0\u7063\u5927\u5B78\u4E2D\u6587\u7814\u7A76\u6240,
+        1976)</unstructured_citation>\r\n                  </citation>\r\n                  <citation
+        key=\"9781108348843#EMT-rl-1_BIBe-r-5\">\r\n                    <volume_title>Quan
+        Han fu</volume_title>\r\n                    <cYear>1993</cYear>\r\n                    <author>Fei
+        Zhen\u2019gang</author>\r\n                  </citation>\r\n                  <citation
+        key=\"9781108348843#EMT-rl-1_BIBe-r-044\">\r\n                    <volume_title>Empires
+        in World History: Power and the Politics of Difference</volume_title>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <author>Burbank</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-137\">\r\n
+        \                   <doi>10.4324/9781315773605-8</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-084\">\r\n
+        \                   <doi>10.7312/fras14926</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-045\">\r\n
+        \                   <volume_title>History and Man\u2019s Attitude to the Past:
+        Their Role in the Story of Civilisation</volume_title>\r\n                    <cYear>1961</cYear>\r\n
+        \                   <author>Butterfield</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-046\">\r\n
+        \                   <doi>10.1007/s40636-015-0044-8</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-131\">\r\n
+        \                   <doi>10.2307/j.ctv2n7r6s.13</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-047\">\r\n
+        \                   <volume_title>The Writing of History</volume_title>\r\n
+        \                   <cYear>1988</cYear>\r\n                    <author>Certeau</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-168\">\r\n
+        \                   <volume_title>Views from Within, Views from Beyond: Approaches
+        to the Shiji as an Early Work of Historiography</volume_title>\r\n                    <first_page>131</first_page>\r\n
+        \                   <cYear>2015</cYear>\r\n                    <author>Nylan</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-075\">\r\n
+        \                   <volume_title>The Oxford Handbook of Classical Chinese
+        Literature (1000 BCE\u2013900 CE)</volume_title>\r\n                    <first_page>184</first_page>\r\n
+        \                   <cYear>2017</cYear>\r\n                    <author>Durrant</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-220\">\r\n
+        \                   <volume_title>Imperialism and Social Classes: Two Essays</volume_title>\r\n
+        \                   <cYear>1955</cYear>\r\n                    <author>Schumpeter</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-095\">\r\n
+        \                   <volume_title>Divisions in Early Mohism Reflected in the
+        Core Chapters of Mo-Tzu</volume_title>\r\n                    <cYear>1985</cYear>\r\n
+        \                   <author>Graham</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-049\">\r\n
+        \                   <volume_title>Xi Zhou niandai kao</volume_title>\r\n                    <cYear>1945</cYear>\r\n
+        \                   <author>Mengjia</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-053\">\r\n
+        \                   <doi>10.1179/tcr.2011.18.1.1</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-210\">\r\n
+        \                   <doi>10.1080/02549948.2017.1393950</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-066\">\r\n
+        \                   <volume_title>The Dynamics of Masters Literature: Early
+        Chinese Thought from Confucius to Han Feizi</volume_title>\r\n                    <cYear>2010</cYear>\r\n
+        \                   <author>Denecke</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-054\">\r\n
+        \                   <volume_title>The Idea of History</volume_title>\r\n                    <cYear>1962</cYear>\r\n
+        \                   <author>Collingwood</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-056\">\r\n
+        \                   <volume_title>A Source Book of Ancient Chinese Bronze
+        Inscriptions</volume_title>\r\n                    <cYear>2016</cYear>\r\n
+        \                   <author>Cook</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-223\">\r\n
+        \                   <journal_title>Asia Major</journal_title>\r\n                    <article_title>Arraying
+        the Ancestors in Ancient China: Narratives of Lineage History in the \u2018Scribe
+        Qiang\u2019 and \u2018Qiu\u2019 Bronzes</article_title>\r\n                    <volume>25</volume>\r\n
+        \                   <first_page>63</first_page>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <author>Sena</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-058\">\r\n
+        \                   <journal_title>Asia Major</journal_title>\r\n                    <article_title>The
+        Use and Abuse of History in Early China from Xun Zi to L\xFCshi Chunqiu</article_title>\r\n
+        \                   <volume>18</volume>\r\n                    <first_page>45</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <author>Cook</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-059\">\r\n
+        \                   <volume_title>What Is Taoism? And Other Studies in Chinese
+        Cultural History</volume_title>\r\n                    <first_page>92</first_page>\r\n
+        \                   <cYear>1970</cYear>\r\n                    <author>Creel</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-061\">\r\n
+        \                   <volume_title>Material Virtue: Ethics and the Body in
+        Early China</volume_title>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1163/9789047406778</doi>\r\n
+        \                   <author>Csikszentmihalyi</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-062\">\r\n
+        \                   <doi>10.1007/978-90-481-2927-0_3</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-206\">\r\n
+        \                   <volume_title>Religious and Philosophical Aspects of the
+        Laozi</volume_title>\r\n                    <first_page>127</first_page>\r\n
+        \                   <cYear>1999</cYear>\r\n                    <author>Robinet</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-089\">\r\n
+        \                   <doi>10.1111/j.1540-6253.2007.00464.x</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-245\">\r\n
+        \                   <volume_title>Men of the Cliffs and Caves: The Development
+        of the Chinese Eremitic Tradition to the End of the Han Dynasty</volume_title>\r\n
+        \                   <cYear>1990</cYear>\r\n                    <author>196Vervoorn</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-154\">\r\n
+        \                   <volume_title>China\u2019s Early Empires: A Re-appraisal</volume_title>\r\n
+        \                   <first_page>308</first_page>\r\n                    <cYear>2010</cYear>\r\n
+        \                   <author>Loewe</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-063\">\r\n
+        \                   <doi>10.1017/CBO9781107477711</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-127\">\r\n
+        \                   <volume_title>Introduction to the Reading of Hegel</volume_title>\r\n
+        \                   <cYear>1980</cYear>\r\n                    <author>Koj\xE8ve</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-19\">\r\n
+        \                   <volume_title>182Yin Zhou jinwen jicheng: xiuding zengbu
+        ben</volume_title>\r\n                    <volume>8</volume>\r\n                    <cYear>2007</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-071\">\r\n
+        \                   <volume_title>Zhongguo shi xue shi \u4E2D\u570B\u53F2\u5B78\u53F2</volume_title>\r\n
+        \                   <cYear>1993</cYear>\r\n                    <author>Weiyun</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-140\">\r\n
+        \                   <volume_title>Sanctioned Violence in Early China</volume_title>\r\n
+        \                   <cYear>1990</cYear>\r\n                    <author>Lewis</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-072\">\r\n
+        \                   <volume_title>Zhongguo shi xue yu shi jie shi xue</volume_title>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <author>Weiyun</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-073\">\r\n
+        \                   <doi>10.2307/2049671</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-074\">\r\n
+        \                   <volume_title>The Cloudy Mirror: Tension and Conflict
+        in the Writings of Sima Qian</volume_title>\r\n                    <cYear>1995</cYear>\r\n
+        \                   <author>Durrant</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-133\">\r\n
+        \                   <volume_title>How the Past Was Used: Historical Cultures,
+        c.750\u20132000</volume_title>\r\n                    <cYear>2017</cYear>\r\n
+        \                   <author>Peter</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-077\">\r\n
+        \                   <doi>10.1215/9780822386889-003</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-078\">\r\n
+        \                   <volume_title>The Book of Lord Shang: A Classic of the
+        Chinese School of Law, Translated from the Chinese with Introduction and Notes</volume_title>\r\n
+        \                   <volume>XVII</volume>\r\n                    <cYear>1928</cYear>\r\n
+        \                   <author>Duyvendak</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-085\">\r\n
+        \                   <volume_title>The End of History and the Last Man</volume_title>\r\n
+        \                   <cYear>1992</cYear>\r\n                    <author>Fukuyama</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-105\">\r\n
+        \                   <doi>10.1007/s11466-007-0019-x</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-086\">\r\n
+        \                   <doi>10.1007/978-94-007-4318-2_5</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-091\">\r\n
+        \                   <doi>10.1179/mon.2008.56.1.001</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-100\">\r\n
+        \                   <volume_title>Elements of Chinese Historiography</volume_title>\r\n
+        \                   <cYear>1955</cYear>\r\n                    <author>Han</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-101\">\r\n
+        \                   <volume_title>Empire</volume_title>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <author>Hardt</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-102\">\r\n
+        \                   <volume_title>Worlds of Bronze and Bamboo</volume_title>\r\n
+        \                   <cYear>1999</cYear>\r\n                    <author>Hardy</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-106\">\r\n
+        \                   <volume_title>Hegel\u2019s Philosophy of Right</volume_title>\r\n
+        \                   <cYear>1967</cYear>\r\n                    <author>Hegel</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-108\">\r\n
+        \                   <volume_title>Anthropology: Theoretical Practice in Culture
+        and Society</volume_title>\r\n                    <cYear>2001</cYear>\r\n
+        \                   <author>Herzfeld</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-110\">\r\n
+        \                   <doi>10.1093/past/55.1.3</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-112\">\r\n
+        \                   <volume_title>China\u2019s Imperial Past: An Introduction
+        to Chinese History and Culture</volume_title>\r\n                    <cYear>1975</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1515/9781503621190</doi>\r\n
+        \                   <author>Hucker</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-113\">\r\n
+        \                   <doi>10.1163/9789004339026</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-124\">\r\n
+        \                   <doi>10.1163/9789004376878</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-267\">\r\n
+        \                   <volume_title>Five Lost Classics: Tao, Huanglao, and Yin\u2013Yang
+        in Han China</volume_title>\r\n                    <cYear>1997</cYear>\r\n
+        \                   <author>Yates</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-115\">\r\n
+        \                   <doi>10.1093/acprof:oso/9780190679118.001.0001</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-248\">\r\n
+        \                   <journal_title>Oriens Extremus</journal_title>\r\n                    <article_title>The
+        Scribes\u2019 Genealogy</article_title>\r\n                    <volume>44</volume>\r\n
+        \                   <first_page>3</first_page>\r\n                    <cYear>2003</cYear>\r\n
+        \                   <author>Vogelsang</author>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-118\">\r\n
+        \                   <doi>10.1353/pew.2011.0021</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"9781108348843#EMT-rl-1_BIBe-r-119\">\r\n
+        \                   <volume_title>The Mozi: A Complete Translation</volume_title>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <author>Johnston</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-125\">\r\n
+        \                   <volume_title>The Annals of L\xFC Buwei</volume_title>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <author>Knoblock</author>\r\n
+        \                 </citation>\r\n                  <citation key=\"9781108348843#EMT-rl-1_BIBe-r-129\">\r\n
+        \                   <volume_title>A Chinese Mirror for Magistrates: The Hsin-Y\xFC
+        of Lu Chia</volume_title>\r\n                    <cYear>1988</cYear>\r\n                    <author>Ku</author>\r\n
+        \                 </citation>\r\n                </citation_list>\r\n              </book_metadata>\r\n
+        \           </book>\r\n          </crossref>\r\n        </doi_record>\r\n
+        \     </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:50 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1017
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1017\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dcc73c9f2436-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:51 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GGh3WDwzQ1%2FDNNWioaU%2BlJXrMwusH43DxX%2BZAkqi5VOlUdF%2Bnzsm2qSuWdjYOxneyeTBF9Qobvhf5qrKdrCgySoG1e%2BcFJjqxGXzMJpMgA5%2FKnvNtj%2B3xYLOfZuHqbfAPlUXagI%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

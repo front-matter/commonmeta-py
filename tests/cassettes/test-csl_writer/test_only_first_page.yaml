@@ -1,0 +1,270 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1371
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1371\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dd284f8af96a-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:09:07 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lZlaVf6aEAfPykC9EquAB9dWxhmzrwAIRdK3EBOaP8ykpIBxnjoUtTbfXvXDhTE3XlBBGRZAAnFwjanVbmDTyGdcCAVVvuDKfVi2Phm60ErM0h8xGQArnrW%2F4qba08AfFUB%2F%2FrA%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1371/journal.pone.0214986
+  response:
+    body:
+      string: '{"status":"ok","message-type":"work","message-version":"1.0.0","message":{"indexed":{"date-parts":[[2026,3,19]],"date-time":"2026-03-19T22:04:33Z","timestamp":1773957873863,"version":"3.50.1"},"reference-count":65,"publisher":"Public
+        Library of Science (PLoS)","issue":"5","license":[{"start":{"date-parts":[[2019,5,8]],"date-time":"2019-05-08T00:00:00Z","timestamp":1557273600000},"content-version":"vor","delay-in-days":0,"URL":"https:\/\/creativecommons.org\/publicdomain\/zero\/1.0\/"}],"funder":[{"name":"Unites
+        States Environmental Protection Agency"}],"content-domain":{"domain":["www.plosone.org"],"crossmark-restriction":false},"short-container-title":["PLoS
+        ONE"],"DOI":"10.1371\/journal.pone.0214986","type":"journal-article","created":{"date-parts":[[2019,5,8]],"date-time":"2019-05-08T17:27:27Z","timestamp":1557336447000},"page":"e0214986","update-policy":"https:\/\/doi.org\/10.1371\/journal.pone.corrections_policy","source":"Crossref","is-referenced-by-count":15,"title":["River
+        metrics by the public, for the public"],"prefix":"10.1371","volume":"14","author":[{"ORCID":"https:\/\/orcid.org\/0000-0002-1856-0546","authenticated-orcid":true,"given":"Matthew
+        A.","family":"Weber","sequence":"first","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Paul
+        L.","family":"Ringold","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]}],"member":"340","published-online":{"date-parts":[[2019,5,8]]},"reference":[{"key":"ref1","unstructured":"Hughes,
+        R.M., 1993. Stream Indicator and Design Workshop. Environmental Protection
+        Agency. Report no. EPA\/600\/R-93\/138."},{"key":"ref2","article-title":"Ecological
+        Indicators for the Nation","year":"2000"},{"key":"ref3","article-title":"Evaluation
+        guidelines for ecological indicators. EPA\/620\/R-99\/005","author":"LE Jackson","year":"2000"},{"issue":"2\u20133","key":"ref4","doi-asserted-by":"crossref","first-page":"616","DOI":"10.1016\/j.ecolecon.2007.01.002","article-title":"What
+        are ecosystem services? The need for standardized environmental accounting
+        units","volume":"63","author":"J Boyd","year":"2007","journal-title":"Ecological
+        economics"},{"issue":"12","key":"ref5","doi-asserted-by":"crossref","first-page":"2243","DOI":"10.1016\/j.ecolecon.2011.07.003","article-title":"An
+        operational structure for clarity in ecosystem service values","volume":"70","author":"RJ
+        Johnston","year":"2011","journal-title":"Ecological Economics"},{"issue":"2","key":"ref6","doi-asserted-by":"crossref","first-page":"98","DOI":"10.1890\/110156","article-title":"What
+        data should we collect? A framework for identifying indicators of ecosystem
+        contributions to human well\u2010being","volume":"11","author":"PL Ringold","year":"2013","journal-title":"Frontiers
+        in Ecology and the Environment"},{"issue":"1","key":"ref7","doi-asserted-by":"crossref","first-page":"1","DOI":"10.1017\/S1068280500007590","article-title":"Using
+        ecological production theory to define and select environmental commodities
+        for nonmarket valuation","volume":"42","author":"J Boyd","year":"2013","journal-title":"Agricultural
+        and Resource Economics Review"},{"issue":"3\u20134","key":"ref8","doi-asserted-by":"crossref","first-page":"359","DOI":"10.1561\/101.00000073","article-title":"Using
+        Ecosystem Services Indicators: Improving the Linkage between Biophysical and
+        Economic Analyses","volume":"8","author":"JW Boyd","year":"2016","journal-title":"International
+        Review of Environmental and Resource Economics"},{"issue":"3","key":"ref9","doi-asserted-by":"crossref","DOI":"10.5751\/ES-09496-220315","article-title":"Rivers
+        and streams in the media: a content analysis of ecosystem services","volume":"22","author":"MA
+        Weber","year":"2017","journal-title":"Ecology and Society"},{"issue":"2","key":"ref10","doi-asserted-by":"crossref","first-page":"169","DOI":"10.1007\/s10640-007-9186-4","article-title":"The
+        economic value of water quality","volume":"41","author":"WK Viscusi","year":"2008","journal-title":"Environmental
+        and Resource Economics"},{"key":"ref11","doi-asserted-by":"crossref","first-page":"9","DOI":"10.1016\/j.wre.2016.12.001","article-title":"Economic
+        valuation of river restoration: An analysis of the valuation literature and
+        its uses in decision-making","volume":"17","author":"JC Bergstrom","year":"2017","journal-title":"Water
+        Resources and Economics"},{"key":"ref12","unstructured":"United States Environmental
+        Protection Agency. National water quality inventory, report to congress.1994-2002.
+        <ext-link xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" ext-link-type=\"uri\"
+        xlink:href=\"https:\/\/www.epa.gov\/waterdata\/national-water-quality-inventory-report-congress\"
+        xlink:type=\"simple\">https:\/\/www.epa.gov\/waterdata\/national-water-quality-inventory-report-congress<\/ext-link>,
+        accessed 2018."},{"issue":"1","key":"ref13","doi-asserted-by":"crossref","first-page":"1","DOI":"10.1017\/bca.2017.9","article-title":"Valuing
+        Ecological Improvements in the Chesapeake Bay and the Importance of Ancillary
+        Benefits","volume":"9","author":"C Moore","year":"2018","journal-title":"Journal
+        of Benefit-Cost Analysis"},{"key":"ref14","doi-asserted-by":"crossref","first-page":"59","DOI":"10.1016\/j.ecoser.2016.07.016","article-title":"Valuing
+        instream-related services of wastewater","volume":"21","author":"MA Weber","year":"2016","journal-title":"Ecosystem
+        Services"},{"key":"ref15","doi-asserted-by":"crossref","DOI":"10.1017\/CBO9780511753831","article-title":"Stated
+        choice methods: analysis and applications","author":"JJ Louviere","year":"2000"},{"key":"ref16","doi-asserted-by":"crossref","first-page":"45","DOI":"10.1016\/j.ecoser.2016.01.006","article-title":"Towards
+        a more structured selection process for attributes and levels in choice experiments:
+        A study in a Belgian protected area","volume":"18","author":"S Jeanloz","year":"2016","journal-title":"Ecosystem
+        services"},{"issue":"1","key":"ref17","doi-asserted-by":"crossref","DOI":"10.5751\/ES-00247-050119","article-title":"Communicating
+        ecological indicators to decision makers and the public","volume":"5","author":"A
+        Schiller","year":"2001","journal-title":"Conservation Ecology"},{"key":"ref18","unstructured":"Ringold
+        PL, Boyd J, Landers D, Weber MA, Meeting Date: July 13 to 16, 2009. Report
+        from the Workshop on Indicators of Final Ecosystem Services for Streams. EPA\/600\/R-09\/137.
+        <ext-link xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" ext-link-type=\"uri\"
+        xlink:href=\"http:\/\/www.epa.gov\/nheerl\/arm\/streameco\/index.html\" xlink:type=\"simple\">http:\/\/www.epa.gov\/nheerl\/arm\/streameco\/index.html<\/ext-link>,
+        accessed 2016."},{"key":"ref19","article-title":"A national ecosystem service
+        classification system for final ecosystem goods and services (NESCS)","author":"DH
+        Landers","year":"2013"},{"key":"ref20","doi-asserted-by":"crossref","first-page":"37","DOI":"10.1016\/j.landurbplan.2014.09.006","article-title":"Priority
+        river metrics for residents of an urbanized arid watershed","volume":"133","author":"MA
+        Weber","year":"2015","journal-title":"Landscape and Urban Planning"},{"key":"ref21","unstructured":"Kammerer
+        JC. Largest Rivers in the United States. US Geological Survey. May 1990. <ext-link
+        xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" ext-link-type=\"uri\" xlink:href=\"http:\/\/pubs.usgs.gov\/of\/1987\/ofr87-242\/\"
+        xlink:type=\"simple\">http:\/\/pubs.usgs.gov\/of\/1987\/ofr87-242\/<\/ext-link>,
+        accessed 2016."},{"key":"ref22","unstructured":"United States Department of
+        Agriculture. National School Lunch Program. 2013. <ext-link xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\"
+        ext-link-type=\"uri\" xlink:href=\"http:\/\/www.fns.usda.gov\/sites\/default\/files\/NSLPFactSheet.pdf\"
+        xlink:type=\"simple\">http:\/\/www.fns.usda.gov\/sites\/default\/files\/NSLPFactSheet.pdf<\/ext-link>,
+        accessed 2016."},{"key":"ref23","unstructured":"United States Department of
+        Agriculture. Women Infants and Children Eligibility Requirements. 2015. <ext-link
+        xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" ext-link-type=\"uri\" xlink:href=\"http:\/\/www.fns.usda.gov\/wic\/wic-eligibility-requirements\"
+        xlink:type=\"simple\">http:\/\/www.fns.usda.gov\/wic\/wic-eligibility-requirements<\/ext-link>,
+        accessed 2016."},{"key":"ref24","article-title":"The Focus Group Kit","volume":"6
+        volumes","author":"DL Morgan","year":"1998"},{"key":"ref25","article-title":"Trajectories
+        of environmental and ecological change","author":"D Hulse","year":"2002"},{"key":"ref26","article-title":"Qualitative
+        inquiry and research design: Choosing among five approaches","author":"JW
+        Creswell","year":"2013"},{"issue":"3","key":"ref27","doi-asserted-by":"crossref","first-page":"68","DOI":"10.1136\/ebn.3.3.68","article-title":"Data
+        analysis in qualitative research","volume":"3","author":"S Thorne","year":"2000","journal-title":"Evidence-based
+        nursing"},{"issue":"7","key":"ref28","doi-asserted-by":"crossref","first-page":"14","DOI":"10.3102\/0013189X033007014","article-title":"Mixed
+        methods research: A research paradigm whose time has come","volume":"33","author":"RB
+        Johnson","year":"2004","journal-title":"Educational researcher"},{"issue":"3","key":"ref29","doi-asserted-by":"crossref","first-page":"299","DOI":"10.1007\/s10551-006-9112-7","article-title":"Using
+        best\u2013worst scaling methodology to investigate consumer ethical beliefs
+        across countries","volume":"70","author":"P Auger","year":"2007","journal-title":"Journal
+        of Business Ethics"},{"issue":"1","key":"ref30","doi-asserted-by":"crossref","first-page":"171","DOI":"10.1016\/j.jhealeco.2006.04.002","article-title":"Best\u2013worst
+        scaling: what it can do for health care research and how to do it","volume":"26","author":"TN
+        Flynn","year":"2007","journal-title":"Journal of health economics"},{"key":"ref31","article-title":"Content
+        Analysis: An Introduction to its Methodology","author":"K. Krippendorff","year":"2013"},{"key":"ref32","unstructured":"Qualis
+        Research. The Ethnograph v6 (software). 610 Popes Valley Drive, Colorado Springs,
+        CO 80919. <ext-link xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" ext-link-type=\"uri\"
+        xlink:href=\"http:\/\/www.qualisresearch.com\" xlink:type=\"simple\">http:\/\/www.qualisresearch.com<\/ext-link>,
+        accessed 2018."},{"issue":"3","key":"ref33","doi-asserted-by":"crossref","first-page":"124","DOI":"10.1207\/s15430421tip3903_2","article-title":"Determining
+        validity in qualitative inquiry","volume":"39","author":"JW Creswell","year":"2000","journal-title":"Theory
+        into practice"},{"key":"ref34","article-title":"Research Design: Qualitative,
+        Quantitative, and Mixed Methods Approaches","author":"JW Creswell","year":"2014"},{"key":"ref35","unstructured":"Mitchell
+        RC, Carson RT. The Use of Contingent Valuation Data for Benefit\/Cost Analysis
+        in Water Pollution Control. CR-810224-02. Prepared for US EPA, Office of Policy
+        Planning and Evaluation. Washington, DC. 1986. <ext-link xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\"
+        ext-link-type=\"uri\" xlink:href=\"http:\/\/yosemite1.epa.gov\/ee\/epa\/eerm.nsf\/vwRepNumLookup\/EE-0150?OpenDocument\"
+        xlink:type=\"simple\">http:\/\/yosemite1.epa.gov\/ee\/epa\/eerm.nsf\/vwRepNumLookup\/EE-0150?OpenDocument<\/ext-link>,
+        accessed 2016."},{"key":"ref36","article-title":"The Value of Clean Water:
+        Willingness to Pay for Boatable, Fishable, and Swimmable Water quality","author":"RT
+        Carson","year":"1993","journal-title":"Water Resources Research"},{"issue":"1","key":"ref37","doi-asserted-by":"crossref","first-page":"39","DOI":"10.1017\/S1068280500003464","article-title":"An
+        hedonic analysis of the effects of lake water clarity on New Hampshire lakefront
+        properties","volume":"31","author":"JP Gibbs","year":"2002","journal-title":"Agricultural
+        and Resource Economics Review"},{"issue":"2","key":"ref38","doi-asserted-by":"crossref","first-page":"76","DOI":"10.1890\/140124","article-title":"Recreational
+        demand for clean water: evidence from geotagged photographs by visitors to
+        lakes","volume":"13","author":"BL Keeler","year":"2015","journal-title":"Frontiers
+        in Ecology and the Environment"},{"key":"ref39","unstructured":"United States
+        Environmental Protection Agency. National Summary of Impaired Waters and TMDL
+        Information. 2015. <ext-link xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\"
+        ext-link-type=\"uri\" xlink:href=\"http:\/\/iaspub.epa.gov\/waters10\/attains_nation_cy.control?p_report_type=T#imp_water_by_state\"
+        xlink:type=\"simple\">http:\/\/iaspub.epa.gov\/waters10\/attains_nation_cy.control?p_report_type=T#imp_water_by_state<\/ext-link>,
+        accessed 2016."},{"issue":"2","key":"ref40","doi-asserted-by":"crossref","DOI":"10.5751\/ES-01339-100202","article-title":"Compromised
+        rivers: understanding historical human impacts on rivers in the context of
+        restoration","volume":"10","author":"E Wohl","year":"2005","journal-title":"Ecology
+        and Society"},{"issue":"5","key":"ref41","doi-asserted-by":"crossref","first-page":"665","DOI":"10.1007\/s00267-004-0092-z","article-title":"Public
+        perception as a barrier to introducing wood in rivers for restoration purposes","volume":"36","author":"H
+        Pi\u00e9gay","year":"2005","journal-title":"Environmental Management"},{"issue":"6","key":"ref42","doi-asserted-by":"crossref","first-page":"893","DOI":"10.1007\/s00267-008-9075-9","article-title":"Perceptions
+        of wood in rivers and challenges for stream restoration in the United States","volume":"41","author":"A
+        Chin","year":"2008","journal-title":"Environmental Management"},{"issue":"1","key":"ref43","doi-asserted-by":"crossref","first-page":"98","DOI":"10.1002\/rra.2617","article-title":"The
+        significance of perceptions and feedbacks for effectively managing wood in
+        rivers","volume":"30","author":"A Chin","year":"2014","journal-title":"River
+        Research and Applications"},{"issue":"4","key":"ref44","doi-asserted-by":"crossref","first-page":"419","DOI":"10.1023\/A:1004844425448","article-title":"Statistical
+        analysis of sensitive topics in group and individual interviews","volume":"34","author":"MD
+        Kaplowitz","year":"2000","journal-title":"Quality and Quantity"},{"issue":"5","key":"ref45","doi-asserted-by":"crossref","first-page":"1535","DOI":"10.1016\/j.ecolecon.2008.10.016","article-title":"The
+        total economic value of threatened, endangered and rare species: an updated
+        meta-analysis","volume":"68","author":"L Richardson","year":"2009","journal-title":"Ecological
+        Economics"},{"issue":"5","key":"ref46","doi-asserted-by":"crossref","first-page":"830","DOI":"10.1111\/j.1523-1739.2012.01899.x","article-title":"Public
+        willingness to pay for recovering and downlisting threatened and endangered
+        marine species","volume":"26","author":"K Wallmo","year":"2012","journal-title":"Conservation
+        Biology"},{"issue":"6","key":"ref47","doi-asserted-by":"crossref","first-page":"762","DOI":"10.1111\/j.1526-100X.2008.00407.x","article-title":"Public
+        values for river restoration options on the Middle Rio Grande","volume":"17","author":"MA
+        Weber","year":"2009","journal-title":"Restoration Ecology"},{"issue":"4","key":"ref48","doi-asserted-by":"crossref","first-page":"591","DOI":"10.1111\/j.1467-8489.2004.00263.x","article-title":"Valuing
+        New South Wales rivers for use in benefit transfer","volume":"48","author":"M
+        Morrison","year":"2004","journal-title":"Australian Journal of Agricultural
+        and Resource Economics"},{"issue":"8","key":"ref49","doi-asserted-by":"crossref","first-page":"2097","DOI":"10.1016\/j.biocon.2011.04.032","article-title":"Factors
+        influencing public preferences for invasive alien species management","volume":"144","author":"RL
+        Sharp","year":"2011","journal-title":"Biological Conservation"},{"issue":"12","key":"ref50","doi-asserted-by":"crossref","first-page":"2969","DOI":"10.1016\/j.biocon.2008.09.003","article-title":"Social
+        perceptions of the impacts and benefits of invasive alien species: implications
+        for management","volume":"141","author":"M Garc\u00eda-Llorente","year":"2008","journal-title":"Biological
+        Conservation"},{"issue":"12","key":"ref51","doi-asserted-by":"crossref","first-page":"3089","DOI":"10.1016\/j.biocon.2011.09.014","article-title":"Public
+        and professional views on invasive non-native species\u2013A qualitative social
+        scientific investigation","volume":"144","author":"S Selge","year":"2011","journal-title":"Biological
+        Conservation"},{"issue":"2","key":"ref52","doi-asserted-by":"crossref","first-page":"304","DOI":"10.1016\/j.ecolecon.2005.07.034","article-title":"Valuing
+        the diversity of biodiversity","volume":"58","author":"M Christie","year":"2006","journal-title":"Ecological
+        economics"},{"issue":"2","key":"ref53","doi-asserted-by":"crossref","first-page":"271","DOI":"10.1016\/j.biocon.2006.11.024","article-title":"Understanding
+        mental constructs of biodiversity: implications for biodiversity management
+        and conservation","volume":"136","author":"A Fischer","year":"2007","journal-title":"Biological
+        Conservation"},{"issue":"6167","key":"ref54","doi-asserted-by":"crossref","DOI":"10.1126\/science.1241484","article-title":"Status
+        and ecological effects of the world\u2019s largest carnivores","volume":"343","author":"WJ
+        Ripple","year":"2014","journal-title":"Science"},{"issue":"2","key":"ref55","doi-asserted-by":"crossref","first-page":"281","DOI":"10.3368\/le.86.2.281","article-title":"Estimating
+        the demand for tree canopy: a second-stage hedonic price analysis in Portland,
+        Oregon","volume":"86","author":"NR Netusil","year":"2010","journal-title":"Land
+        Economics"},{"issue":"1","key":"ref56","first-page":"59","article-title":"Valuing
+        vegetation in an urban watershed","volume":"104","author":"J Kadish","year":"2012","journal-title":"Landscape
+        and Urban Planning"},{"issue":"2","key":"ref57","doi-asserted-by":"crossref","first-page":"137","DOI":"10.1080\/08941929409380852","article-title":"Conflicting
+        values about federal forests: A comparison of national and Oregon publics","volume":"7","author":"BS
+        Steel","year":"1994","journal-title":"Society & natural resources"},{"issue":"2","key":"ref58","doi-asserted-by":"crossref","first-page":"97","DOI":"10.1080\/01490409709512242","article-title":"Measuring
+        perceived crowding for high\u2010density river recreation: the effects of
+        situational conditions and personal factors","volume":"19","author":"MA Tarrant","year":"1997","journal-title":"Leisure
+        Sciences"},{"key":"ref59","doi-asserted-by":"crossref","first-page":"1","DOI":"10.1016\/j.wre.2017.02.005","article-title":"The
+        economic value of river restoration","volume":"17","author":"R Brouwer","year":"2017","journal-title":"Water
+        Resources and Economics"},{"issue":"3","key":"ref60","first-page":"231","article-title":"Flood
+        damage estimation- A review of urban stage-damage curves and loss functions","volume":"20","author":"DI
+        Smith","year":"1994","journal-title":"Water S. A"},{"issue":"1\u20132","key":"ref61","doi-asserted-by":"crossref","first-page":"24","DOI":"10.1016\/S0022-1694(03)00084-2","article-title":"A
+        mathematical model for flood loss estimation","volume":"277","author":"D Dutta","year":"2003","journal-title":"Journal
+        of hydrology"},{"issue":"8","key":"ref62","doi-asserted-by":"crossref","first-page":"1697","DOI":"10.5194\/nhess-10-1697-2010","article-title":"Review
+        article&quot; Assessment of economic flood damage&quot;","volume":"10","author":"B
+        Merz","year":"2010","journal-title":"Natural Hazards and Earth System Sciences"},{"key":"ref63","doi-asserted-by":"crossref","first-page":"165","DOI":"10.1016\/j.ecolind.2016.08.018","article-title":"A
+        note on communicating environmental change for non-market valuation","volume":"72","author":"B
+        Fu","year":"2017","journal-title":"Ecological indicators"},{"issue":"4","key":"ref64","doi-asserted-by":"crossref","first-page":"1267","DOI":"10.1890\/1051-0761(2006)016[1267:SEFTEC]2.0.CO;2","article-title":"Setting
+        expectations for the ecological condition of streams: the concept of reference
+        condition","volume":"16","author":"JL Stoddard","year":"2006","journal-title":"Ecological
+        Applications"},{"key":"ref65","article-title":"Internet, Mail and Mixed-Mode
+        Surveys","volume":"Vol 3","author":"DA Dillman","year":"2009"}],"container-title":["PLOS
+        ONE"],"original-title":[],"language":"en","link":[{"URL":"http:\/\/dx.plos.org\/10.1371\/journal.pone.0214986","content-type":"unspecified","content-version":"vor","intended-application":"similarity-checking"}],"deposited":{"date-parts":[[2024,7,17]],"date-time":"2024-07-17T19:29:19Z","timestamp":1721244559000},"score":1,"resource":{"primary":{"URL":"https:\/\/dx.plos.org\/10.1371\/journal.pone.0214986"}},"subtitle":[],"editor":[{"given":"Miguel","family":"Ca\u00f1edo-Arg\u00fcelles
+        Iglesias","sequence":"first","affiliation":[],"role":[{"role":"editor","vocabulary":"crossref"}]}],"short-title":[],"issued":{"date-parts":[[2019,5,8]]},"references-count":65,"journal-issue":{"issue":"5","published-online":{"date-parts":[[2019,5,8]]}},"URL":"https:\/\/doi.org\/10.1371\/journal.pone.0214986","relation":{},"ISSN":["1932-6203"],"issn-type":[{"value":"1932-6203","type":"electronic"}],"subject":[],"published":{"date-parts":[[2019,5,8]]}}}'
+    headers:
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json
+      Date:
+      - Thu, 03 Dec 2026 19:09:07 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+version: 1

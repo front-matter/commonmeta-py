@@ -2,10 +2,13 @@
 
 import json as stdlib_json
 
+import pytest
+
 from commonmeta import Metadata
 from commonmeta.writers.crossref_writer import write_crossref
 
 
+@pytest.mark.vcr
 def test_write_journal_article():
     """Round-trip a Crossref journal article through the writer."""
     subject = Metadata("https://doi.org/10.7554/elife.01567", via="crossref")
@@ -55,6 +58,7 @@ def test_write_journal_article():
     )
 
 
+@pytest.mark.vcr
 def test_write_posted_content():
     """Preprint (posted-content) uses group-title, not container-title,
     and has a `posted` date field in addition to `issued`."""
@@ -70,6 +74,7 @@ def test_write_posted_content():
     assert msg["abstract"].startswith("<jats:p>")
 
 
+@pytest.mark.vcr
 def test_write_dissertation():
     """Dissertation type mapping and ORCID round-trip."""
     subject = Metadata("https://doi.org/10.14264/uql.2020.791", via="crossref")
@@ -84,6 +89,7 @@ def test_write_dissertation():
     assert author["family"] == "Collingwood"
 
 
+@pytest.mark.vcr
 def test_license_always_emits_vor_and_tdm():
     """The writer must always produce both 'vor' and 'tdm' content-version entries."""
     subject = Metadata("https://doi.org/10.7554/elife.01567", via="crossref")

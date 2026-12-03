@@ -1,0 +1,672 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.3389/fpls.2019.00816/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: ''
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:03 GMT
+    status:
+      code: 429
+      message: Too Many Requests
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.3389/fpls.2019.00816/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: ''
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:04 GMT
+    status:
+      code: 429
+      message: Too Many Requests
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.3389/fpls.2019.00816/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: ''
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:08 GMT
+    status:
+      code: 429
+      message: Too Many Requests
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.3389/fpls.2019.00816/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"journal_article\">10.3389/fpls.2019.00816</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Frontiers Media
+        SA</crm-item>\r\n        <crm-item name=\"prefix-name\" type=\"string\">Frontiers
+        Media SA</crm-item>\r\n        <crm-item name=\"member-id\" type=\"number\">1965</crm-item>\r\n
+        \       <crm-item name=\"citation-id\" type=\"number\">108051983</crm-item>\r\n
+        \       <crm-item name=\"journal-id\" type=\"number\">119245</crm-item>\r\n
+        \       <crm-item name=\"deposit-timestamp\" type=\"number\">20190702110813</crm-item>\r\n
+        \       <crm-item name=\"owner-prefix\" type=\"string\">10.3389</crm-item>\r\n
+        \       <crm-item name=\"last-update\" type=\"date\">2019-09-22T02:40:23Z</crm-item>\r\n
+        \       <crm-item name=\"created\" type=\"date\">2019-07-02T07:08:29Z</crm-item>\r\n
+        \       <crm-item name=\"citedby-count\" type=\"number\">31</crm-item>\r\n
+        \       <doi_record>\r\n          <crossref xmlns=\"http://www.crossref.org/xschema/1.1\"
+        xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n
+        \           <journal>\r\n              <journal_metadata>\r\n                <full_title>Frontiers
+        in Plant Science</full_title>\r\n                <abbrev_title>Front. Plant
+        Sci.</abbrev_title>\r\n                <issn media_type=\"electronic\">1664-462X</issn>\r\n
+        \             </journal_metadata>\r\n              <journal_issue>\r\n                <publication_date
+        media_type=\"online\">\r\n                  <month>7</month>\r\n                  <day>2</day>\r\n
+        \                 <year>2019</year>\r\n                </publication_date>\r\n
+        \               <journal_volume>\r\n                  <volume>10</volume>\r\n
+        \               </journal_volume>\r\n              </journal_issue>\r\n              <journal_article
+        publication_type=\"full_text\">\r\n                <titles>\r\n                  <title>Transcriptional
+        Modulation of Polyamine Metabolism in Fruit Species Under Abiotic and Biotic
+        Stress</title>\r\n                </titles>\r\n                <contributors>\r\n
+        \                 <person_name sequence=\"first\" contributor_role=\"author\">\r\n
+        \                   <given_name>Ana Margarida</given_name>\r\n                    <surname>Fortes</surname>\r\n
+        \                 </person_name>\r\n                  <person_name sequence=\"additional\"
+        contributor_role=\"author\">\r\n                    <given_name>Patricia</given_name>\r\n
+        \                   <surname>Agudelo-Romero</surname>\r\n                  </person_name>\r\n
+        \                 <person_name sequence=\"additional\" contributor_role=\"author\">\r\n
+        \                   <given_name>Diana</given_name>\r\n                    <surname>Pimentel</surname>\r\n
+        \                 </person_name>\r\n                  <person_name sequence=\"additional\"
+        contributor_role=\"author\">\r\n                    <given_name>Noam</given_name>\r\n
+        \                   <surname>Alkan</surname>\r\n                  </person_name>\r\n
+        \               </contributors>\r\n                <publication_date media_type=\"online\">\r\n
+        \                 <month>7</month>\r\n                  <day>2</day>\r\n                  <year>2019</year>\r\n
+        \               </publication_date>\r\n                <publisher_item>\r\n
+        \                 <item_number item_number_type=\"article_number\">816</item_number>\r\n
+        \                 <identifier id_type=\"doi\">10.3389/fpls.2019.00816</identifier>\r\n
+        \               </publisher_item>\r\n                <crossmark>\r\n                  <crossmark_version>1</crossmark_version>\r\n
+        \                 <crossmark_policy>10.3389/crossmark-policy</crossmark_policy>\r\n
+        \                 <crossmark_domains>\r\n                    <crossmark_domain>\r\n
+        \                     <domain>frontiersin.org</domain>\r\n                    </crossmark_domain>\r\n
+        \                 </crossmark_domains>\r\n                  <crossmark_domain_exclusive>true</crossmark_domain_exclusive>\r\n
+        \                 <custom_metadata>\r\n                    <fr:program xmlns:fr=\"http://www.crossref.org/fundref.xsd\"
+        name=\"fundref\">\r\n                      <fr:assertion name=\"fundgroup\">\r\n
+        \                       <fr:assertion name=\"award_number\">UID/MULTI/04046/2019</fr:assertion>\r\n
+        \                     </fr:assertion>\r\n                      <fr:assertion
+        name=\"fundgroup\" />\r\n                      <fr:assertion name=\"fundgroup\">\r\n
+        \                       <fr:assertion name=\"funder_name\">\r\n                          COST
+        (European Cooperation in Science and Technology)\r\n                          <fr:assertion
+        name=\"funder_identifier\">http://dx.doi.org/10.13039/501100000921</fr:assertion>\r\n
+        \                       </fr:assertion>\r\n                        <fr:assertion
+        name=\"award_number\">CA17111</fr:assertion>\r\n                      </fr:assertion>\r\n
+        \                   </fr:program>\r\n                    <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                      <ai:free_to_read />\r\n
+        \                     <ai:license_ref applies_to=\"vor\" start_date=\"2019-07-02\">https://creativecommons.org/licenses/by/4.0/</ai:license_ref>\r\n
+        \                   </ai:program>\r\n                  </custom_metadata>\r\n
+        \               </crossmark>\r\n                <doi_data>\r\n                  <doi>10.3389/fpls.2019.00816</doi>\r\n
+        \                 <resource>https://www.frontiersin.org/article/10.3389/fpls.2019.00816/full</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>https://www.frontiersin.org/article/10.3389/fpls.2019.00816/full</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"ref1\">\r\n
+        \                   <journal_title>Plant Physiol. Biochem.</journal_title>\r\n
+        \                   <author>Agudelo-Romero</author>\r\n                    <volume>74</volume>\r\n
+        \                   <first_page>141</first_page>\r\n                    <cYear>2014</cYear>\r\n
+        \                   <article_title>Perturbation of polyamine catabolism affects
+        grape ripening of Vitis vinifera cv. Trincadeira</article_title>\r\n                    <doi>10.1016/j.plaphy.2013.11.002</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref2\">\r\n
+        \                   <journal_title>Plant Physiol. Biochem.</journal_title>\r\n
+        \                   <author>Agudelo-Romero</author>\r\n                    <volume>67</volume>\r\n
+        \                   <first_page>105</first_page>\r\n                    <cYear>2013</cYear>\r\n
+        \                   <article_title>Study of polyamines during grape ripening
+        indicate an important role of polyamine catabolism</article_title>\r\n                    <doi>10.1016/j.plaphy.2013.02.024</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref3\">\r\n
+        \                   <journal_title>J. Exp. Bot.</journal_title>\r\n                    <author>Agudelo-Romero</author>\r\n
+        \                   <volume>66</volume>\r\n                    <first_page>1769</first_page>\r\n
+        \                   <cYear>2015</cYear>\r\n                    <article_title>Transcriptome
+        and metabolome reprogramming in Vitis vinifera cv. Trincadeira berries upon
+        infection with Botrytis cinerea</article_title>\r\n                    <doi>10.1093/jxb/eru517</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref4\">\r\n
+        \                   <journal_title>Planta</journal_title>\r\n                    <author>Alc\xE1zar</author>\r\n
+        \                   <volume>231</volume>\r\n                    <first_page>1237</first_page>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <article_title>Polyamines:
+        molecules with regulatory functions in plant abiotic stress tolerance</article_title>\r\n
+        \                   <doi>10.1007/s00425-010-1130-0</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref5\">\r\n                    <journal_title>MPMI</journal_title>\r\n
+        \                   <author>Alkan</author>\r\n                    <volume>22</volume>\r\n
+        \                   <first_page>1484</first_page>\r\n                    <cYear>2009</cYear>\r\n
+        \                   <article_title>Ammonium secretion by Colletotrichum coccodes
+        activates host NADPH oxidase activity enhancing host cell death and fungal
+        virulence in tomato fruits</article_title>\r\n                    <doi>10.1094/MPMI-22-12-1484</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref6\">\r\n
+        \                   <journal_title>MPMI</journal_title>\r\n                    <author>Alkan</author>\r\n
+        \                   <volume>25</volume>\r\n                    <first_page>85</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <article_title>Ammonium
+        secretion during Colletotrichum coccodes infection modulates salicylic and
+        jasmonic acid pathways of ripe and unripe tomato fruit</article_title>\r\n
+        \                   <doi>10.1094/MPMI-01-11-0020</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref7\">\r\n                    <journal_title>Front.
+        Plant Sci.</journal_title>\r\n                    <author>Alkan</author>\r\n
+        \                   <volume>6</volume>\r\n                    <first_page>889</first_page>\r\n
+        \                   <cYear>2015</cYear>\r\n                    <article_title>Insights
+        into molecular and metabolic events associated with fruit response to post-harvest
+        fungal pathogens</article_title>\r\n                    <doi>10.3389/fpls.2015.00889</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref8\">\r\n
+        \                   <journal_title>Physiol. Plant.</journal_title>\r\n                    <author>Applewhite</author>\r\n
+        \                   <volume>108</volume>\r\n                    <first_page>314</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <article_title>A
+        role for spermidine in the bolting and flowering of Arabidopsis</article_title>\r\n
+        \                   <doi>10.1034/j.1399-3054.2000.108003314.x</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref9\">\r\n                    <journal_title>Plant
+        Sci.</journal_title>\r\n                    <author>Aziz</author>\r\n                    <volume>145</volume>\r\n
+        \                   <first_page>83</first_page>\r\n                    <cYear>1999</cYear>\r\n
+        \                   <article_title>Salt stress-induced proline accumulation
+        and changes in tyramine and polyamine levels are linked to ionic adjustment
+        in tomato leaf discs</article_title>\r\n                    <doi>10.1016/S0168-9452(99)00071-0</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref10\">\r\n
+        \                   <journal_title>Sci. Hortic.</journal_title>\r\n                    <author>Barman</author>\r\n
+        \                   <volume>130</volume>\r\n                    <first_page>795</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <article_title>Putrescine
+        and carnauba wax pretreatments alleviate chilling injury, enhance shelf life
+        and preserve pomegranate fruit quality during cold storage</article_title>\r\n
+        \                   <doi>10.1016/j.scienta.2011.09.005</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref11\">\r\n                    <journal_title>Physiol.
+        Plant.</journal_title>\r\n                    <author>Bregoli</author>\r\n
+        \                   <volume>114</volume>\r\n                    <first_page>472</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <article_title>Peach
+        (Prunus persica) fruit ripening: aminoethoxyvinylglycine (AVG) and exogenous
+        polyamines affect ethylene emission and flesh firmness</article_title>\r\n
+        \                   <doi>10.1034/j.1399-3054.2002.1140317.x</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref12\">\r\n                    <journal_title>Trends
+        Plant Sci.</journal_title>\r\n                    <author>Cantu</author>\r\n
+        \                   <volume>13</volume>\r\n                    <first_page>610</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <article_title>Strangers
+        in the matrix: plant cell walls and pathogen susceptibility</article_title>\r\n
+        \                   <doi>10.1016/j.tplants.2008.09.002</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref13\">\r\n                    <journal_title>Trends
+        Plant Sci.</journal_title>\r\n                    <author>Cona</author>\r\n
+        \                   <volume>11</volume>\r\n                    <first_page>80</first_page>\r\n
+        \                   <cYear>2006</cYear>\r\n                    <article_title>Functions
+        of amine oxidases in plant development and defence</article_title>\r\n                    <doi>10.1016/j.tplants.2005.12.009</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref14\">\r\n
+        \                   <journal_title>Plant Physiol.</journal_title>\r\n                    <author>Cuevas</author>\r\n
+        \                   <volume>148</volume>\r\n                    <first_page>1094</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <article_title>Putrescine
+        is involved in Arabidopsis freezing tolerance and cold acclimation by regulating
+        abscisic acid levels in response to low temperature</article_title>\r\n                    <doi>10.1104/pp.108.122945</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref15\">\r\n
+        \                   <journal_title>J. Exp. Bot.</journal_title>\r\n                    <author>Fern\xE1ndez-Crespo</author>\r\n
+        \                   <volume>66</volume>\r\n                    <first_page>6777</first_page>\r\n
+        \                   <cYear>2015</cYear>\r\n                    <article_title>NH4+
+        protects tomato plants against Pseudomonas syringae by activation of systemic
+        acquired acclimation</article_title>\r\n                    <doi>10.1093/jxb/erv382</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref16\">\r\n
+        \                   <volume_title>Polyamines</volume_title>\r\n                    <author>Fortes</author>\r\n
+        \                   <first_page>433</first_page>\r\n                    <cYear>2018</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1007/978-1-4939-7398-9_36</doi>\r\n
+        \                   <article_title>Polyamine metabolism in climacteric and
+        non-climacteric fruit ripening</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref17\">\r\n                    <journal_title>BMC
+        Plant Biol.</journal_title>\r\n                    <author>Fortes</author>\r\n
+        \                   <volume>11</volume>\r\n                    <first_page>149</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <article_title>Transcript
+        and metabolite analysis in Trincadeira cultivar reveals novel information
+        regarding the dynamics of grape ripening</article_title>\r\n                    <doi>10.1186/1471-2229-11-149</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref18\">\r\n
+        \                   <journal_title>Biomed. Res. Int.</journal_title>\r\n                    <author>Fortes</author>\r\n
+        \                   <volume>2010</volume>\r\n                    <first_page>583691</first_page>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <article_title>Organogenic
+        nodule formation in hop: a tool to study morphogenesis in plants with biotechnological
+        and medicinal applications</article_title>\r\n                    <doi>10.1155/2010/583691</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref19\">\r\n
+        \                   <journal_title>Plant Physiol.</journal_title>\r\n                    <author>Gonzalez</author>\r\n
+        \                   <volume>156</volume>\r\n                    <first_page>2266</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <article_title>Perturbation
+        of spermine synthase gene expression and transcript profiling provide new
+        insights on the role of the tetraamine spermine in Arabidopsis defense against
+        Pseudomonas viridiflava</article_title>\r\n                    <doi>10.1104/pp.110.171413</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref20\">\r\n
+        \                   <journal_title>Postharvest Biol. Technol.</journal_title>\r\n
+        \                   <author>Gonz\xE1lez-Aguilar</author>\r\n                    <volume>18</volume>\r\n
+        \                   <first_page>19</first_page>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <article_title>Polyamines induced by hot water treatments
+        reduce chilling injury and decay in pepper fruit</article_title>\r\n                    <doi>10.1016/S0925-5214(99)00054-X</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref21\">\r\n
+        \                   <journal_title>J. Exp. Bot.</journal_title>\r\n                    <author>Hatmi</author>\r\n
+        \                   <volume>66</volume>\r\n                    <first_page>775</first_page>\r\n
+        \                   <cYear>2015</cYear>\r\n                    <article_title>Drought
+        stress tolerance in grapevine involves activation of polyamine oxidation contributing
+        to improved immune response and low susceptibility to Botrytis cinerea</article_title>\r\n
+        \                   <doi>10.1093/jxb/eru436</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref22\">\r\n                    <journal_title>J.
+        Exp. Bot.</journal_title>\r\n                    <author>Hatmi</author>\r\n
+        \                   <volume>65</volume>\r\n                    <first_page>75</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <article_title>Osmotic
+        stress-induced polyamine oxidation mediates defence responses and reduces
+        stress-enhanced grapevine susceptibility to Botrytis cinerea</article_title>\r\n
+        \                   <doi>10.1093/jxb/ert351</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref23\">\r\n                    <journal_title>Front.
+        Plant Sci.</journal_title>\r\n                    <author>Hatmi</author>\r\n
+        \                   <volume>9</volume>\r\n                    <first_page>1010</first_page>\r\n
+        \                   <cYear>2018</cYear>\r\n                    <article_title>Osmotic
+        stress and ABA affect immune response and susceptibility of grapevine berries
+        to gray mold by priming polyamine accumulation</article_title>\r\n                    <doi>10.3389/fpls.2018.01010</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref24\">\r\n
+        \                   <journal_title>Physiol. Mol. Biol. Plants</journal_title>\r\n
+        \                   <author>Hazarika</author>\r\n                    <volume>17</volume>\r\n
+        \                   <first_page>115</first_page>\r\n                    <cYear>2011</cYear>\r\n
+        \                   <article_title>Biotic and abiotic stress tolerance in
+        transgenic tomatoes by constitutive expression of S-adenosylmethionine decarboxylase
+        gene</article_title>\r\n                    <doi>10.1007/s12298-011-0053-y</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref25\">\r\n
+        \                   <journal_title>Front. Plant Sci.</journal_title>\r\n                    <author>Jancewicz</author>\r\n
+        \                   <volume>7</volume>\r\n                    <first_page>870</first_page>\r\n
+        \                   <cYear>2016</cYear>\r\n                    <article_title>Cadaverine\u2019s
+        functional role in plant development and environmental response</article_title>\r\n
+        \                   <doi>10.3389/fpls.2016.00870</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref26\">\r\n                    <journal_title>Front.
+        Plant Sci.</journal_title>\r\n                    <author>Jim\xE9nez-Bremont</author>\r\n
+        \                   <volume>5</volume>\r\n                    <first_page>95</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <article_title>Physiological
+        and molecular implications of plant polyamine metabolism during biotic interactions</article_title>\r\n
+        \                   <doi>10.3389/fpls.2014.00095</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref27\">\r\n                    <journal_title>Postharvest
+        Biol. Technol.</journal_title>\r\n                    <author>Khan</author>\r\n
+        \                   <volume>46</volume>\r\n                    <first_page>36</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <article_title>Pre-storage
+        putrescine application suppresses ethylene biosynthesis and retards fruit
+        softening during low temperature storage in \u2018Angelino\u2019 plum</article_title>\r\n
+        \                   <doi>10.1016/j.postharvbio.2007.03.018</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref28\">\r\n                    <journal_title>Sci.
+        Hortic.</journal_title>\r\n                    <author>Khosroshahi</author>\r\n
+        \                   <volume>114</volume>\r\n                    <first_page>27</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <article_title>Effect
+        of exogenous putrescine on post-harvest life of strawberry (Fragaria ananassa
+        Duch.) fruit, cultivar Selva</article_title>\r\n                    <doi>10.1016/j.scienta.2007.05.006</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref29\">\r\n
+        \                   <journal_title>Plant Physiol.</journal_title>\r\n                    <author>Kim</author>\r\n
+        \                   <volume>162</volume>\r\n                    <first_page>2067</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <article_title>Pepper
+        arginine decarboxylase is required for polyamine and \u03B3-aminobutyric acid
+        signaling in cell death and defense response</article_title>\r\n                    <doi>10.1104/pp.113.217372</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref30\">\r\n
+        \                   <journal_title>J. Agric. Food Chem.</journal_title>\r\n
+        \                   <author>Koushesh saba</author>\r\n                    <volume>60</volume>\r\n
+        \                   <first_page>8947</first_page>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <article_title>Postharvest polyamine application alleviates
+        chilling injury and affects apricot storage ability</article_title>\r\n                    <doi>10.1021/jf302088e</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref31\">\r\n
+        \                   <journal_title>J. Am. Soc. Hortic. Sci.</journal_title>\r\n
+        \                   <author>Kramer</author>\r\n                    <volume>116</volume>\r\n
+        \                   <first_page>813</first_page>\r\n                    <cYear>1991</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.21273/JASHS.116.5.813</doi>\r\n
+        \                   <article_title>Inhibition of softening by polyamine application
+        in \u2018Golden Delicious\u2019 and \u2018McIntosh\u2019 apples</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref32\">\r\n
+        \                   <journal_title>JARQ</journal_title>\r\n                    <author>Liu</author>\r\n
+        \                   <volume>40</volume>\r\n                    <first_page>51</first_page>\r\n
+        \                   <cYear>2006</cYear>\r\n                    <article_title>Involvement
+        of polyamine in floral and fruit development</article_title>\r\n                    <doi>10.6090/jarq.40.51</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref33\">\r\n
+        \                   <journal_title>BMC Plant Biol.</journal_title>\r\n                    <author>Majumdar</author>\r\n
+        \                   <volume>17</volume>\r\n                    <first_page>264</first_page>\r\n
+        \                   <cYear>2017</cYear>\r\n                    <article_title>Polyamines
+        in the life of Arabidopsis: profiling the expression of S-adenosylmethionine
+        decarboxylase (SAMDC) gene family during its life cycle</article_title>\r\n
+        \                   <doi>10.1186/s12870-017-1208-y</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref34\">\r\n                    <journal_title>J.
+        Hortic. Sci. Biotechnol.</journal_title>\r\n                    <author>Malik</author>\r\n
+        \                   <volume>80</volume>\r\n                    <first_page>363</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <article_title>Pre-storage
+        application of polyamines improves shelf-life and fruit quality of mango</article_title>\r\n
+        \                   <doi>10.1080/14620316.2005.11511945</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref35\">\r\n                    <journal_title>Plant
+        Physiol.</journal_title>\r\n                    <author>Marina</author>\r\n
+        \                   <volume>147</volume>\r\n                    <first_page>2164</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <article_title>Apoplastic
+        polyamine oxidation plays different roles in local responses of tobacco to
+        infection by the necrotrophic fungus Sclerotinia sclerotiorum and the biotrophic
+        bacterium Pseudomonas viridiflava</article_title>\r\n                    <doi>10.1104/pp.108.122614</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref36\">\r\n
+        \                   <journal_title>J. Food Sci.</journal_title>\r\n                    <author>Mart\xEDnez-Romero</author>\r\n
+        \                   <volume>67</volume>\r\n                    <first_page>1706</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <article_title>Effects
+        of postharvest putrescine treatment on extending shelf life and reducing mechanical
+        damage in apricot</article_title>\r\n                    <doi>10.1111/j.1365-2621.2002.tb08710.x</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref37\">\r\n
+        \                   <journal_title>J. Food Sci.</journal_title>\r\n                    <author>Mart\xEDnez-Romero</author>\r\n
+        \                   <volume>65</volume>\r\n                    <first_page>288</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <article_title>Exogenous
+        polyamines and gibberellic acid effects on peach (Prunus persica L.) storability
+        improvement</article_title>\r\n                    <doi>10.1111/j.1365-2621.2000.tb15995.x</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref38\">\r\n
+        \                   <journal_title>J. Sci. Food Agric.</journal_title>\r\n
+        \                   <author>Mart\xEDnez-Romero</author>\r\n                    <volume>79</volume>\r\n
+        \                   <first_page>1589</first_page>\r\n                    <cYear>1999</cYear>\r\n
+        \                   <article_title>Effects of post-harvest putrescine and
+        calcium treatments on reducing mechanical damage and polyamines and abscisic
+        acid levels during lemon storage</article_title>\r\n                    <doi>10.1002/(SICI)1097-0010(199909)79:12&lt;1589::AID-JSFA403&gt;3.0.CO;2-J</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref39\">\r\n
+        \                   <journal_title>Plant Sci.</journal_title>\r\n                    <author>Mattoo</author>\r\n
+        \                   <volume>174</volume>\r\n                    <first_page>386</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <article_title>Higher
+        polyamines restore and enhance metabolic memory in ripening fruit</article_title>\r\n
+        \                   <doi>10.1016/j.plantsci.2008.01.011</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref40\">\r\n                    <journal_title>Amino
+        Acids</journal_title>\r\n                    <author>Mattoo</author>\r\n                    <volume>38</volume>\r\n
+        \                   <first_page>405</first_page>\r\n                    <cYear>2010</cYear>\r\n
+        \                   <article_title>Polyamines and cellular metabolism in plants:
+        transgenic approaches reveal different responses to diamine putrescine versus
+        higher polyamines spermidine and spermine</article_title>\r\n                    <doi>10.1007/s00726-009-0399-4</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref41\">\r\n
+        \                   <journal_title>Front. Plant Sci.</journal_title>\r\n                    <author>Minocha</author>\r\n
+        \                   <volume>5</volume>\r\n                    <first_page>175</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <article_title>Polyamines
+        and abiotic stress in plants: a complex relationship1</article_title>\r\n
+        \                   <doi>10.3389/fpls.2014.00175</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref42\">\r\n                    <journal_title>Postharvest
+        Biol. Technol.</journal_title>\r\n                    <author>Mirdehghan</author>\r\n
+        \                   <volume>44</volume>\r\n                    <first_page>26</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <article_title>Pre-storage
+        application of polyamines by pressure or immersion improves shelf-life of
+        pomegranate stored at chilling temperature by increasing endogenous polyamine
+        levels</article_title>\r\n                    <doi>10.1016/j.postharvbio.2006.11.010</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref43\">\r\n
+        \                   <journal_title>Plant Signal. Behav.</journal_title>\r\n
+        \                   <author>Moschou</author>\r\n                    <volume>3</volume>\r\n
+        \                   <first_page>1061</first_page>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <article_title>Plant polyamine catabolism: the state of
+        the art</article_title>\r\n                    <doi>10.4161/psb.3.12.7172</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref44\">\r\n
+        \                   <journal_title>Plant Physiol.</journal_title>\r\n                    <author>Nambeesan</author>\r\n
+        \                   <volume>158</volume>\r\n                    <first_page>1034</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <article_title>Polyamines
+        attenuate ethylene-mediated defense responses to abrogate resistance to Botrytis
+        cinerea in tomato</article_title>\r\n                    <doi>10.1104/pp.111.188698</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref45\">\r\n
+        \                   <journal_title>Plant J.</journal_title>\r\n                    <author>Nambeesan</author>\r\n
+        \                   <volume>63</volume>\r\n                    <first_page>836</first_page>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <article_title>Overexpression
+        of yeast spermidine synthase impacts ripening, senescence and decay symptoms
+        in tomato</article_title>\r\n                    <doi>10.1111/j.1365-313X.2010.04286.x</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref46\">\r\n
+        \                   <journal_title>Plant Sci.</journal_title>\r\n                    <author>P\xE1l</author>\r\n
+        \                   <volume>237</volume>\r\n                    <first_page>16</first_page>\r\n
+        \                   <cYear>2015</cYear>\r\n                    <article_title>Speculation:
+        polyamines are important in abiotic stress signaling</article_title>\r\n                    <doi>10.1016/j.plantsci.2015.05.003</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref47\">\r\n
+        \                   <journal_title>J. Biosci.</journal_title>\r\n                    <author>Pandey</author>\r\n
+        \                   <volume>25</volume>\r\n                    <first_page>291</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <article_title>Role
+        of polyamines and ethylene as modulators of plant senescence</article_title>\r\n
+        \                   <doi>10.1007/BF02703938</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref48\">\r\n                    <journal_title>Postharvest
+        Biol. Technol.</journal_title>\r\n                    <author>P\xE9rez-Vicente</author>\r\n
+        \                   <volume>25</volume>\r\n                    <first_page>25</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <article_title>Role
+        of polyamines in extending shelf life and the reduction of mechanical damage
+        during plum (Prunus salicina Lindl.) storage</article_title>\r\n                    <doi>10.1016/S0925-5214(01)00146-6</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref49\">\r\n
+        \                   <journal_title>J. Hortic. Sci. Biotechnol.</journal_title>\r\n
+        \                   <author>Petkou</author>\r\n                    <volume>79</volume>\r\n
+        \                   <first_page>977</first_page>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <article_title>Effects of polyamines on ethylene production,
+        respiration and ripening of kiwifruit</article_title>\r\n                    <doi>10.1080/14620316.2004.11511876</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref50\">\r\n
+        \                   <journal_title>J. Food Sci.</journal_title>\r\n                    <author>Ponappa</author>\r\n
+        \                   <volume>58</volume>\r\n                    <first_page>361</first_page>\r\n
+        \                   <cYear>1993</cYear>\r\n                    <article_title>Vacuum
+        infiltration of polyamines increases firmness of strawberry slices under various
+        storage conditions</article_title>\r\n                    <doi>10.1111/j.1365-2621.1993.tb04275.x</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref51\">\r\n
+        \                   <journal_title>J. Exp. Bot.</journal_title>\r\n                    <author>Pottosin</author>\r\n
+        \                   <volume>65</volume>\r\n                    <first_page>1271</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <article_title>Cross-talk
+        between reactive oxygen species and polyamines in regulation of ion transport
+        across the plasma membrane: implications for plant adaptive responses</article_title>\r\n
+        \                   <doi>10.1093/jxb/ert423</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref52\">\r\n                    <journal_title>Plant
+        Biotechnol.</journal_title>\r\n                    <author>Prabhavathi</author>\r\n
+        \                   <volume>24</volume>\r\n                    <first_page>273</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <article_title>Polyamine
+        accumulation in transgenic eggplant enhances tolerance to multiple abiotic
+        stresses and fungal resistance</article_title>\r\n                    <doi>10.5511/plantbiotechnology.24.273</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref53\">\r\n
+        \                   <journal_title>J. Plant Growth Regul.</journal_title>\r\n
+        \                   <author>Radhakrishnan</author>\r\n                    <volume>32</volume>\r\n
+        \                   <first_page>22</first_page>\r\n                    <cYear>2013</cYear>\r\n
+        \                   <article_title>Spermine promotes acclimation to osmotic
+        stress by modifying antioxidant, abscisic acid, and jasmonic acid signals
+        in soybean</article_title>\r\n                    <doi>10.1007/s00344-012-9274-8</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref54\">\r\n
+        \                   <journal_title>J. Agric. Food Chem.</journal_title>\r\n
+        \                   <author>Rodriguez</author>\r\n                    <volume>49</volume>\r\n
+        \                   <first_page>4700</first_page>\r\n                    <cYear>2001</cYear>\r\n
+        \                   <article_title>Effect of different treatments on the evolution
+        of polyamines during refrigerated storage of eggplants</article_title>\r\n
+        \                   <doi>10.1021/jf0001031</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref55\">\r\n                    <journal_title>Front.
+        Plant Sci.</journal_title>\r\n                    <author>Seifi</author>\r\n
+        \                   <volume>10</volume>\r\n                    <first_page>117</first_page>\r\n
+        \                   <cYear>2019</cYear>\r\n                    <article_title>Spermine
+        differentially refines plant defense responses against biotic and abiotic
+        stresses</article_title>\r\n                    <doi>10.3389/fpls.2019.00117</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref56\">\r\n
+        \                   <journal_title>J. Agric. Food Chem.</journal_title>\r\n
+        \                   <author>Serrano</author>\r\n                    <volume>45</volume>\r\n
+        \                   <first_page>1668</first_page>\r\n                    <cYear>1997</cYear>\r\n
+        \                   <article_title>Modified atmosphere packaging minimizes
+        increases in putrescine and abscisic acid levels caused by chilling injury
+        in pepper fruit</article_title>\r\n                    <doi>10.1021/jf960866h</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref57\">\r\n
+        \                   <journal_title>Postharvest Biol. Technol.</journal_title>\r\n
+        \                   <author>Serrano</author>\r\n                    <volume>30</volume>\r\n
+        \                   <first_page>259</first_page>\r\n                    <cYear>2003</cYear>\r\n
+        \                   <article_title>Effects of exogenous putrescine on improving
+        shelf life of four plum cultivars</article_title>\r\n                    <doi>10.1016/S0925-5214(03)00113-3</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref58\">\r\n
+        \                   <journal_title>J. Agric. Food Chem.</journal_title>\r\n
+        \                   <author>Serrano</author>\r\n                    <volume>46</volume>\r\n
+        \                   <first_page>2465</first_page>\r\n                    <cYear>1998</cYear>\r\n
+        \                   <article_title>CO2 treatment of zucchini squash reduces
+        chilling-induced physiological changes</article_title>\r\n                    <doi>10.1021/jf970864c</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref59\">\r\n
+        \                   <journal_title>Amino Acids</journal_title>\r\n                    <author>Sobieszczuk-Nowicka</author>\r\n
+        \                   <volume>49</volume>\r\n                    <first_page>49</first_page>\r\n
+        \                   <cYear>2017</cYear>\r\n                    <article_title>Polyamine
+        catabolism adds fuel to leaf senescence</article_title>\r\n                    <doi>10.1007/s00726-016-2377-y</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref60\">\r\n
+        \                   <journal_title>Plant Cell Environ.</journal_title>\r\n
+        \                   <author>Tanou</author>\r\n                    <volume>37</volume>\r\n
+        \                   <first_page>864</first_page>\r\n                    <cYear>2014</cYear>\r\n
+        \                   <article_title>Polyamines reprogram oxidative and nitrosative
+        status and the proteome of citrus plants exposed to salinity stress</article_title>\r\n
+        \                   <doi>10.1111/pce.12204</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref61\">\r\n                    <journal_title>Front.
+        Plant Sci.</journal_title>\r\n                    <author>Tavladoraki</author>\r\n
+        \                   <volume>7</volume>\r\n                    <first_page>824</first_page>\r\n
+        \                   <cYear>2016</cYear>\r\n                    <article_title>Copper-containing
+        amine oxidases and FAD-dependent polyamine oxidases are key players in plant
+        tissue differentiation and organ development</article_title>\r\n                    <doi>10.3389/fpls.2016.00824</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref62\">\r\n
+        \                   <journal_title>Planta</journal_title>\r\n                    <author>Tiburcio</author>\r\n
+        \                   <volume>240</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <article_title>The
+        roles of polyamines during the lifespan of plants: from development to stress</article_title>\r\n
+        \                   <doi>10.1007/s00425-014-2055-9</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref63\">\r\n                    <journal_title>Postharvest
+        Biol. Technol.</journal_title>\r\n                    <author>Torrigiani</author>\r\n
+        \                   <volume>33</volume>\r\n                    <first_page>293</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <article_title>Pre-harvest
+        polyamine and aminoethoxyvinylglycine (AVG) applications modulate fruit ripening
+        in stark red gold nectarines (Prunus persica L. Batsch)</article_title>\r\n
+        \                   <doi>10.1016/j.postharvbio.2004.03.008</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref64\">\r\n                    <journal_title>J.
+        Plant Physiol.</journal_title>\r\n                    <author>Toumi</author>\r\n
+        \                   <volume>167</volume>\r\n                    <first_page>519</first_page>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <article_title>Abscisic
+        acid signals reorientation of polyamine metabolism to orchestrate stress responses
+        via the polyamine exodus pathway in grapevine</article_title>\r\n                    <doi>10.1016/j.jplph.2009.10.022</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref65\">\r\n
+        \                   <journal_title>Trends Food Sci. Technol.</journal_title>\r\n
+        \                   <author>Valero</author>\r\n                    <volume>13</volume>\r\n
+        \                   <first_page>228</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <article_title>The role of polyamines in the improvement
+        of the shelf life of fruit</article_title>\r\n                    <doi>10.1016/S0924-2244(02)00134-6</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref66\">\r\n
+        \                   <journal_title>J. Agric. Food Chem.</journal_title>\r\n
+        \                   <author>Valero</author>\r\n                    <volume>46</volume>\r\n
+        \                   <first_page>2102</first_page>\r\n                    <cYear>1998</cYear>\r\n
+        \                   <article_title>Influence of postharvest treatment with
+        putrescine and calcium on endogenous polyamines, firmness, and abscisic acid
+        in lemon (citrus lemon L. Burm cv. Verna)</article_title>\r\n                    <doi>10.1021/jf970866x</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref67\">\r\n
+        \                   <volume_title>Recent research developments in agricultural
+        and food chemistry</volume_title>\r\n                    <author>Valero</author>\r\n
+        \                   <first_page>39</first_page>\r\n                    <cYear>1999</cYear>\r\n
+        \                   <article_title>Polyamine roles on the post-harvest of
+        fruits: a review</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref68\">\r\n                    <journal_title>New Phytol.</journal_title>\r\n
+        \                   <author>Walters</author>\r\n                    <volume>159</volume>\r\n
+        \                   <first_page>109</first_page>\r\n                    <cYear>2003</cYear>\r\n
+        \                   <article_title>Resistance to plant pathogens: possible
+        roles for free polyamines and polyamine catabolism</article_title>\r\n                    <doi>10.1046/j.1469-8137.2003.00802.x</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref69\">\r\n
+        \                   <journal_title>Plant Mol. Biol.</journal_title>\r\n                    <author>Yoda</author>\r\n
+        \                   <volume>70</volume>\r\n                    <first_page>103</first_page>\r\n
+        \                   <cYear>2009</cYear>\r\n                    <article_title>Polyamines
+        as a common source of hydrogen peroxide in host- and nonhost hypersensitive
+        response during pathogen infection</article_title>\r\n                    <doi>10.1007/s11103-009-9459-0</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref70\">\r\n
+        \                   <journal_title>Acta Hortic.</journal_title>\r\n                    <author>Zheng</author>\r\n
+        \                   <volume>632</volume>\r\n                    <first_page>317</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <article_title>Effects
+        of polyamines and salicylic acid on postharvest storage of \u201CPonkan\u201D
+        mandarin</article_title>\r\n                    <doi>10.17660/ActaHortic.2004.632.41</doi>\r\n
+        \                 </citation>\r\n                </citation_list>\r\n              </journal_article>\r\n
+        \           </journal>\r\n          </crossref>\r\n        </doi_record>\r\n
+        \     </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:17 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.3389
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.3389\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dbef993b0121-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:17 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2Bi8ZEnAsMPAkDNiZQ9LV9rP1jSFpG%2FPhySZtjA%2FC7Xsko7d7Z3VtZjryiOuHq%2BI3b37XzOfg0ZHWIqhpOmqPovgw8UWs013z4ckSx4j9KZyhdWY7f0KZclo0idZVenGp97j6Kbc%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

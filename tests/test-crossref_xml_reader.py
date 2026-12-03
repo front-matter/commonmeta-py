@@ -94,6 +94,7 @@ def test_doi_with_data_citation():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_journal_article():
     "journal article"
     string = "10.1371/journal.pone.0000030"
@@ -153,6 +154,7 @@ def test_journal_article():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_journal_article_with_funding():
     "journal article with funding"
     string = "10.3389/fpls.2019.00816"
@@ -213,6 +215,7 @@ def test_journal_article_with_funding():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_journal_article_original_language():
     "journal article with original language"
     string = "https://doi.org/10.7600/jspfsm.56.60"
@@ -265,6 +268,7 @@ def test_journal_article_original_language():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_journal_article_with_rdf_for_container():
     "journal article with RDF for container"
     string = "https://doi.org/10.1163/1937240X-00002096"
@@ -319,6 +323,7 @@ def test_journal_article_with_rdf_for_container():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_book_chapter_with_rdf_for_container():
     "book chapter with RDF for container"
     string = "https://doi.org/10.1007/978-3-642-33191-6_49"
@@ -359,6 +364,7 @@ def test_book_chapter_with_rdf_for_container():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_posted_content():
     "posted content"
     string = "https://doi.org/10.1101/097196"
@@ -405,6 +411,7 @@ def test_posted_content():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_peer_review():
     "peer review"
     string = "10.7554/elife.55167.sa2"
@@ -453,6 +460,7 @@ def test_peer_review():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_dissertation():
     "dissertation"
     string = "10.14264/uql.2020.791"
@@ -494,6 +502,7 @@ def test_dissertation():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_doi_with_sici():
     "doi with sici"
     string = "10.1890/0012-9658(2006)87[2832:tiopma]2.0.co;2"
@@ -548,6 +557,7 @@ def test_doi_with_sici():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_doi_with_orcid():
     "doi_with_orcid"
     string = "10.1155/2012/291294"
@@ -619,6 +629,7 @@ def test_doi_with_orcid():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_date_in_future():
     "date_in_future"
     string = "10.1016/j.ejphar.2015.03.018"
@@ -703,6 +714,7 @@ def test_date_in_future():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_vor_with_url():
     "vor_with_url"
     string = "10.1038/hdy.2013.26"
@@ -760,6 +772,7 @@ def test_vor_with_url():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_dataset():
     "dataset"
     string = "10.2210/pdb4hhb/pdb"
@@ -797,6 +810,7 @@ def test_dataset():
     assert subject.provider == "DataCite"
 
 
+@pytest.mark.vcr
 def test_component():
     "component"
     string = "10.1371/journal.pmed.0030277.g001"
@@ -826,6 +840,7 @@ def test_component():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_dataset_usda():
     "dataset usda"
     string = "10.2737/RDS-2018-0001"
@@ -871,6 +886,7 @@ def test_dataset_usda():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_crossref_xml():
     """crossref.xml"""
     string = path.join(path.dirname(__file__), "fixtures", "crossref.xml")
@@ -879,6 +895,7 @@ def test_crossref_xml():
     assert subject.id == "https://doi.org/10.7554/elife.01567"
 
 
+@pytest.mark.vcr
 def test_book_chapter():
     "book chapter"
     string = "10.1007/978-3-662-46370-3_13"
@@ -918,6 +935,7 @@ def test_book_chapter():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_another_book_chapter():
     "another book chapter"
     string = "10.1007/978-3-319-75889-3_1"
@@ -953,6 +971,7 @@ def test_another_book_chapter():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_yet_another_book_chapter():
     "yet another book chapter"
     string = "https://doi.org/10.4018/978-1-4666-1891-6.ch004"
@@ -1003,6 +1022,7 @@ def test_yet_another_book_chapter():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_missing_contributor():
     "missing contributor"
     string = "https://doi.org/10.3390/publications6020015"
@@ -1062,6 +1082,7 @@ def test_missing_contributor():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_book():
     "book"
     string = "https://doi.org/10.1017/9781108348843"
@@ -1099,6 +1120,7 @@ def test_book():
     assert subject.provider == "Crossref"
 
 
+@pytest.mark.vcr
 def test_proceedings_article():
     "proceedings article"
     string = "10.1145/3448016.3452841"

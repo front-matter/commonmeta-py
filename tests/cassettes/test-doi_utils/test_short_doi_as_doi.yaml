@@ -1,0 +1,48 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: HEAD
+    uri: https://doi.org/d8g2nw
+  response:
+    body:
+      string: ''
+    headers:
+      CF-RAY:
+      - a644dd333b150cbb-DUS
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:09:09 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6qXKBEfnEBb9ftdsGYG%2FpKPaBQIoVQLUAe1wjVECHhXMxCJd9f5Vy3BRCT8kWj145ZVyppKRdiz8%2B%2BEWtjti%2FMseLXngggfgylA6jxxo06I4OrhQ48bpYxi7uMxHIpfsxghX4Wc%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      expires:
+      - Fri, 04 Dec 2026 19:09:09 GMT
+      location:
+      - https://doi.org/10.1002/1521-3773(20000804)39:15%3C2756::AID-ANIE2756%3E3.0.CO;2-I
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+    status:
+      code: 301
+      message: Moved Permanently
+version: 1

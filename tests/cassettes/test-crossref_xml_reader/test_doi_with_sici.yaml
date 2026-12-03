@@ -1,0 +1,225 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1890/0012-9658(2006)87%5B2832:tiopma%5D2.0.co;2/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"journal_article\">10.1890/0012-9658(2006)87[2832:TIOPMA]2.0.CO;2</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Wiley</crm-item>\r\n
+        \       <crm-item name=\"prefix-name\" type=\"string\">Wiley (John Wiley &amp;
+        Sons)</crm-item>\r\n        <crm-item name=\"member-id\" type=\"number\">311</crm-item>\r\n
+        \       <crm-item name=\"citation-id\" type=\"number\">27649490</crm-item>\r\n
+        \       <crm-item name=\"journal-id\" type=\"number\">55410</crm-item>\r\n
+        \       <crm-item name=\"deposit-timestamp\" type=\"number\">201102201008410776</crm-item>\r\n
+        \       <crm-item name=\"owner-prefix\" type=\"string\">10.1002</crm-item>\r\n
+        \       <crm-item name=\"last-update\" type=\"date\">2024-02-14T14:50:42Z</crm-item>\r\n
+        \       <crm-item name=\"created\" type=\"date\">2007-06-04T19:36:12Z</crm-item>\r\n
+        \       <crm-item name=\"citedby-count\" type=\"number\">104</crm-item>\r\n
+        \       <doi_record>\r\n          <crossref xmlns=\"http://www.crossref.org/xschema/1.1\"
+        xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n
+        \           <journal>\r\n              <journal_metadata language=\"en\">\r\n
+        \               <full_title>Ecology</full_title>\r\n                <abbrev_title>Ecology</abbrev_title>\r\n
+        \               <issn media_type=\"print\">0012-9658</issn>\r\n              </journal_metadata>\r\n
+        \             <journal_issue>\r\n                <publication_date media_type=\"print\">\r\n
+        \                 <month>11</month>\r\n                  <year>2006</year>\r\n
+        \               </publication_date>\r\n                <journal_volume>\r\n
+        \                 <volume>87</volume>\r\n                </journal_volume>\r\n
+        \               <issue>11</issue>\r\n              </journal_issue>\r\n              <journal_article
+        publication_type=\"full_text\">\r\n                <titles>\r\n                  <title>THE
+        IMPACT OF PARASITE MANIPULATION AND PREDATOR FORAGING BEHAVIOR ON PREDATOR\u2013PREY
+        COMMUNITIES</title>\r\n                </titles>\r\n                <contributors>\r\n
+        \                 <person_name sequence=\"first\" contributor_role=\"author\">\r\n
+        \                   <given_name>A.</given_name>\r\n                    <surname>Fenton</surname>\r\n
+        \                 </person_name>\r\n                  <person_name sequence=\"additional\"
+        contributor_role=\"author\">\r\n                    <given_name>S. A.</given_name>\r\n
+        \                   <surname>Rands</surname>\r\n                  </person_name>\r\n
+        \               </contributors>\r\n                <publication_date media_type=\"print\">\r\n
+        \                 <month>11</month>\r\n                  <year>2006</year>\r\n
+        \               </publication_date>\r\n                <pages>\r\n                  <first_page>2832</first_page>\r\n
+        \                 <last_page>2841</last_page>\r\n                </pages>\r\n
+        \               <publisher_item>\r\n                  <identifier id_type=\"doi\">10.1890/0012-9658(2006)87[2832:TIOPMA]2.0.CO;2</identifier>\r\n
+        \               </publisher_item>\r\n                <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                  <ai:license_ref applies_to=\"tdm\"
+        start_date=\"2015-09-01\">http://doi.wiley.com/10.1002/tdm_license_1.1</ai:license_ref>\r\n
+        \               </ai:program>\r\n                <doi_data>\r\n                  <doi>10.1890/0012-9658(2006)87[2832:TIOPMA]2.0.CO;2</doi>\r\n
+        \                 <resource>http://doi.wiley.com/10.1890/0012-9658(2006)87[2832:TIOPMA]2.0.CO;2</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>https://onlinelibrary.wiley.com/doi/full/10.1890/0012-9658(2006)87%5B2832:TIOPMA%5D2.0.CO;2</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                  <collection
+        property=\"text-mining\">\r\n                    <item>\r\n                      <resource
+        content_version=\"vor\">https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1890%2F0012-9658(2006)87%5B2832:TIOPMA%5D2.0.CO;2</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"i0012-9658-87-11-2832-anderson1\">\r\n
+        \                   <doi>10.2307/3933</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-anderson2\">\r\n                    <doi>10.1098/rstb.1981.0005</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-bethel1\">\r\n
+        \                   <doi>10.2307/3278623</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-bowers1\">\r\n                    <doi>10.1016/S0022-5193(05)80240-1</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-brown1\">\r\n
+        \                   <doi>10.1098/rspb.1999.0864</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-brown2\">\r\n                    <doi>10.1017/S0031182001008678</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-brown3\">\r\n
+        \                   <doi>10.1016/S0020-7519(02)00013-9</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-damsgaard1\">\r\n
+        \                   <doi>10.1016/j.seares.2005.04.001</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-dobson2\">\r\n                    <doi>10.1086/415837</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-dobson1\">\r\n
+        \                   <doi>10.1086/424681</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-dobson3\">\r\n                    <doi>10.2307/5339</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-dobson4\">\r\n
+        \                   <unstructured_citation>\r\n                      A. P.
+        Dobson, and A. E. Keymer .1985 .Life history models .Pages347 -384\r\n                      <i>in</i>\r\n
+        \                     D. W. T. Crompton and B. B. Nickol, editorsBiology of
+        the Acanthocephala Cambridge University Press, Cambridge, UK.\r\n                    </unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-fenton1\">\r\n
+        \                   <doi>10.1016/j.ijpara.2004.02.003</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-franz1\">\r\n                    <doi>10.1017/S0031182002001932</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-getz1\">\r\n
+        \                   <doi>10.1086/284112</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-holling1\">\r\n                    <doi>10.4039/Ent91385-7</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-holt1\">\r\n
+        \                   <doi>10.1086/284153</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-holt2\">\r\n                    <doi>10.1086/284409</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-hudson1\">\r\n
+        \                   <doi>10.1126/science.282.5397.2256</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-hudson2\">\r\n                    <doi
+        provider=\"crossref\">10.1093/oso/9780198506201.001.0001</doi>\r\n                    <unstructured_citation>P.
+        J. Hudson, A. Rizzoli, B. T. Grenfell, H. Heesterbeek, and A. P. Dobson .2002
+        .The ecology of wildlife diseases Oxford University Press, Oxford, UK.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-keeling1\">\r\n
+        \                   <doi>10.1098/rspb.1999.0716</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-lacroix1\">\r\n                    <doi>10.1371/journal.pbio.0030298</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-lafferty1\">\r\n
+        \                   <doi>10.1086/285444</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-mccallum1\">\r\n                    <doi>10.1016/S0169-5347(01)02144-9</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-moore1\">\r\n
+        \                   <doi>10.2307/1937807</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-moore2\">\r\n                    <doi>10.1086/284224</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-moore3\">\r\n
+        \                   <unstructured_citation>J. Moore, 2002 .Parasites and the
+        behavior of animals Oxford University Press, New York, New York, USA.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-morand1\">\r\n
+        \                   <doi>10.1016/S0304-3800(96)00028-2</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-poulin1\">\r\n                    <doi
+        provider=\"crossref\">10.1017/S0031182000085127</doi>\r\n                    <unstructured_citation>\r\n
+        \                     R. Poulin, 1994 .The evolution of parasite manipulation
+        of host behaviour: a theoretical analysis .Parasitology,\r\n                      <b>109</b>\r\n
+        \                     :S109 -S118 .\r\n                    </unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-rands1\">\r\n
+        \                   <doi>10.1006/jtbi.1999.1048</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-seppala1\">\r\n                    <doi>10.1016/j.anbehav.2005.01.020</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-stephens1\">\r\n
+        \                   <unstructured_citation>D. W. Stephens, and J. R. Krebs
+        .1986 .Foraging theory Princeton University Press, Princeton, New Jersey,
+        USA.</unstructured_citation>\r\n                  </citation>\r\n                  <citation
+        key=\"i0012-9658-87-11-2832-swinton1\">\r\n                    <doi>10.1046/j.1365-2656.1998.00176.x</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-thomas1\">\r\n
+        \                   <doi>10.1016/j.beproc.2004.06.010</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-thomas2\">\r\n                    <doi>10.1016/S1471-4922(02)02339-5</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-thomas3\">\r\n
+        \                   <doi>10.1098/rspb.1998.0403</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-tompkins1\">\r\n                    <doi>10.1111/j.1420-9101.2003.00688.x</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"i0012-9658-87-11-2832-turner1\">\r\n
+        \                   <doi>10.1098/rspb.2002.2213</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"i0012-9658-87-11-2832-ydenberg1\">\r\n                    <unstructured_citation>\r\n
+        \                     R. C. Ydenberg, 1998 .Behavioral decisions about foraging
+        and predator avoidance .Pages343 -378\r\n                      <i>in</i>\r\n
+        \                     R. Dukas, editorCognitive ecology: the evolutionary
+        ecology of information processing and decision making University of Chicago
+        Press, Chicago, Illinois, USA.\r\n                    </unstructured_citation>\r\n
+        \                 </citation>\r\n                </citation_list>\r\n              </journal_article>\r\n
+        \           </journal>\r\n          </crossref>\r\n        </doi_record>\r\n
+        \     </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:20 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1890
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1890\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dc05fb57717a-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:20 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Fg%2B1i%2Bu4%2B7lA0S1Oyzi8t%2BzZoynTPE029Vn1kU2IF3UQ8Eg1GOUApnJwQjXb6SHsjOG0IsoeuwWThlK8Y2d702A1fwXCdzW5%2FKEqk5Z1MjuXSyzgWI6WlleWhG2OmUGqAhK%2F3Xk%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

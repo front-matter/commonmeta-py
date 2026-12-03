@@ -1,0 +1,281 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1007/978-3-642-33191-6_49/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"book_content\">10.1007/978-3-642-33191-6_49</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Springer Science
+        and Business Media LLC</crm-item>\r\n        <crm-item name=\"prefix-name\"
+        type=\"string\">Springer-Verlag</crm-item>\r\n        <crm-item name=\"member-id\"
+        type=\"number\">297</crm-item>\r\n        <crm-item name=\"citation-id\" type=\"number\">57182224</crm-item>\r\n
+        \       <crm-item name=\"book-id\" type=\"number\">2373699</crm-item>\r\n
+        \       <crm-item name=\"series-id\" type=\"number\">267818</crm-item>\r\n
+        \       <crm-item name=\"deposit-timestamp\" type=\"number\">20120821214636</crm-item>\r\n
+        \       <crm-item name=\"owner-prefix\" type=\"string\">10.1007</crm-item>\r\n
+        \       <crm-item name=\"last-update\" type=\"date\">2025-04-06T21:34:27Z</crm-item>\r\n
+        \       <crm-item name=\"created\" type=\"date\">2012-08-21T15:47:07Z</crm-item>\r\n
+        \       <crm-item name=\"citedby-count\" type=\"number\">4</crm-item>\r\n
+        \       <doi_record>\r\n          <crossref xmlns=\"http://www.crossref.org/xschema/1.0\"
+        xsi:schemaLocation=\"http://www.crossref.org/xschema/1.0 http://doi.crossref.org/schemas/unixref1.0.xsd\">\r\n
+        \           <book book_type=\"other\">\r\n              <book_series_metadata>\r\n
+        \               <series_metadata>\r\n                  <contributors>\r\n
+        \                   <person_name contributor_role=\"editor\" sequence=\"first\">\r\n
+        \                     <given_name>David</given_name>\r\n                      <surname>Hutchison</surname>\r\n
+        \                   </person_name>\r\n                    <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                      <given_name>Takeo</given_name>\r\n
+        \                     <surname>Kanade</surname>\r\n                    </person_name>\r\n
+        \                   <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                     <given_name>Josef</given_name>\r\n                      <surname>Kittler</surname>\r\n
+        \                   </person_name>\r\n                    <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                      <given_name>Jon M.</given_name>\r\n
+        \                     <surname>Kleinberg</surname>\r\n                    </person_name>\r\n
+        \                   <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                     <given_name>Friedemann</given_name>\r\n                      <surname>Mattern</surname>\r\n
+        \                   </person_name>\r\n                    <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                      <given_name>John C.</given_name>\r\n
+        \                     <surname>Mitchell</surname>\r\n                    </person_name>\r\n
+        \                   <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                     <given_name>Moni</given_name>\r\n                      <surname>Naor</surname>\r\n
+        \                   </person_name>\r\n                    <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                      <given_name>Oscar</given_name>\r\n
+        \                     <surname>Nierstrasz</surname>\r\n                    </person_name>\r\n
+        \                   <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                     <given_name>C.</given_name>\r\n                      <surname>Pandu
+        Rangan</surname>\r\n                    </person_name>\r\n                    <person_name
+        contributor_role=\"editor\" sequence=\"additional\">\r\n                      <given_name>Bernhard</given_name>\r\n
+        \                     <surname>Steffen</surname>\r\n                    </person_name>\r\n
+        \                   <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                     <given_name>Madhu</given_name>\r\n                      <surname>Sudan</surname>\r\n
+        \                   </person_name>\r\n                    <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                      <given_name>Demetri</given_name>\r\n
+        \                     <surname>Terzopoulos</surname>\r\n                    </person_name>\r\n
+        \                   <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                     <given_name>Doug</given_name>\r\n                      <surname>Tygar</surname>\r\n
+        \                   </person_name>\r\n                    <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                      <given_name>Moshe Y.</given_name>\r\n
+        \                     <surname>Vardi</surname>\r\n                    </person_name>\r\n
+        \                   <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                     <given_name>Gerhard</given_name>\r\n                      <surname>Weikum</surname>\r\n
+        \                   </person_name>\r\n                  </contributors>\r\n
+        \                 <titles>\r\n                    <title>Lecture Notes in
+        Computer Science</title>\r\n                  </titles>\r\n                  <issn
+        media_type=\"print\">0302-9743</issn>\r\n                  <issn media_type=\"electronic\">1611-3349</issn>\r\n
+        \               </series_metadata>\r\n                <contributors>\r\n                  <person_name
+        contributor_role=\"editor\" sequence=\"first\">\r\n                    <given_name>George</given_name>\r\n
+        \                   <surname>Bebis</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                   <given_name>Richard</given_name>\r\n                    <surname>Boyle</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                    <given_name>Bahram</given_name>\r\n
+        \                   <surname>Parvin</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                   <given_name>Darko</given_name>\r\n                    <surname>Koracin</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                    <given_name>Charless</given_name>\r\n
+        \                   <surname>Fowlkes</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                   <given_name>Sen</given_name>\r\n                    <surname>Wang</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                    <given_name>Min-Hyung</given_name>\r\n
+        \                   <surname>Choi</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                   <given_name>Stephan</given_name>\r\n                    <surname>Mantler</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                    <given_name>J\xFCrgen</given_name>\r\n
+        \                   <surname>Schulze</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                   <given_name>Daniel</given_name>\r\n                    <surname>Acevedo</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                    <given_name>Klaus</given_name>\r\n
+        \                   <surname>Mueller</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                   <given_name>Michael</given_name>\r\n                    <surname>Papka</surname>\r\n
+        \                 </person_name>\r\n                </contributors>\r\n                <titles>\r\n
+        \                 <title>Advances in Visual Computing</title>\r\n                </titles>\r\n
+        \               <volume>7432</volume>\r\n                <publication_date
+        media_type=\"print\">\r\n                  <year>2012</year>\r\n                </publication_date>\r\n
+        \               <isbn media_type=\"print\">978-3-642-33190-9</isbn>\r\n                <isbn
+        media_type=\"electronic\">978-3-642-33191-6</isbn>\r\n                <publisher>\r\n
+        \                 <publisher_name>Springer Berlin Heidelberg</publisher_name>\r\n
+        \                 <publisher_place>Berlin, Heidelberg</publisher_place>\r\n
+        \               </publisher>\r\n                <doi_data>\r\n                  <doi>10.1007/978-3-642-33191-6</doi>\r\n
+        \                 <resource>http://www.springerlink.com/index/10.1007/978-3-642-33191-6</resource>\r\n
+        \                 <collection property=\"crawler-based\" setbyID=\"springer\">\r\n
+        \                   <item crawler=\"iParadigms\">\r\n                      <resource>http://www.springerlink.com/index/pdf/10.1007/978-3-642-33191-6</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \             </book_series_metadata>\r\n              <content_item component_type=\"chapter\"
+        level_sequence_number=\"1\" publication_type=\"full_text\">\r\n                <contributors>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"first\">\r\n
+        \                   <given_name>Lili</given_name>\r\n                    <surname>Chen</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                    <given_name>Giorgio</given_name>\r\n
+        \                   <surname>Panin</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"additional\">\r\n
+        \                   <given_name>Alois</given_name>\r\n                    <surname>Knoll</surname>\r\n
+        \                 </person_name>\r\n                </contributors>\r\n                <titles>\r\n
+        \                 <title>Human Body Orientation Estimation in Multiview Scenarios</title>\r\n
+        \               </titles>\r\n                <component_number>Chapter 49</component_number>\r\n
+        \               <publication_date media_type=\"print\">\r\n                  <year>2012</year>\r\n
+        \               </publication_date>\r\n                <pages>\r\n                  <first_page>499</first_page>\r\n
+        \                 <last_page>508</last_page>\r\n                </pages>\r\n
+        \               <doi_data>\r\n                  <doi>10.1007/978-3-642-33191-6_49</doi>\r\n
+        \                 <resource>http://link.springer.com/10.1007/978-3-642-33191-6_49</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>http://link.springer.com/content/pdf/10.1007/978-3-642-33191-6_49.pdf</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"49_CR1\">\r\n
+        \                   <doi provider=\"crossref\">10.1109/ICCV.2001.937537</doi>\r\n
+        \                   <unstructured_citation>Khan, S., Javed, O., Rasheed, Z.,
+        Shah, M.: Human tracking in multiple cameras. In: Proceedings of the 8th IEEE
+        International Conference on Computer Vision, Vancouver, Canada, pp. 331\u2013336
+        (2001)</unstructured_citation>\r\n                  </citation>\r\n                  <citation
+        key=\"49_CR2\">\r\n                    <author>K. Okuma</author>\r\n                    <first_page>28</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <series_title>Lecture
+        Notes in Computer Science</series_title>\r\n                    <volume_title>Computer
+        Vision - ECCV 2004</volume_title>\r\n                    <doi>10.1007/978-3-540-24670-1_3</doi>\r\n
+        \                   <unstructured_citation>Okuma, K., Taleghani, A., de Freitas,
+        N., Little, J.J., Lowe, D.G.: A Boosted Particle Filter: Multitarget Detection
+        and Tracking. In: Pajdla, T., Matas, J(G.) (eds.) ECCV 2004. LNCS, vol.\_3021,
+        pp. 28\u201339. Springer, Heidelberg (2004)</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"49_CR3\">\r\n                    <journal_title>International
+        Journal of Computer Vision</journal_title>\r\n                    <author>B.
+        Wu</author>\r\n                    <volume>75</volume>\r\n                    <first_page>247</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi>10.1007/s11263-006-0027-7</doi>\r\n
+        \                   <unstructured_citation>Wu, B., Nevatia, R.: Detection
+        and tracking of multiple, partially occluded humans by bayesian combination
+        of edgelet based part detectors. International Journal of Computer Vision\_75,
+        247\u2013266 (2007)</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"49_CR4\">\r\n                    <doi provider=\"crossref\">10.1109/ICCV.2007.4408936</doi>\r\n
+        \                   <unstructured_citation>Leibe, B., Schindler, K., Van Gool,
+        L.: Coupled detection and trajectory estimation for multi-object tracking.
+        In: International Conference on Computer Vision (2007)</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"49_CR5\">\r\n
+        \                   <doi provider=\"crossref\">10.1109/CVPR.2010.5540156</doi>\r\n
+        \                   <unstructured_citation>Andriluka, M., Roth, S., Schiele,
+        B.: Monocular 3d pose estimation and tracking by detection. In: IEEE Conference
+        on Computer Vision and Pattern Recognition, CVPR (2010)</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"49_CR6\">\r\n
+        \                   <doi provider=\"crossref\">10.1109/WMVC.2007.10</doi>\r\n
+        \                   <unstructured_citation>Lee, M.W., Nevatia, R.: Body part
+        detection for human pose estimation and tracking. In: IEEE Workshop on Motion
+        and Video Computing (2007)</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"49_CR7\">\r\n                    <unstructured_citation>Yao,
+        J., Odobez, J.: Multi-camera 3d person tracking with particle filter in a
+        surveillance environment. In: 8th European Signal Processing Conference, EUSIPCO
+        (2008)</unstructured_citation>\r\n                  </citation>\r\n                  <citation
+        key=\"49_CR8\">\r\n                    <doi provider=\"crossref\">10.1109/IVS.2008.4621257</doi>\r\n
+        \                   <unstructured_citation>Gandhi, T., Trivedi, M.: Image
+        based estimation of pedestrian orientation for improving path prediction.
+        In: IEEE IV Symposium, pp. 506\u2013511 (2008)</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"49_CR9\">\r\n
+        \                   <doi provider=\"crossref\">10.1109/AVSS.2011.6027284</doi>\r\n
+        \                   <unstructured_citation>Chen, C., Heili, A., Odobez, J.:
+        Combined estimation of location and body pose in surveillance video. In: IEEE
+        Conf. on Advanced Video and Signal Based Surveillance, AVSS (2011)</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"49_CR10\">\r\n
+        \                   <doi provider=\"crossref\">10.5220/0003316904740483</doi>\r\n
+        \                   <unstructured_citation>Chen, L., Panin, G., Knoll, A.:
+        Multi-camera people tracking with hierarchical likelihood grids. In: Proceedings
+        of the 6th International Conference on Computer Vision Theory and Applications,
+        pp. 474\u2013483 (2011)</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"49_CR11\">\r\n                    <unstructured_citation>Griesser,
+        A., Roeck, D.S., Neubeck, A., Van Gool, L.: Gpu-based foreground-background
+        segmentation using an extended colinearity criterion. In: Proc. of Vison,
+        Modeling, and Visualization (VMV), pp. 319\u2013326 (2005)</unstructured_citation>\r\n
+        \                 </citation>\r\n                </citation_list>\r\n              </content_item>\r\n
+        \           </book>\r\n          </crossref>\r\n        </doi_record>\r\n
+        \     </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:18 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1007
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1007\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dbf9cb58e67c-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:18 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WV8npV4s2zoJjJpWGlEGB7MICJHcGYmwZZEVx9QWgFSxRVkyeUnEwRuiaLITeiHNZX8X0ayNoLRpzd9NnrEMh2L%2FH1lx3g3ZRaKIGxZ8iMVvlbEwF1YuwqmhWeflkqM6KemIoSg%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

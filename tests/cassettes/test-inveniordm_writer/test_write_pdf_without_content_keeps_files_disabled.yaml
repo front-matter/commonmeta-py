@@ -1,0 +1,144 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.datacite.org/dois/10.5281/zenodo.5244404?include=media,client
+  response:
+    body:
+      string: "{\"data\":{\"id\":\"10.5281/zenodo.5244404\",\"type\":\"dois\",\"attributes\":{\"doi\":\"10.5281/zenodo.5244404\",\"prefix\":\"10.5281\",\"suffix\":\"zenodo.5244404\",\"identifiers\":[],\"alternateIdentifiers\":[],\"creators\":[{\"name\":\"Holmes,
+        Edward C\",\"givenName\":\"Edward C\",\"familyName\":\"Holmes\",\"affiliation\":[\"School
+        of Life and Environmental Sciences and School of Medical Sciences, The University
+        of Sydney, Sydney, NSW 2006, Australia\"],\"nameIdentifiers\":[]},{\"name\":\"Goldstein,
+        Stephen A\",\"givenName\":\"Stephen A\",\"familyName\":\"Goldstein\",\"affiliation\":[\"Department
+        of Human Genetics, University of Utah, Salt Lake City, UT 84112, USA\"],\"nameIdentifiers\":[]},{\"name\":\"Rasmussen,
+        Angela L\",\"givenName\":\"Angela L\",\"familyName\":\"Rasmussen\",\"affiliation\":[\"Vaccine
+        and Infectious Disease Organization, University of Saskatchewan, Saskatoon,
+        SK, S7N 5E3, Canada\"],\"nameIdentifiers\":[]},{\"name\":\"Robertson, David
+        L\",\"givenName\":\"David L\",\"familyName\":\"Robertson\",\"affiliation\":[\"MRC-University
+        of Glasgow Centre for Virus Research, Glasgow, G61 1QH, UK\"],\"nameIdentifiers\":[]},{\"name\":\"Crits-Christoph,
+        Alexander\",\"givenName\":\"Alexander\",\"familyName\":\"Crits-Christoph\",\"affiliation\":[\"Department
+        of Plant and Microbial Biology, University of California Berkeley, Berkeley,
+        CA 94704, USA\"],\"nameIdentifiers\":[]},{\"name\":\"Wertheim, Joel O\",\"givenName\":\"Joel
+        O\",\"familyName\":\"Wertheim\",\"affiliation\":[\"Department of Medicine,
+        University of California San Diego, La Jolla, CA 92093, USA\"],\"nameIdentifiers\":[]},{\"name\":\"Anthony,
+        Simon J\",\"givenName\":\"Simon J\",\"familyName\":\"Anthony\",\"affiliation\":[\"Department
+        of Pathology, Microbiology, and Immunology, University of California Davis
+        School of Veterinary Medicine, Davis, CA 95616, USA\"],\"nameIdentifiers\":[]},{\"name\":\"Barclay,
+        Wendy S\",\"givenName\":\"Wendy S\",\"familyName\":\"Barclay\",\"affiliation\":[\"Department
+        of Infectious Disease, Imperial College London, W2 1PG, UK\"],\"nameIdentifiers\":[]},{\"name\":\"Boni,
+        Maciej F\",\"givenName\":\"Maciej F\",\"familyName\":\"Boni\",\"affiliation\":[\"Center
+        for Infectious Disease Dynamics, Department of Biology, The Pennsylvania State
+        University, University Park, PA 16802, USA\"],\"nameIdentifiers\":[]},{\"name\":\"Doherty,
+        Peter C\",\"givenName\":\"Peter C\",\"familyName\":\"Doherty\",\"affiliation\":[\"Department
+        of Microbiology and Immunology, The University of Melbourne at the Doherty
+        Institute, 792 Elizabeth St, Melbourne, VIC 3000, Australia\"],\"nameIdentifiers\":[]},{\"name\":\"Farrar,
+        Jeremy\",\"givenName\":\"Jeremy\",\"familyName\":\"Farrar\",\"affiliation\":[\"The
+        Wellcome Trust, London, NW1 2BE, UK\"],\"nameIdentifiers\":[]},{\"name\":\"Geoghegan,
+        Jemma L\",\"givenName\":\"Jemma L\",\"familyName\":\"Geoghegan\",\"affiliation\":[\"Department
+        of Microbiology and Immunology, University of Otago, Dunedin, New Zealand.
+        Institute of Environmental Science and Research, Wellington, New Zealand\"],\"nameIdentifiers\":[]},{\"name\":\"Jiang,
+        Xiaowei\",\"givenName\":\"Xiaowei\",\"familyName\":\"Jiang\",\"affiliation\":[\"Department
+        of Biological Sciences, Xi'an Jiaotong-Liverpool University (XJTLU), Suzhou,
+        China\"],\"nameIdentifiers\":[]},{\"name\":\"Leibowitz, Julian L\",\"givenName\":\"Julian
+        L\",\"familyName\":\"Leibowitz\",\"affiliation\":[\"Department of Microbial
+        Pathogenesis and Immunology, Texas A\\u0026M University, College Station,
+        TX 77807, USA\"],\"nameIdentifiers\":[]},{\"name\":\"Neil, Stuart J D\",\"givenName\":\"Stuart
+        J D\",\"familyName\":\"Neil\",\"affiliation\":[\"Department of Infectious
+        Diseases, King's College London, Guy's Hospital, London SE1 9RT, UK\"],\"nameIdentifiers\":[]},{\"name\":\"Skern,
+        Tim\",\"givenName\":\"Tim\",\"familyName\":\"Skern\",\"affiliation\":[\"Max
+        Perutz Labs, Medical University of Vienna, Vienna Biocenter, Dr. Bohr-Gasse
+        9/3, A-1030 Vienna, Austria\"],\"nameIdentifiers\":[]},{\"name\":\"Weiss,
+        Susan R\",\"givenName\":\"Susan R\",\"familyName\":\"Weiss\",\"affiliation\":[\"Perelman
+        School of Medicine, University of Pennsylvania. Philadelphia, PA 19104, USA\"],\"nameIdentifiers\":[]},{\"name\":\"Worobey,
+        Michael\",\"givenName\":\"Michael\",\"familyName\":\"Worobey\",\"affiliation\":[\"Department
+        of Ecology and Evolutionary Biology, University of Arizona, Tucson, AZ 85721,
+        USA\"],\"nameIdentifiers\":[]},{\"name\":\"Andersen, Kristian G\",\"givenName\":\"Kristian
+        G\",\"familyName\":\"Andersen\",\"affiliation\":[\"Department of Immunology
+        and Microbiology, The Scripps Research Institute, La Jolla, CA 92037, USA\"],\"nameIdentifiers\":[]},{\"name\":\"Garry,
+        Robert F\",\"givenName\":\"Robert F\",\"familyName\":\"Garry\",\"affiliation\":[\"Department
+        of Microbiology and Immunology, Tulane University School of Medicine, New
+        Orleans, LA 70112, USA\"],\"nameIdentifiers\":[]},{\"name\":\"Rambaut, Andrew\",\"givenName\":\"Andrew\",\"familyName\":\"Rambaut\",\"affiliation\":[\"Institute
+        of Evolutionary Biology, University of Edinburgh, Edinburgh, EH9 FL, UK\"],\"nameIdentifiers\":[]}],\"titles\":[{\"title\":\"The
+        Origins of SARS-CoV-2: A Critical Review\"}],\"publisher\":\"Zenodo\",\"container\":{\"type\":\"Series\",\"identifier\":\"https://zenodo.org/communities/sars-cov-2-origins\",\"identifierType\":\"URL\"},\"publicationYear\":2021,\"subjects\":[{\"subject\":\"sars-cov-2\"},{\"subject\":\"covid-19\"},{\"subject\":\"origins\"},{\"subject\":\"zoonosis\"}],\"contributors\":[],\"dates\":[{\"date\":\"2021-08-18\",\"dateType\":\"Issued\"}],\"language\":null,\"types\":{\"ris\":\"JOUR\",\"bibtex\":\"article\",\"citeproc\":\"article-journal\",\"schemaOrg\":\"ScholarlyArticle\",\"resourceTypeGeneral\":\"JournalArticle\"},\"relatedIdentifiers\":[{\"relationType\":\"IsVersionOf\",\"relatedIdentifier\":\"10.5281/zenodo.5075887\",\"relatedIdentifierType\":\"DOI\"},{\"relationType\":\"IsPartOf\",\"relatedIdentifier\":\"https://zenodo.org/communities/sars-cov-2-origins\",\"relatedIdentifierType\":\"URL\"}],\"relatedItems\":[],\"sizes\":[],\"formats\":[],\"version\":\"Authors'
+        final version\",\"rightsList\":[{\"rights\":\"Creative Commons Attribution
+        Non Commercial No Derivatives 4.0 International\",\"rightsUri\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode\",\"schemeUri\":\"https://spdx.org/licenses/\",\"rightsIdentifier\":\"cc-by-nc-nd-4.0\",\"rightsIdentifierScheme\":\"SPDX\"},{\"rights\":\"Open
+        Access\",\"rightsUri\":\"info:eu-repo/semantics/openAccess\"}],\"descriptions\":[{\"description\":\"The
+        Origins of SARS-CoV-2: A Critical Review Holmes et al. Published online: 18-Aug-2021,
+        Cell, https://doi.org/10.1016/j.cell.2021.08.017 Since the first reports of
+        a novel SARS-like coronavirus in December 2019 in Wuhan, China, there has
+        been intense interest in understanding how SARS-CoV-2 emerged in the human
+        population. Recent debate has coalesced around two competing ideas: a \u201Claboratory
+        escape\u201D scenario and zoonotic emergence. Here, we critically review the
+        current scientific evidence that may help clarify the origin of SARS-CoV-2.
+        Computer readable versions of data tables, SVG maps, and acknowledgements
+        of sequence data used are available from: https://github.com/sars-cov-2-origins/critical-review\",\"descriptionType\":\"Abstract\"},{\"description\":\"Authors'
+        final peer-reviewed version. Published as: https://doi.org/10.1016/j.cell.2021.08.017\",\"descriptionType\":\"Other\"}],\"geoLocations\":[],\"fundingReferences\":[],\"xml\":\"PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjEvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC41MjgxL1pFTk9ETy41MjQ0NDA0PC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+SG9sbWVzLCBFZHdhcmQgQzwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+RWR3YXJkIEM8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+SG9sbWVzPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+U2Nob29sIG9mIExpZmUgYW5kIEVudmlyb25tZW50YWwgU2NpZW5jZXMgYW5kIFNjaG9vbCBvZiBNZWRpY2FsIFNjaWVuY2VzLCBUaGUgVW5pdmVyc2l0eSBvZiBTeWRuZXksIFN5ZG5leSwgTlNXIDIwMDYsIEF1c3RyYWxpYTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkdvbGRzdGVpbiwgU3RlcGhlbiBBPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5TdGVwaGVuIEE8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+R29sZHN0ZWluPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+RGVwYXJ0bWVudCBvZiBIdW1hbiBHZW5ldGljcywgVW5pdmVyc2l0eSBvZiBVdGFoLCBTYWx0IExha2UgQ2l0eSwgVVQgODQxMTIsIFVTQTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPlJhc211c3NlbiwgQW5nZWxhIEw8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkFuZ2VsYSBMPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJhc211c3NlbjwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uPlZhY2NpbmUgYW5kIEluZmVjdGlvdXMgRGlzZWFzZSBPcmdhbml6YXRpb24sIFVuaXZlcnNpdHkgb2YgU2Fza2F0Y2hld2FuLCBTYXNrYXRvb24sIFNLLCBTN04gNUUzLCBDYW5hZGE8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5Sb2JlcnRzb24sIERhdmlkIEw8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkRhdmlkIEw8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+Um9iZXJ0c29uPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+TVJDLVVuaXZlcnNpdHkgb2YgR2xhc2dvdyBDZW50cmUgZm9yIFZpcnVzIFJlc2VhcmNoLCBHbGFzZ293LCBHNjEgMVFILCBVSzwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkNyaXRzLUNocmlzdG9waCwgQWxleGFuZGVyPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5BbGV4YW5kZXI8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+Q3JpdHMtQ2hyaXN0b3BoPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+RGVwYXJ0bWVudCBvZiBQbGFudCBhbmQgTWljcm9iaWFsIEJpb2xvZ3ksIFVuaXZlcnNpdHkgb2YgQ2FsaWZvcm5pYSBCZXJrZWxleSwgQmVya2VsZXksIENBIDk0NzA0LCBVU0E8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5XZXJ0aGVpbSwgSm9lbCBPPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Kb2VsIE88L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+V2VydGhlaW08L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5EZXBhcnRtZW50IG9mIE1lZGljaW5lLCBVbml2ZXJzaXR5IG9mIENhbGlmb3JuaWEgU2FuIERpZWdvLCBMYSBKb2xsYSwgQ0EgOTIwOTMsIFVTQTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkFudGhvbnksIFNpbW9uIEo8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlNpbW9uIEo8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+QW50aG9ueTwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uPkRlcGFydG1lbnQgb2YgUGF0aG9sb2d5LCBNaWNyb2Jpb2xvZ3ksIGFuZCBJbW11bm9sb2d5LCBVbml2ZXJzaXR5IG9mIENhbGlmb3JuaWEgRGF2aXMgU2Nob29sIG9mIFZldGVyaW5hcnkgTWVkaWNpbmUsIERhdmlzLCBDQSA5NTYxNiwgVVNBPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+QmFyY2xheSwgV2VuZHkgUzwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+V2VuZHkgUzwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5CYXJjbGF5PC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+RGVwYXJ0bWVudCBvZiBJbmZlY3Rpb3VzIERpc2Vhc2UsIEltcGVyaWFsIENvbGxlZ2UgTG9uZG9uLCBXMiAxUEcsIFVLPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+Qm9uaSwgTWFjaWVqIEY8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPk1hY2llaiBGPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkJvbmk8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5DZW50ZXIgZm9yIEluZmVjdGlvdXMgRGlzZWFzZSBEeW5hbWljcywgRGVwYXJ0bWVudCBvZiBCaW9sb2d5LCBUaGUgUGVubnN5bHZhbmlhIFN0YXRlIFVuaXZlcnNpdHksIFVuaXZlcnNpdHkgUGFyaywgUEEgMTY4MDIsIFVTQTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkRvaGVydHksIFBldGVyIEM8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlBldGVyIEM8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+RG9oZXJ0eTwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uPkRlcGFydG1lbnQgb2YgTWljcm9iaW9sb2d5IGFuZCBJbW11bm9sb2d5LCBUaGUgVW5pdmVyc2l0eSBvZiBNZWxib3VybmUgYXQgdGhlIERvaGVydHkgSW5zdGl0dXRlLCA3OTIgRWxpemFiZXRoIFN0LCBNZWxib3VybmUsIFZJQyAzMDAwLCBBdXN0cmFsaWE8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5GYXJyYXIsIEplcmVteTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+SmVyZW15PC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkZhcnJhcjwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uPlRoZSBXZWxsY29tZSBUcnVzdCwgTG9uZG9uLCBOVzEgMkJFLCBVSzwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkdlb2doZWdhbiwgSmVtbWEgTDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+SmVtbWEgTDwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5HZW9naGVnYW48L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5EZXBhcnRtZW50IG9mIE1pY3JvYmlvbG9neSBhbmQgSW1tdW5vbG9neSwgVW5pdmVyc2l0eSBvZiBPdGFnbywgRHVuZWRpbiwgTmV3IFplYWxhbmQuIEluc3RpdHV0ZSBvZiBFbnZpcm9ubWVudGFsIFNjaWVuY2UgYW5kIFJlc2VhcmNoLCBXZWxsaW5ndG9uLCBOZXcgWmVhbGFuZDwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkppYW5nLCBYaWFvd2VpPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5YaWFvd2VpPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkppYW5nPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+RGVwYXJ0bWVudCBvZiBCaW9sb2dpY2FsIFNjaWVuY2VzLCBYaSdhbiBKaWFvdG9uZy1MaXZlcnBvb2wgVW5pdmVyc2l0eSAoWEpUTFUpLCBTdXpob3UsIENoaW5hPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+TGVpYm93aXR6LCBKdWxpYW4gTDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+SnVsaWFuIEw8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TGVpYm93aXR6PC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+RGVwYXJ0bWVudCBvZiBNaWNyb2JpYWwgUGF0aG9nZW5lc2lzIGFuZCBJbW11bm9sb2d5LCBUZXhhcyBBJmFtcDtNIFVuaXZlcnNpdHksIENvbGxlZ2UgU3RhdGlvbiwgVFggNzc4MDcsIFVTQTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPk5laWwsIFN0dWFydCBKIEQ8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlN0dWFydCBKIEQ8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TmVpbDwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uPkRlcGFydG1lbnQgb2YgSW5mZWN0aW91cyBEaXNlYXNlcywgS2luZydzIENvbGxlZ2UgTG9uZG9uLCBHdXkncyBIb3NwaXRhbCwgTG9uZG9uIFNFMSA5UlQsIFVLPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+U2tlcm4sIFRpbTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+VGltPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlNrZXJuPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+TWF4IFBlcnV0eiBMYWJzLCBNZWRpY2FsIFVuaXZlcnNpdHkgb2YgVmllbm5hLCBWaWVubmEgQmlvY2VudGVyLCBEci4gQm9oci1HYXNzZSA5LzMsIEEtMTAzMCBWaWVubmEsIEF1c3RyaWE8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5XZWlzcywgU3VzYW4gUjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+U3VzYW4gUjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5XZWlzczwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uPlBlcmVsbWFuIFNjaG9vbCBvZiBNZWRpY2luZSwgVW5pdmVyc2l0eSBvZiBQZW5uc3lsdmFuaWEuIFBoaWxhZGVscGhpYSwgUEEgMTkxMDQsIFVTQTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPldvcm9iZXksIE1pY2hhZWw8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPk1pY2hhZWw8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+V29yb2JleTwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uPkRlcGFydG1lbnQgb2YgRWNvbG9neSBhbmQgRXZvbHV0aW9uYXJ5IEJpb2xvZ3ksIFVuaXZlcnNpdHkgb2YgQXJpem9uYSwgVHVjc29uLCBBWiA4NTcyMSwgVVNBPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+QW5kZXJzZW4sIEtyaXN0aWFuIEc8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPktyaXN0aWFuIEc8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+QW5kZXJzZW48L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5EZXBhcnRtZW50IG9mIEltbXVub2xvZ3kgYW5kIE1pY3JvYmlvbG9neSwgVGhlIFNjcmlwcHMgUmVzZWFyY2ggSW5zdGl0dXRlLCBMYSBKb2xsYSwgQ0EgOTIwMzcsIFVTQTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkdhcnJ5LCBSb2JlcnQgRjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+Um9iZXJ0IEY8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+R2Fycnk8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5EZXBhcnRtZW50IG9mIE1pY3JvYmlvbG9neSBhbmQgSW1tdW5vbG9neSwgVHVsYW5lIFVuaXZlcnNpdHkgU2Nob29sIG9mIE1lZGljaW5lLCBOZXcgT3JsZWFucywgTEEgNzAxMTIsIFVTQTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPlJhbWJhdXQsIEFuZHJldzwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+QW5kcmV3PC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJhbWJhdXQ8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5JbnN0aXR1dGUgb2YgRXZvbHV0aW9uYXJ5IEJpb2xvZ3ksIFVuaXZlcnNpdHkgb2YgRWRpbmJ1cmdoLCBFZGluYnVyZ2gsIEVIOSBGTCwgVUs8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5UaGUgT3JpZ2lucyBvZiBTQVJTLUNvVi0yOiBBIENyaXRpY2FsIFJldmlldzwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5aZW5vZG88L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjE8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdD5zYXJzLWNvdi0yPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+Y292aWQtMTk8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5vcmlnaW5zPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+em9vbm9zaXM8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iSXNzdWVkIj4yMDIxLTA4LTE4PC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJKb3VybmFsQXJ0aWNsZSIvPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJ1cmwiPmh0dHBzOi8vemVub2RvLm9yZy9yZWNvcmQvNTI0NDQwNDwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNWZXJzaW9uT2YiPjEwLjUyODEvemVub2RvLjUwNzU4ODc8L3JlbGF0ZWRJZGVudGlmaWVyPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iVVJMIiByZWxhdGlvblR5cGU9IklzUGFydE9mIj5odHRwczovL3plbm9kby5vcmcvY29tbXVuaXRpZXMvc2Fycy1jb3YtMi1vcmlnaW5zPC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8dmVyc2lvbj5BdXRob3JzJyBmaW5hbCB2ZXJzaW9uPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS1uYy1uZC80LjAvbGVnYWxjb2RlIj5DcmVhdGl2ZSBDb21tb25zIEF0dHJpYnV0aW9uIE5vbiBDb21tZXJjaWFsIE5vIERlcml2YXRpdmVzIDQuMCBJbnRlcm5hdGlvbmFsPC9yaWdodHM+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaW5mbzpldS1yZXBvL3NlbWFudGljcy9vcGVuQWNjZXNzIj5PcGVuIEFjY2VzczwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPiZsdDtwJmd0O1RoZSBPcmlnaW5zIG9mIFNBUlMtQ29WLTI6IEEgQ3JpdGljYWwgUmV2aWV3Jmx0Oy9wJmd0OwoKJmx0O3AmZ3Q7SG9sbWVzIGV0IGFsLiZsdDsvcCZndDsKCiZsdDtwJmd0O1B1Ymxpc2hlZCBvbmxpbmU6IDE4LUF1Zy0yMDIxLCZhbXA7bmJzcDtDZWxsLCZhbXA7bmJzcDsmbHQ7YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTAxNi9qLmNlbGwuMjAyMS4wOC4wMTciJmd0O2h0dHBzOi8vZG9pLm9yZy8xMC4xMDE2L2ouY2VsbC4yMDIxLjA4LjAxNyZsdDsvYSZndDsmbHQ7L3AmZ3Q7CgombHQ7cCZndDtTaW5jZSB0aGUgZmlyc3QgcmVwb3J0cyBvZiBhIG5vdmVsIFNBUlMtbGlrZSBjb3JvbmF2aXJ1cyBpbiBEZWNlbWJlciAyMDE5IGluIFd1aGFuLCBDaGluYSwgdGhlcmUgaGFzIGJlZW4gaW50ZW5zZSBpbnRlcmVzdCBpbiB1bmRlcnN0YW5kaW5nIGhvdyBTQVJTLUNvVi0yIGVtZXJnZWQgaW4gdGhlIGh1bWFuIHBvcHVsYXRpb24uIFJlY2VudCBkZWJhdGUgaGFzIGNvYWxlc2NlZCBhcm91bmQgdHdvIGNvbXBldGluZyBpZGVhczogYSAmYW1wO2xkcXVvO2xhYm9yYXRvcnkgZXNjYXBlJmFtcDtyZHF1bzsgc2NlbmFyaW8gYW5kIHpvb25vdGljIGVtZXJnZW5jZS4gSGVyZSwgd2UgY3JpdGljYWxseSByZXZpZXcgdGhlIGN1cnJlbnQgc2NpZW50aWZpYyBldmlkZW5jZSB0aGF0IG1heSBoZWxwIGNsYXJpZnkgdGhlIG9yaWdpbiBvZiBTQVJTLUNvVi0yLiZsdDsvcCZndDsKCiZsdDtwJmd0O0NvbXB1dGVyIHJlYWRhYmxlIHZlcnNpb25zIG9mIGRhdGEgdGFibGVzLCBTVkcgbWFwcywgYW5kIGFja25vd2xlZGdlbWVudHMgb2Ygc2VxdWVuY2UgZGF0YSB1c2VkIGFyZSBhdmFpbGFibGUgZnJvbTombHQ7L3AmZ3Q7CgombHQ7cCZndDtodHRwczovL2dpdGh1Yi5jb20vc2Fycy1jb3YtMi1vcmlnaW5zL2NyaXRpY2FsLXJldmlldyZsdDsvcCZndDsKCiZsdDtwJmd0OyZhbXA7bmJzcDsmbHQ7L3AmZ3Q7PC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9Ik90aGVyIj5BdXRob3JzJyBmaW5hbCBwZWVyLXJldmlld2VkIHZlcnNpb24uIFB1Ymxpc2hlZCBhczogaHR0cHM6Ly9kb2kub3JnLzEwLjEwMTYvai5jZWxsLjIwMjEuMDguMDE3PC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=\",\"url\":\"https://zenodo.org/record/5244404\",\"contentUrl\":null,\"metadataVersion\":2,\"schemaVersion\":\"http://datacite.org/schema/kernel-4\",\"source\":\"mds\",\"isActive\":true,\"state\":\"findable\",\"reason\":null,\"viewCount\":0,\"viewsOverTime\":[],\"downloadCount\":0,\"downloadsOverTime\":[],\"referenceCount\":0,\"citationCount\":0,\"citationsOverTime\":[],\"partCount\":0,\"partOfCount\":0,\"versionCount\":0,\"versionOfCount\":1,\"created\":\"2021-08-24T13:07:29.000Z\",\"registered\":\"2021-08-24T13:07:30.000Z\",\"published\":\"2021\",\"updated\":\"2022-07-01T11:30:59.000Z\"},\"relationships\":{\"client\":{\"data\":{\"id\":\"cern.zenodo\",\"type\":\"clients\"}},\"provider\":{\"data\":{\"id\":\"cern\",\"type\":\"providers\"}},\"media\":{\"data\":{\"id\":\"10.5281/zenodo.5244404\",\"type\":\"media\"}},\"references\":{\"data\":[]},\"citations\":{\"data\":[]},\"parts\":{\"data\":[]},\"partOf\":{\"data\":[]},\"versions\":{\"data\":[]},\"versionOf\":{\"data\":[{\"id\":\"10.5281/zenodo.5075887\",\"type\":\"dois\"}]}}},\"included\":[{\"id\":\"cern.zenodo\",\"type\":\"clients\",\"attributes\":{\"name\":\"Zenodo\",\"symbol\":\"CERN.ZENODO\",\"year\":2013,\"alternateName\":\"Research.
+        Shared\",\"description\":\"ZENODO builds and operates a simple and innovative
+        service that enables researchers, scientists, EU projects and institutions
+        to share and showcase multidisciplinary research results (data and publications)
+        that are not part of the existing institutional or subject-based repositories
+        of the research communities.\\r\\nZENODO enables researchers, scientists,
+        EU projects and institutions to:\\r\\neasily share the long tail of small
+        research results in a wide variety of formats including text, spreadsheets,
+        audio, video, and images across all fields of science.\\r\\ndisplay their
+        research results and get credited by making the research results citable and
+        integrate them into existing reporting lines to funding agencies like the
+        European Commission.\\r\\neasily access and reuse shared research results.\",\"language\":[\"en\"],\"clientType\":\"repository\",\"domains\":\"openaire.cern.ch,zenodo.org\",\"re3data\":\"https://doi.org/10.17616/R3QP53\",\"opendoar\":null,\"issn\":{},\"url\":\"https://zenodo.org/\",\"created\":\"2013-01-28T12:07:48.000Z\",\"updated\":\"2020-06-26T12:22:29.000Z\",\"isActive\":true},\"relationships\":{\"provider\":{\"data\":{\"id\":\"cern\",\"type\":\"providers\"}},\"prefixes\":{\"data\":[{\"id\":\"10.5281\",\"type\":\"prefixes\"}]}}}]}"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - Accept,Access-Control-Allow-Origin,Access-Control-Expose-Headers,Access-Control-Allow-Methods,Access-Control-Allow-Headers,Authorization,Cache-Control,Content-Type,DNT,If-Modified-Since,Keep-Alive,Origin,User-Agent,X-Mx-ReqToken,X-Requested-With
+      Access-Control-Allow-Methods:
+      - GET, POST, PUT, PATCH, DELETE, OPTIONS
+      Access-Control-Expose-Headers:
+      - Authorization
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Thu, 03 Dec 2026 19:09:10 GMT
+      Server:
+      - nginx/1.28.3 + Phusion Passenger(R) 6.2.1
+      Status:
+      - 200 OK
+      Transfer-Encoding:
+      - chunked
+      X-LupoVersion:
+      - '5.97'
+      X-Powered-By:
+      - Phusion Passenger(R) 6.2.1
+      cache-control:
+      - no-cache
+      referrer-policy:
+      - strict-origin-when-cross-origin
+      vary:
+      - Accept,X-Requested-With,Accept-Encoding
+      x-anonymous-consumer:
+      - 'true'
+      x-content-type-options:
+      - nosniff
+      x-frame-options:
+      - SAMEORIGIN
+      x-permitted-cross-domain-policies:
+      - none
+      x-request-id:
+      - 71f70f21-be09-4d83-b861-a3326f0a777d
+      x-runtime:
+      - '0.014786'
+      x-xss-protection:
+      - '0'
+    status:
+      code: 200
+      message: OK
+version: 1

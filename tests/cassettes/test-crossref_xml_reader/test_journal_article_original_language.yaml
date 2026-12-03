@@ -1,0 +1,159 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.7600/jspfsm.56.60/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"journal_article\">10.7600/jspfsm.56.60</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">The Japanese Society
+        of Physical Fitness and Sports Medicine</crm-item>\r\n        <crm-item name=\"prefix-name\"
+        type=\"string\">The Japanese Society of Physical Fitness and Sports Medicine</crm-item>\r\n
+        \       <crm-item name=\"member-id\" type=\"number\">4426</crm-item>\r\n        <crm-item
+        name=\"citation-id\" type=\"number\">57280041</crm-item>\r\n        <crm-item
+        name=\"journal-id\" type=\"number\">184645</crm-item>\r\n        <crm-item
+        name=\"deposit-timestamp\" type=\"number\">20130910082030</crm-item>\r\n        <crm-item
+        name=\"owner-prefix\" type=\"string\">10.7600</crm-item>\r\n        <crm-item
+        name=\"last-update\" type=\"date\">2021-05-20T18:32:01Z</crm-item>\r\n        <crm-item
+        name=\"created\" type=\"date\">2012-08-30T00:10:55Z</crm-item>\r\n        <crm-item
+        name=\"citedby-count\" type=\"number\">0</crm-item>\r\n        <doi_record>\r\n
+        \         <crossref xmlns=\"http://www.crossref.org/xschema/1.1\" xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1
+        http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n            <journal>\r\n
+        \             <journal_metadata language=\"en\">\r\n                <full_title>Japanese
+        Journal of Physical Fitness and Sports Medicine</full_title>\r\n                <abbrev_title>Jpn.
+        J. Phys. Fitness Sports Med.</abbrev_title>\r\n                <abbrev_title>Tairyoku
+        Kagaku</abbrev_title>\r\n                <issn media_type=\"print\">0039-906X</issn>\r\n
+        \               <issn media_type=\"electronic\">1881-4751</issn>\r\n              </journal_metadata>\r\n
+        \             <journal_issue>\r\n                <publication_date media_type=\"print\">\r\n
+        \                 <year>2007</year>\r\n                </publication_date>\r\n
+        \               <journal_volume>\r\n                  <volume>56</volume>\r\n
+        \               </journal_volume>\r\n                <issue>1</issue>\r\n
+        \             </journal_issue>\r\n              <journal_article publication_type=\"full_text\">\r\n
+        \               <titles>\r\n                  <title />\r\n                  <original_language_title
+        language=\"ja\">\u81EA\u5F8B\u795E\u7D4C\u30FB\u5FAA\u74B0\u5668\u5FDC\u7B54</original_language_title>\r\n
+        \               </titles>\r\n                <publication_date media_type=\"print\">\r\n
+        \                 <year>2007</year>\r\n                </publication_date>\r\n
+        \               <pages>\r\n                  <first_page>60</first_page>\r\n
+        \                 <last_page>60</last_page>\r\n                </pages>\r\n
+        \               <doi_data>\r\n                  <doi>10.7600/jspfsm.56.60</doi>\r\n
+        \                 <timestamp>20130910082030</timestamp>\r\n                  <resource>https://www.jstage.jst.go.jp/article/jspfsm/56/1/56_1_60/_article/-char/ja/</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>https://www.jstage.jst.go.jp/article/jspfsm/56/1/56_1_60/_pdf</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"1\">\r\n
+        \                   <doi provider=\"crossref\">10.1111/j.1469-7793.2000.00407.x</doi>\r\n
+        \                   <unstructured_citation>Seals DR Esler MD J Physiol. 528
+        : 407-417, 2000</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"2\">\r\n                    <doi provider=\"crossref\">10.1126/science.6166045</doi>\r\n
+        \                   <unstructured_citation>Akselrod S et al. Science 213 :
+        220-222, 1981</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"3\">\r\n                    <doi provider=\"crossref\">10.1097/00004872-200018010-00003</doi>\r\n
+        \                   <unstructured_citation>Parati G et al. J Hypertens. 18
+        : 7-19, 2000</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"4\">\r\n                    <doi provider=\"crossref\">10.1097/00005768-200109000-00012</doi>\r\n
+        \                   <unstructured_citation>Yamamoto K et al. MSSE. 33 : 1496-502,
+        2001</unstructured_citation>\r\n                  </citation>\r\n                  <citation
+        key=\"5\">\r\n                    <doi provider=\"crossref\">10.1097/01.hjh.0000226186.83192.93</doi>\r\n
+        \                   <unstructured_citation>Parati G, Bernardi L. J Hypertens.
+        24 : 1009-1012, 2006</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"6\">\r\n                    <doi provider=\"crossref\">10.1161/01.CIR.0000146380.08401.99</doi>\r\n
+        \                   <unstructured_citation>Miyachi et al. Circulation. 110(18):
+        2858-2863, 2004</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"7\">\r\n                    <doi provider=\"crossref\">10.1161/01.CIR.95.6.1686</doi>\r\n
+        \                   <unstructured_citation>Cheitlin MD et al. Circulation
+        95 : 1686-1744, 1997</unstructured_citation>\r\n                  </citation>\r\n
+        \               </citation_list>\r\n              </journal_article>\r\n            </journal>\r\n
+        \         </crossref>\r\n        </doi_record>\r\n      </query>\r\n    </body>\r\n
+        \ </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:17 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.7600
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.7600\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dbf30f9df809-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:17 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=J9samXZ3UITZSaLyQDvqDr%2BUKcxoK8o1iqY6YbfZ%2Fzj%2FZhqjqDahzG%2B3LFCvNSsitn7gKF5N0BTUW2IMT1VwVLF8XzxzMDaYC7B3ROf32cr86oBTUbfGm%2FSDoU5atFoypbk5MuE%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

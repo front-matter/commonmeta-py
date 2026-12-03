@@ -1,0 +1,140 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: HEAD
+    uri: https://doi.org/d8g2nw
+  response:
+    body:
+      string: ''
+    headers:
+      CF-RAY:
+      - a644dd310fd37527-DUS
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:09:08 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=2PpE1EMEwady%2F3uNsGz3jdJQl%2BcK%2F9EiV2MBScmq4P39IwTrR4XJLKKYy1Pd5G9eXhGWAimQti4etzLk7AKwYdppOYUXEDlkoZ8oXxBSC4KiBQ0MscKIBsfurXujTJyrjwGhNxs%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      expires:
+      - Fri, 04 Dec 2026 19:09:08 GMT
+      location:
+      - https://doi.org/10.1002/1521-3773(20000804)39:15%3C2756::AID-ANIE2756%3E3.0.CO;2-I
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+    status:
+      code: 301
+      message: Moved Permanently
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: HEAD
+    uri: https://doi.org/d8g2nw
+  response:
+    body:
+      string: ''
+    headers:
+      CF-RAY:
+      - a644dd321830f956-DUS
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:09:08 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9NoL7jX4BnJh34a0toRnMXRHPAzLgTuhDQKf2YzS7SiZ3mEDCNq3YtsgdeuRUdOd0SIH3XDfwIGc%2FS2%2F2v%2BEW8CEHUeVwkcaX6lH24hBuL%2F7NSsaRao0Q5vTBdSNDHXk%2FILzPA4%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      expires:
+      - Fri, 04 Dec 2026 19:09:08 GMT
+      location:
+      - https://doi.org/10.1002/1521-3773(20000804)39:15%3C2756::AID-ANIE2756%3E3.0.CO;2-I
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+    status:
+      code: 301
+      message: Moved Permanently
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: HEAD
+    uri: https://doi.org/10/d8g2nw
+  response:
+    body:
+      string: ''
+    headers:
+      CF-RAY:
+      - a644dd32ace3b238-DUS
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:09:08 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=2ru5Cjz2XzEarzYpSvt2ajBx5wUauiK%2BhepIKm5VkbSO5MvNVkvo%2BZbLIFyotD4End7iFrOtP%2Fj6o%2BePHp80xYvseaVmatF9ZPT%2Bh%2FE0TzgzZwjIW%2BqvKZhZe%2BXfh63LxphLSko%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      expires:
+      - Fri, 04 Dec 2026 19:09:08 GMT
+      location:
+      - https://doi.org/10.1002/1521-3773(20000804)39:15%3C2756::AID-ANIE2756%3E3.0.CO;2-I
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+    status:
+      code: 301
+      message: Moved Permanently
+version: 1

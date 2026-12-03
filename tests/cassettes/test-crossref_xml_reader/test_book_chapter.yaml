@@ -1,0 +1,401 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1007/978-3-662-46370-3_13/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: ''
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:24 GMT
+    status:
+      code: 429
+      message: Too Many Requests
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1007/978-3-662-46370-3_13/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: ''
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:24 GMT
+    status:
+      code: 429
+      message: Too Many Requests
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1007/978-3-662-46370-3_13/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: ''
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:28 GMT
+    status:
+      code: 429
+      message: Too Many Requests
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1007/978-3-662-46370-3_13/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"book_content\">10.1007/978-3-662-46370-3_13</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Springer Science
+        and Business Media LLC</crm-item>\r\n        <crm-item name=\"prefix-name\"
+        type=\"string\">Springer-Verlag</crm-item>\r\n        <crm-item name=\"member-id\"
+        type=\"number\">297</crm-item>\r\n        <crm-item name=\"citation-id\" type=\"number\">74776052</crm-item>\r\n
+        \       <crm-item name=\"book-id\" type=\"number\">1696020</crm-item>\r\n
+        \       <crm-item name=\"deposit-timestamp\" type=\"number\">20230209210417821</crm-item>\r\n
+        \       <crm-item name=\"owner-prefix\" type=\"string\">10.1007</crm-item>\r\n
+        \       <crm-item name=\"last-update\" type=\"date\">2023-02-10T03:59:39Z</crm-item>\r\n
+        \       <crm-item name=\"created\" type=\"date\">2015-04-13T22:31:00Z</crm-item>\r\n
+        \       <crm-item name=\"citedby-count\" type=\"number\">1</crm-item>\r\n
+        \       <doi_record>\r\n          <crossref xmlns=\"http://www.crossref.org/xschema/1.1\"
+        xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n
+        \           <book book_type=\"other\">\r\n              <book_metadata language=\"en\">\r\n
+        \               <contributors>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"first\">\r\n                    <given_name>Eiji</given_name>\r\n
+        \                   <surname>Itoi</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                   <given_name>Guillermo</given_name>\r\n                    <surname>Arce</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                    <given_name>Gregory I.</given_name>\r\n
+        \                   <surname>Bain</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                   <given_name>Ronald L.</given_name>\r\n                    <surname>Diercks</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                    <given_name>Dan</given_name>\r\n
+        \                   <surname>Guttmann</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                   <given_name>Andreas B.</given_name>\r\n                    <surname>Imhoff</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                    <given_name>Augustus D.</given_name>\r\n
+        \                   <surname>Mazzocca</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"editor\" sequence=\"additional\">\r\n
+        \                   <given_name>Hiroyuki</given_name>\r\n                    <surname>Sugaya</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"additional\">\r\n                    <given_name>Yon-Sik</given_name>\r\n
+        \                   <surname>Yoo</surname>\r\n                  </person_name>\r\n
+        \               </contributors>\r\n                <titles>\r\n                  <title>Shoulder
+        Stiffness</title>\r\n                  <subtitle>Current Concepts and Concerns</subtitle>\r\n
+        \               </titles>\r\n                <publication_date media_type=\"print\">\r\n
+        \                 <year>2015</year>\r\n                </publication_date>\r\n
+        \               <isbn media_type=\"print\">978-3-662-46369-7</isbn>\r\n                <isbn
+        media_type=\"electronic\">978-3-662-46370-3</isbn>\r\n                <publisher>\r\n
+        \                 <publisher_name>Springer Berlin Heidelberg</publisher_name>\r\n
+        \                 <publisher_place>Berlin, Heidelberg</publisher_place>\r\n
+        \               </publisher>\r\n                <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                  <ai:license_ref applies_to=\"tdm\">https://www.springernature.com/gp/researchers/text-and-data-mining</ai:license_ref>\r\n
+        \                 <ai:license_ref applies_to=\"vor\">https://www.springernature.com/gp/researchers/text-and-data-mining</ai:license_ref>\r\n
+        \               </ai:program>\r\n                <doi_data>\r\n                  <doi>10.1007/978-3-662-46370-3</doi>\r\n
+        \                 <resource>https://link.springer.com/10.1007/978-3-662-46370-3</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>https://link.springer.com/content/pdf/10.1007/978-3-662-46370-3</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                  <collection
+        property=\"text-mining\">\r\n                    <item>\r\n                      <resource
+        mime_type=\"application/pdf\">https://link.springer.com/content/pdf/10.1007/978-3-662-46370-3.pdf</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \             </book_metadata>\r\n              <content_item component_type=\"chapter\"
+        level_sequence_number=\"1\" publication_type=\"full_text\">\r\n                <contributors>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"first\">\r\n
+        \                   <given_name>Ronald L.</given_name>\r\n                    <surname>Diercks</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                    <given_name>Tom Clement</given_name>\r\n
+        \                   <surname>Ludvigsen</surname>\r\n                  </person_name>\r\n
+        \               </contributors>\r\n                <titles>\r\n                  <title>Clinical
+        Symptoms and Physical Examinations</title>\r\n                </titles>\r\n
+        \               <component_number>Chapter 13</component_number>\r\n                <publication_date
+        media_type=\"print\">\r\n                  <year>2015</year>\r\n                </publication_date>\r\n
+        \               <pages>\r\n                  <first_page>155</first_page>\r\n
+        \                 <last_page>158</last_page>\r\n                </pages>\r\n
+        \               <doi_data>\r\n                  <doi>10.1007/978-3-662-46370-3_13</doi>\r\n
+        \                 <resource>https://link.springer.com/10.1007/978-3-662-46370-3_13</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>https://link.springer.com/content/pdf/10.1007/978-3-662-46370-3_13</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"13_CR1\">\r\n
+        \                   <journal_title>Skeletal Radiol</journal_title>\r\n                    <author>KS
+        Ahn</author>\r\n                    <volume>41</volume>\r\n                    <issue>10</issue>\r\n
+        \                   <first_page>1301</first_page>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <doi>10.1007/s00256-012-1391-8</doi>\r\n                    <unstructured_citation>Ahn
+        KS, Kang CH, Oh YW, Jeong WK. Correlation between magnetic resonance imaging
+        and clinical impairment in patients with adhesive capsulitis. Skeletal Radiol.
+        2012;41(10):1301\u20138.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"13_CR2\">\r\n                    <journal_title>Arthroscopy</journal_title>\r\n
+        \                   <author>JR Andrews</author>\r\n                    <volume>21</volume>\r\n
+        \                   <issue>3</issue>\r\n                    <first_page>333</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <doi>10.1016/j.arthro.2004.11.003</doi>\r\n
+        \                   <unstructured_citation>Andrews JR. Diagnosis and treatment
+        of chronic painful shoulder: review of nonsurgical interventions. Arthroscopy.
+        2005;21(3):333\u201347.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"13_CR3\">\r\n                    <journal_title>Can
+        Fam Physician</journal_title>\r\n                    <author>HA Anton</author>\r\n
+        \                   <volume>39</volume>\r\n                    <first_page>1773</first_page>\r\n
+        \                   <cYear>1993</cYear>\r\n                    <unstructured_citation>Anton
+        HA. Frozen shoulder. Can Fam Physician. 1993;39:1773\u20138.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR4\">\r\n
+        \                   <journal_title>Scand J Rheumatol</journal_title>\r\n                    <author>B
+        Baslund</author>\r\n                    <volume>19</volume>\r\n                    <issue>5</issue>\r\n
+        \                   <first_page>321</first_page>\r\n                    <cYear>1990</cYear>\r\n
+        \                   <doi>10.3109/03009749009096786</doi>\r\n                    <unstructured_citation>Baslund
+        B, Thomsen BS, Jensen EM. Frozen shoulder: current concepts. Scand J Rheumatol.
+        1990;19(5):321\u20135.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"13_CR5\">\r\n                    <journal_title>Knee
+        Surg Sports Traumatol Arthrosc</journal_title>\r\n                    <author>S
+        Brue</author>\r\n                    <volume>15</volume>\r\n                    <issue>8</issue>\r\n
+        \                   <first_page>1048</first_page>\r\n                    <cYear>2007</cYear>\r\n
+        \                   <doi>10.1007/s00167-007-0291-2</doi>\r\n                    <unstructured_citation>Brue
+        S, Valentin A, Forssblad M, Werner S, Mikkelsen C, Cerulli G. Idiopathic adhesive
+        capsulitis of the shoulder: a review. Knee Surg Sports Traumatol Arthrosc.
+        2007;15(8):1048\u201354.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"13_CR6\">\r\n                    <journal_title>Practitioner</journal_title>\r\n
+        \                   <author>S Cutts</author>\r\n                    <volume>246</volume>\r\n
+        \                   <issue>1640</issue>\r\n                    <first_page>730</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <unstructured_citation>Cutts
+        S, Clarke D. The patient with frozen shoulder. Practitioner. 2002;246(1640):730,
+        734\u20136, 738\u20139.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"13_CR7\">\r\n                    <journal_title>BMJ</journal_title>\r\n
+        \                   <author>R Dias</author>\r\n                    <volume>331</volume>\r\n
+        \                   <issue>7530</issue>\r\n                    <first_page>1453</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <doi>10.1136/bmj.331.7530.1453</doi>\r\n
+        \                   <unstructured_citation>Dias R, Cutts S, Massoud S. Frozen
+        shoulder. BMJ. 2005;331(7530):1453\u20136.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"13_CR8\">\r\n                    <journal_title>J
+        Shoulder Elbow Surg</journal_title>\r\n                    <author>RL Diercks</author>\r\n
+        \                   <volume>13</volume>\r\n                    <issue>5</issue>\r\n
+        \                   <first_page>499</first_page>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <doi>10.1016/j.jse.2004.03.002</doi>\r\n                    <unstructured_citation>Diercks
+        RL, Stevens M. Gentle thawing of the frozen shoulder: a prospective study
+        of supervised neglect versus intensive physical therapy in seventy-seven patients
+        with frozen shoulder syndrome followed up for two years. J Shoulder Elbow
+        Surg. 2004;13(5):499\u2013502.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"13_CR9\">\r\n                    <journal_title>AJR
+        Am J Roentgenol</journal_title>\r\n                    <author>EW Emig</author>\r\n
+        \                   <volume>164</volume>\r\n                    <issue>6</issue>\r\n
+        \                   <first_page>1457</first_page>\r\n                    <cYear>1995</cYear>\r\n
+        \                   <doi>10.2214/ajr.164.6.7754892</doi>\r\n                    <unstructured_citation>Emig
+        EW, Schweitzer ME, Karasick D, Lubowitz J. Adhesive capsulitis of the shoulder:
+        MR diagnosis. AJR Am J Roentgenol. 1995;164(6):1457\u20139.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR10\">\r\n
+        \                   <journal_title>Physiotherapy</journal_title>\r\n                    <author>NC
+        Hanchard</author>\r\n                    <volume>98</volume>\r\n                    <issue>2</issue>\r\n
+        \                   <first_page>117</first_page>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <doi>10.1016/j.physio.2012.01.001</doi>\r\n                    <unstructured_citation>Hanchard
+        NC, Goodchild L, Thompson J, O\u2019Brien T, Davison D, Richardson C. Evidence-based
+        clinical guidelines for the diagnosis, assessment and physiotherapy management
+        of contracted (frozen) shoulder: quick reference summary. Physiotherapy. 2012;98(2):117\u201320.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR11\">\r\n
+        \                   <journal_title>Occup Environ Med</journal_title>\r\n                    <author>JM
+        Harrington</author>\r\n                    <volume>55</volume>\r\n                    <issue>4</issue>\r\n
+        \                   <first_page>264</first_page>\r\n                    <cYear>1998</cYear>\r\n
+        \                   <doi>10.1136/oem.55.4.264</doi>\r\n                    <unstructured_citation>Harrington
+        JM, Carter JT, Birrell L, Gompertz D. Surveillance case definitions for work
+        related upper limb pain syndromes. Occup Environ Med. 1998;55(4):264\u201371.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR12\">\r\n
+        \                   <journal_title>Orthopade</journal_title>\r\n                    <author>R
+        Hertel</author>\r\n                    <volume>29</volume>\r\n                    <issue>10</issue>\r\n
+        \                   <first_page>845</first_page>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <unstructured_citation>Hertel R. The frozen shoulder.
+        Orthopade. 2000;29(10):845\u201351.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"13_CR13\">\r\n                    <journal_title>J
+        Shoulder Elbow Surg</journal_title>\r\n                    <author>JE Hsu</author>\r\n
+        \                   <volume>20</volume>\r\n                    <issue>3</issue>\r\n
+        \                   <first_page>502</first_page>\r\n                    <cYear>2011</cYear>\r\n
+        \                   <doi>10.1016/j.jse.2010.08.023</doi>\r\n                    <unstructured_citation>Hsu
+        JE, Anakwenze OA, Warrender WJ, Abboud JA. Current review of adhesive capsulitis.
+        J Shoulder Elbow Surg. 2011;20(3):502\u201314.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR14\">\r\n
+        \                   <journal_title>Acta Orthop Scand</journal_title>\r\n                    <author>J
+        Lundberg</author>\r\n                    <volume>Suppl 119</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>1969</cYear>\r\n                    <doi>10.3109/ort.1969.40.suppl-119.01</doi>\r\n
+        \                   <unstructured_citation>Lundberg J. The frozen shoulder.
+        Clinical and radiographical observations. The effect of manipulation under
+        general anesthesia. Structure and glycosaminoglycan content of the joint capsule.
+        Local bone metabolism. Acta Orthop Scand. 1969;Suppl 119:1\u201359.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR15\">\r\n
+        \                   <journal_title>Am J Sports Med</journal_title>\r\n                    <author>AS
+        Neviaser</author>\r\n                    <volume>38</volume>\r\n                    <issue>11</issue>\r\n
+        \                   <first_page>2346</first_page>\r\n                    <cYear>2010</cYear>\r\n
+        \                   <doi>10.1177/0363546509348048</doi>\r\n                    <unstructured_citation>Neviaser
+        AS, Hannafin JA. Adhesive capsulitis: a review of current treatment. Am J
+        Sports Med. 2010;38(11):2346\u201356.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"13_CR16\">\r\n                    <journal_title>Clin
+        Orthop Relat Res</journal_title>\r\n                    <author>RJ Neviaser</author>\r\n
+        \                   <volume>223</volume>\r\n                    <issue>223</issue>\r\n
+        \                   <first_page>59</first_page>\r\n                    <cYear>1987</cYear>\r\n
+        \                   <unstructured_citation>Neviaser RJ, Neviaser TJ. The frozen
+        shoulder. Diagnosis and management. Clin Orthop Relat Res. 1987;223(223):59\u201364.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR17\">\r\n
+        \                   <journal_title>Rev Rhum Engl Ed</journal_title>\r\n                    <author>E
+        Noel</author>\r\n                    <volume>64</volume>\r\n                    <issue>11</issue>\r\n
+        \                   <first_page>619</first_page>\r\n                    <cYear>1997</cYear>\r\n
+        \                   <unstructured_citation>Noel E. Treatment of calcific tendinitis
+        and adhesive capsulitis of the shoulder. Rev Rhum Engl Ed. 1997;64(11):619\u201328.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR18\">\r\n
+        \                   <journal_title>Joint Bone Spine</journal_title>\r\n                    <author>E
+        Noel</author>\r\n                    <volume>67</volume>\r\n                    <issue>5</issue>\r\n
+        \                   <first_page>393</first_page>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <unstructured_citation>Noel E, Thomas T, Schaeverbeke
+        T, Thomas P, Bonjean M, Revel M. Frozen shoulder. Joint Bone Spine. 2000;67(5):393\u2013400.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR19\">\r\n
+        \                   <journal_title>Ann Rheum Dis</journal_title>\r\n                    <author>K
+        Palmer</author>\r\n                    <volume>57</volume>\r\n                    <issue>8</issue>\r\n
+        \                   <first_page>445</first_page>\r\n                    <cYear>1998</cYear>\r\n
+        \                   <doi>10.1136/ard.57.8.445</doi>\r\n                    <unstructured_citation>Palmer
+        K, Coggon D, Cooper C, Doherty M. Work related upper limb disorders: getting
+        down to specifics. Ann Rheum Dis. 1998;57(8):445\u20136.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR20\">\r\n
+        \                   <journal_title>Man Ther</journal_title>\r\n                    <author>JM
+        Schellingerhout</author>\r\n                    <volume>13</volume>\r\n                    <issue>6</issue>\r\n
+        \                   <first_page>478</first_page>\r\n                    <cYear>2008</cYear>\r\n
+        \                   <doi>10.1016/j.math.2008.04.005</doi>\r\n                    <unstructured_citation>Schellingerhout
+        JM, Verhagen AP, Thomas S, Koes BW. Lack of uniformity in diagnostic labeling
+        of shoulder pain: time for a different approach. Man Ther. 2008;13(6):478\u201383.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"13_CR21\">\r\n
+        \                   <journal_title>Orthopedics</journal_title>\r\n                    <author>JC
+        Yoo</author>\r\n                    <volume>32</volume>\r\n                    <issue>1</issue>\r\n
+        \                   <first_page>22</first_page>\r\n                    <cYear>2009</cYear>\r\n
+        \                   <doi>10.3928/01477447-20090101-29</doi>\r\n                    <unstructured_citation>Yoo
+        JC, Ahn JH, Lee YS, Koh KH. Magnetic resonance arthrographic findings of presumed
+        stage-2 adhesive capsulitis: focus on combined rotator cuff pathology. Orthopedics.
+        2009;32(1):22.</unstructured_citation>\r\n                  </citation>\r\n
+        \                 <citation key=\"13_CR22\">\r\n                    <journal_title>J
+        Shoulder Elbow Surg</journal_title>\r\n                    <author>JD Zuckerman</author>\r\n
+        \                   <volume>20</volume>\r\n                    <issue>2</issue>\r\n
+        \                   <first_page>322</first_page>\r\n                    <cYear>2011</cYear>\r\n
+        \                   <doi>10.1016/j.jse.2010.07.008</doi>\r\n                    <unstructured_citation>Zuckerman
+        JD, Rokito A. Frozen shoulder: a consensus definition. J Shoulder Elbow Surg.
+        2011;20(2):322\u20135.</unstructured_citation>\r\n                  </citation>\r\n
+        \               </citation_list>\r\n              </content_item>\r\n            </book>\r\n
+        \         </crossref>\r\n        </doi_record>\r\n      </query>\r\n    </body>\r\n
+        \ </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:38 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1007
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1007\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dc7a0beb993b-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:39 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=BR7xdLRHxnpeuFu5GC4OKKmFG0zeQNqEoGRk8VXQaoLEV9%2Fq781hNQtXjRpu4eS%2FQJzRp%2Fp0APZolJZWb9Vw2gxGxwzxuyIQA6fzr3DgxSAvoYnxtHKC%2BbLl%2FFuxSlxllW4zj3U%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

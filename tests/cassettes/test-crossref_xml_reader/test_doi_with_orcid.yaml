@@ -1,0 +1,283 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1155/2012/291294/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"journal_article\">10.1155/2012/291294</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Wiley</crm-item>\r\n
+        \       <crm-item name=\"prefix-name\" type=\"string\">Hindawi Limited</crm-item>\r\n
+        \       <crm-item name=\"member-id\" type=\"number\">311</crm-item>\r\n        <crm-item
+        name=\"citation-id\" type=\"number\">59299068</crm-item>\r\n        <crm-item
+        name=\"journal-id\" type=\"number\">103125</crm-item>\r\n        <crm-item
+        name=\"deposit-timestamp\" type=\"number\">20160802034125</crm-item>\r\n        <crm-item
+        name=\"owner-prefix\" type=\"string\">10.1155</crm-item>\r\n        <crm-item
+        name=\"last-update\" type=\"date\">2016-08-02T14:42:41Z</crm-item>\r\n        <crm-item
+        name=\"created\" type=\"date\">2012-12-30T16:05:01Z</crm-item>\r\n        <crm-item
+        name=\"citedby-count\" type=\"number\">34</crm-item>\r\n        <doi_record>\r\n
+        \         <crossref xmlns=\"http://www.crossref.org/xschema/1.1\" xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1
+        http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n            <journal>\r\n
+        \             <journal_metadata language=\"en\">\r\n                <full_title>Pulmonary
+        Medicine</full_title>\r\n                <abbrev_title>Pulmonary Medicine</abbrev_title>\r\n
+        \               <issn media_type=\"print\">2090-1836</issn>\r\n                <issn
+        media_type=\"electronic\">2090-1844</issn>\r\n              </journal_metadata>\r\n
+        \             <journal_issue>\r\n                <publication_date media_type=\"print\">\r\n
+        \                 <year>2012</year>\r\n                </publication_date>\r\n
+        \               <journal_volume>\r\n                  <volume>2012</volume>\r\n
+        \               </journal_volume>\r\n              </journal_issue>\r\n              <journal_article
+        publication_type=\"full_text\">\r\n                <titles>\r\n                  <title>Delineating
+        a Retesting Zone Using Receiver Operating Characteristic Analysis on Serial
+        QuantiFERON Tuberculosis Test Results in US Healthcare Workers</title>\r\n
+        \               </titles>\r\n                <contributors>\r\n                  <person_name
+        sequence=\"first\" contributor_role=\"author\">\r\n                    <given_name>Wendy</given_name>\r\n
+        \                   <surname>Thanassi</surname>\r\n                    <affiliation>Department
+        of Medicine, Veterans Affairs Palo Alto Health Care System, 3801 Miranda Avenue
+        MC-, Palo Alto, CA 94304-1207, USA</affiliation>\r\n                    <affiliation>Occupational
+        Health Strategic Health Care Group, Office of Public Health, Veterans Health
+        Administration, Washington, DC 20006, USA</affiliation>\r\n                    <affiliation>Division
+        of Emergency Medicine, Stanford University School of Medicine, Stanford, CA
+        94304, USA</affiliation>\r\n                    <affiliation>War Related Illness
+        and Injury Study Center (WRIISC) and Mental Illness Research Education and
+        Clinical Center (MIRECC), Department of Veterans Affairs, Palo Alto, CA 94304,
+        USA</affiliation>\r\n                  </person_name>\r\n                  <person_name
+        sequence=\"additional\" contributor_role=\"author\">\r\n                    <given_name>Art</given_name>\r\n
+        \                   <surname>Noda</surname>\r\n                    <affiliation>War
+        Related Illness and Injury Study Center (WRIISC) and Mental Illness Research
+        Education and Clinical Center (MIRECC), Department of Veterans Affairs, Palo
+        Alto, CA 94304, USA</affiliation>\r\n                    <affiliation>Department
+        of Psychiatry and Behavioral Sciences, Stanford University School of Medicine,
+        Stanford, CA 94304, USA</affiliation>\r\n                  </person_name>\r\n
+        \                 <person_name sequence=\"additional\" contributor_role=\"author\">\r\n
+        \                   <given_name>Beatriz</given_name>\r\n                    <surname>Hernandez</surname>\r\n
+        \                   <affiliation>War Related Illness and Injury Study Center
+        (WRIISC) and Mental Illness Research Education and Clinical Center (MIRECC),
+        Department of Veterans Affairs, Palo Alto, CA 94304, USA</affiliation>\r\n
+        \                   <affiliation>Department of Psychiatry and Behavioral Sciences,
+        Stanford University School of Medicine, Stanford, CA 94304, USA</affiliation>\r\n
+        \                   <ORCID authenticated=\"true\">http://orcid.org/0000-0003-2043-4925</ORCID>\r\n
+        \                 </person_name>\r\n                  <person_name sequence=\"additional\"
+        contributor_role=\"author\">\r\n                    <given_name>Jeffery</given_name>\r\n
+        \                   <surname>Newell</surname>\r\n                    <affiliation>War
+        Related Illness and Injury Study Center (WRIISC) and Mental Illness Research
+        Education and Clinical Center (MIRECC), Department of Veterans Affairs, Palo
+        Alto, CA 94304, USA</affiliation>\r\n                  </person_name>\r\n
+        \                 <person_name sequence=\"additional\" contributor_role=\"author\">\r\n
+        \                   <given_name>Paul</given_name>\r\n                    <surname>Terpeluk</surname>\r\n
+        \                   <affiliation>Department of Occupational Health, The Cleveland
+        Clinic, Cleveland, OH 44195, USA</affiliation>\r\n                  </person_name>\r\n
+        \                 <person_name sequence=\"additional\" contributor_role=\"author\">\r\n
+        \                   <given_name>David</given_name>\r\n                    <surname>Marder</surname>\r\n
+        \                   <affiliation>University Health Services, University of
+        Illinois Chicago, Chicago, IL 60612, USA</affiliation>\r\n                  </person_name>\r\n
+        \                 <person_name sequence=\"additional\" contributor_role=\"author\">\r\n
+        \                   <given_name>Jerome A.</given_name>\r\n                    <surname>Yesavage</surname>\r\n
+        \                   <affiliation>War Related Illness and Injury Study Center
+        (WRIISC) and Mental Illness Research Education and Clinical Center (MIRECC),
+        Department of Veterans Affairs, Palo Alto, CA 94304, USA</affiliation>\r\n
+        \                   <affiliation>Department of Psychiatry and Behavioral Sciences,
+        Stanford University School of Medicine, Stanford, CA 94304, USA</affiliation>\r\n
+        \                 </person_name>\r\n                </contributors>\r\n                <jats:abstract
+        xmlns:jats=\"http://www.ncbi.nlm.nih.gov/JATS1\">\r\n                  <jats:p>\r\n
+        \                   <jats:italic>Objective</jats:italic>\r\n                    .
+        To find a statistically significant separation point for the QuantiFERON Gold
+        In-Tube (QFT) interferon gamma release assay that could define an optimal
+        \u201Cretesting zone\u201D for use in serially tested low-risk populations
+        who have test \u201Creversions\u201D from initially positive to subsequently
+        negative results.\r\n                    <jats:italic>Method</jats:italic>\r\n
+        \                   . Using receiver operating characteristic analysis (ROC)
+        to analyze retrospective data collected from 3 major hospitals, we searched
+        for predictors of reversion until statistically significant separation points
+        were revealed. A confirmatory regression analysis was performed on an additional
+        sample.\r\n                    <jats:italic>Results</jats:italic>\r\n                    .
+        In 575 initially positive US healthcare workers (HCWs), 300 (52.2%) had reversions,
+        while 275 (47.8%) had two sequential positive tests. The most statistically
+        significant (Kappa\u2009=\u20090.48, chi-square\u2009=\u2009131.0,\r\n                    <mml:math
+        xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" id=\"M1\">\r\n                      <mml:mrow>\r\n
+        \                       <mml:mi>P</mml:mi>\r\n                        <mml:mo>&lt;</mml:mo>\r\n
+        \                       <mml:mn>0.001</mml:mn>\r\n                      </mml:mrow>\r\n
+        \                   </mml:math>\r\n                    ) separation point
+        identified by the ROC for predicting reversion was the tuberculosis antigen
+        minus-nil (TBag-nil) value at 1.11 International Units per milliliter (IU/mL).
+        The second separation point was found at TBag-nil at 0.72\u2009IU/mL (Kappa\u2009=\u20090.16,
+        chi-square\u2009=\u20098.2,\r\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"
+        id=\"M2\">\r\n                      <mml:mrow>\r\n                        <mml:mi>P</mml:mi>\r\n
+        \                       <mml:mo>&lt;</mml:mo>\r\n                        <mml:mn>0.01</mml:mn>\r\n
+        \                     </mml:mrow>\r\n                    </mml:math>\r\n                    ).
+        The model was validated by the regression analysis of 287\u2009HCWs.\r\n                    <jats:italic>Conclusion</jats:italic>\r\n
+        \                   . Reversion likelihood increases as the TBag-nil approaches
+        the manufacturer's cut-point of 0.35\u2009IU/mL. The most statistically significant
+        separation point between those who test repeatedly positive and those who
+        revert is 1.11\u2009IU/mL. Clinicians should retest low-risk individuals with
+        initial QFT results\u2009&lt;\u20091.11\u2009IU/mL.\r\n                  </jats:p>\r\n
+        \               </jats:abstract>\r\n                <publication_date media_type=\"print\">\r\n
+        \                 <year>2012</year>\r\n                </publication_date>\r\n
+        \               <pages>\r\n                  <first_page>1</first_page>\r\n
+        \                 <last_page>7</last_page>\r\n                </pages>\r\n
+        \               <publisher_item>\r\n                  <identifier id_type=\"pii\">291294</identifier>\r\n
+        \                 <identifier id_type=\"other\">291294</identifier>\r\n                </publisher_item>\r\n
+        \               <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                  <ai:license_ref>http://creativecommons.org/licenses/by/3.0/</ai:license_ref>\r\n
+        \               </ai:program>\r\n                <doi_data>\r\n                  <doi>10.1155/2012/291294</doi>\r\n
+        \                 <timestamp>20160802034125</timestamp>\r\n                  <resource>http://www.hindawi.com/journals/pm/2012/291294/</resource>\r\n
+        \                 <collection property=\"text-mining\" setbyID=\"hindawi\">\r\n
+        \                   <item>\r\n                      <resource mime_type=\"application/pdf\">http://downloads.hindawi.com/journals/pm/2012/291294.pdf</resource>\r\n
+        \                   </item>\r\n                    <item>\r\n                      <resource
+        mime_type=\"application/xml\">http://downloads.hindawi.com/journals/pm/2012/291294.xml</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                  <collection
+        property=\"crawler-based\" setbyID=\"hindawi\">\r\n                    <item
+        crawler=\"google\">\r\n                      <resource>http://downloads.hindawi.com/journals/pm/2012/291294.pdf</resource>\r\n
+        \                   </item>\r\n                    <item crawler=\"msn\">\r\n
+        \                     <resource>http://downloads.hindawi.com/journals/pm/2012/291294.pdf</resource>\r\n
+        \                   </item>\r\n                    <item crawler=\"altavista\">\r\n
+        \                     <resource>http://downloads.hindawi.com/journals/pm/2012/291294.pdf</resource>\r\n
+        \                   </item>\r\n                    <item crawler=\"yahoo\">\r\n
+        \                     <resource>http://downloads.hindawi.com/journals/pm/2012/291294.pdf</resource>\r\n
+        \                   </item>\r\n                    <item crawler=\"scirus\">\r\n
+        \                     <resource>http://downloads.hindawi.com/journals/pm/2012/291294.pdf</resource>\r\n
+        \                   </item>\r\n                    <item crawler=\"iParadigms\">\r\n
+        \                     <resource>http://downloads.hindawi.com/journals/pm/2012/291294.pdf</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"1\">\r\n
+        \                   <journal_title>American Journal of Respiratory and Critical
+        Care Medicine</journal_title>\r\n                    <volume>179</volume>\r\n
+        \                   <cYear>2009</cYear>\r\n                  </citation>\r\n
+        \                 <citation key=\"2\">\r\n                    <doi>10.1128/CVI.00168-09</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"3\">\r\n
+        \                   <doi>10.1164/rccm.200604-472OC</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"4\">\r\n                    <doi>10.5588/ijtld.11.0364</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"5\">\r\n
+        \                   <doi>10.1128/CVI.05058-11</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"6\">\r\n                    <doi>10.1007/s00420-010-0571-x</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"7\">\r\n
+        \                   <doi>10.1086/593965</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"8\">\r\n                    <doi>10.1378/chest.09-2350</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"9\">\r\n
+        \                   <journal_title>International Journal of Tuberculosis and
+        Lung Disease</journal_title>\r\n                    <volume>12</volume>\r\n
+        \                   <issue>11</issue>\r\n                    <first_page>1235</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                  </citation>\r\n
+        \                 <citation key=\"10\">\r\n                    <doi>10.1056/NEJMsa031667</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"11\">\r\n
+        \                   <doi>10.1378/chest.128.1.116</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"12\">\r\n                    <cYear>2012</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"13\">\r\n
+        \                   <journal_title>Morbidity and Mortality Weekly Report</journal_title>\r\n
+        \                   <volume>59</volume>\r\n                    <issue>5</issue>\r\n
+        \                   <first_page>1</first_page>\r\n                    <cYear>2010</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"14\">\r\n
+        \                   <cYear>2011</cYear>\r\n                  </citation>\r\n
+        \                 <citation key=\"15\">\r\n                    <cYear>2011</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"16\">\r\n
+        \                   <cYear>2011</cYear>\r\n                  </citation>\r\n
+        \                 <citation key=\"17\">\r\n                    <cYear>2011</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"18\">\r\n
+        \                   <cYear>2012</cYear>\r\n                  </citation>\r\n
+        \                 <citation key=\"20\">\r\n                    <cYear>1992</cYear>\r\n
+        \                 </citation>\r\n                  <citation key=\"22\">\r\n
+        \                   <doi>10.3205/dgkh000148</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"23\">\r\n                    <doi>10.1378/chest.11-0992</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"24\">\r\n
+        \                   <doi>10.1186/1471-2334-10-220</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"25\">\r\n                    <doi>10.1186/1745-6673-7-6</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"27\">\r\n
+        \                   <doi>10.1128/CVI.00398-07</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"28\">\r\n                    <doi>10.1164/rccm.201006-0974OC</doi>\r\n
+        \                 </citation>\r\n                  <citation key=\"29\">\r\n
+        \                   <doi>10.1136/thx.2010.143180</doi>\r\n                  </citation>\r\n
+        \                 <citation key=\"30\">\r\n                    <doi>10.1378/chest.12-0045</doi>\r\n
+        \                 </citation>\r\n                </citation_list>\r\n              </journal_article>\r\n
+        \           </journal>\r\n          </crossref>\r\n        </doi_record>\r\n
+        \     </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:21 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1155
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1155\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dc0908c9fe45-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:21 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Q69HBTqFtX78I55Bm4ilPrrWlFNGBY%2BOLxZpepLu7Y3Eza3GEe3j5KPVwu%2F%2BQknxydCIakc5XZoLuRAHOwYShGmkZTPMuTbE29K9pXLwveLdiVWhxg4WUoroaFBRoRgsubCHMYU%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

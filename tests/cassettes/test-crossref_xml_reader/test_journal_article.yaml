@@ -1,0 +1,650 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1371/journal.pone.0000030/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"journal_article\">10.1371/journal.pone.0000030</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Public Library of
+        Science (PLoS)</crm-item>\r\n        <crm-item name=\"prefix-name\" type=\"string\">Public
+        Library of Science</crm-item>\r\n        <crm-item name=\"member-id\" type=\"number\">340</crm-item>\r\n
+        \       <crm-item name=\"citation-id\" type=\"number\">24890199</crm-item>\r\n
+        \       <crm-item name=\"journal-id\" type=\"number\">60407</crm-item>\r\n
+        \       <crm-item name=\"deposit-timestamp\" type=\"number\">20161231025645</crm-item>\r\n
+        \       <crm-item name=\"owner-prefix\" type=\"string\">10.1371</crm-item>\r\n
+        \       <crm-item name=\"last-update\" type=\"date\">2021-08-06T19:49:55Z</crm-item>\r\n
+        \       <crm-item name=\"created\" type=\"date\">2006-12-20T14:38:57Z</crm-item>\r\n
+        \       <crm-item name=\"citedby-count\" type=\"number\">77</crm-item>\r\n
+        \       <doi_record>\r\n          <crossref xmlns=\"http://www.crossref.org/xschema/1.1\"
+        xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n
+        \           <journal>\r\n              <journal_metadata language=\"en\">\r\n
+        \               <full_title>PLoS ONE</full_title>\r\n                <abbrev_title>PLoS
+        ONE</abbrev_title>\r\n                <issn media_type=\"electronic\">1932-6203</issn>\r\n
+        \             </journal_metadata>\r\n              <journal_issue>\r\n                <publication_date
+        media_type=\"online\">\r\n                  <month>12</month>\r\n                  <day>20</day>\r\n
+        \                 <year>2006</year>\r\n                </publication_date>\r\n
+        \               <journal_volume>\r\n                  <volume>1</volume>\r\n
+        \               </journal_volume>\r\n                <issue>1</issue>\r\n
+        \             </journal_issue>\r\n              <journal_article publication_type=\"full_text\">\r\n
+        \               <titles>\r\n                  <title>Triose Phosphate Isomerase
+        Deficiency Is Caused by Altered Dimerization\u2013Not Catalytic Inactivity\u2013of
+        the Mutant Enzymes</title>\r\n                </titles>\r\n                <contributors>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"first\">\r\n
+        \                   <given_name>Markus</given_name>\r\n                    <surname>Ralser</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                    <given_name>Gino</given_name>\r\n
+        \                   <surname>Heeren</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"additional\">\r\n
+        \                   <given_name>Michael</given_name>\r\n                    <surname>Breitenbach</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                    <given_name>Hans</given_name>\r\n
+        \                   <surname>Lehrach</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"additional\">\r\n
+        \                   <given_name>Sylvia</given_name>\r\n                    <surname>Krobitsch</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"editor\"
+        sequence=\"first\">\r\n                    <given_name>Guilhem</given_name>\r\n
+        \                   <surname>Janbon</surname>\r\n                  </person_name>\r\n
+        \               </contributors>\r\n                <publication_date media_type=\"online\">\r\n
+        \                 <month>12</month>\r\n                  <day>20</day>\r\n
+        \                 <year>2006</year>\r\n                </publication_date>\r\n
+        \               <pages>\r\n                  <first_page>e30</first_page>\r\n
+        \               </pages>\r\n                <publisher_item>\r\n                  <item_number>10.1371/journal.pone.0000030</item_number>\r\n
+        \               </publisher_item>\r\n                <crossmark>\r\n                  <crossmark_version>1</crossmark_version>\r\n
+        \                 <crossmark_policy>10.1371/journal.pone.corrections_policy</crossmark_policy>\r\n
+        \                 <crossmark_domains>\r\n                    <crossmark_domain>\r\n
+        \                     <domain>www.plosone.org</domain>\r\n                    </crossmark_domain>\r\n
+        \                 </crossmark_domains>\r\n                  <crossmark_domain_exclusive>false</crossmark_domain_exclusive>\r\n
+        \                 <custom_metadata>\r\n                    <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                      <ai:license_ref>http://creativecommons.org/licenses/by/4.0/</ai:license_ref>\r\n
+        \                   </ai:program>\r\n                  </custom_metadata>\r\n
+        \               </crossmark>\r\n                <doi_data>\r\n                  <doi>10.1371/journal.pone.0000030</doi>\r\n
+        \                 <timestamp>20161231025645</timestamp>\r\n                  <resource>https://dx.plos.org/10.1371/journal.pone.0000030</resource>\r\n
+        \                 <collection property=\"crawler-based\">\r\n                    <item
+        crawler=\"iParadigms\">\r\n                      <resource>http://dx.plos.org/10.1371/journal.pone.0000030</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"ref1\">\r\n
+        \                   <journal_title>N Engl J Med</journal_title>\r\n                    <author>AS
+        Schneider</author>\r\n                    <volume>272</volume>\r\n                    <first_page>229</first_page>\r\n
+        \                   <cYear>1965</cYear>\r\n                    <doi provider=\"crossref\">10.1056/NEJM196502042720503</doi>\r\n
+        \                   <article_title>Hereditary Hemolytic Anemia with Triosephosphate
+        Isomerase Deficiency.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref2\">\r\n                    <journal_title>Baillieres
+        Best Pract Res Clin Haematol</journal_title>\r\n                    <author>AS
+        Schneider</author>\r\n                    <volume>13</volume>\r\n                    <first_page>119</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <doi provider=\"crossref\">10.1053/beha.2000.0061</doi>\r\n
+        \                   <article_title>Triosephosphate isomerase deficiency: historical
+        perspectives and molecular aspects.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref3\">\r\n                    <journal_title>Blood
+        Cells Mol Dis</journal_title>\r\n                    <author>A Schneider</author>\r\n
+        \                   <volume>22</volume>\r\n                    <first_page>82</first_page>\r\n
+        \                   <cYear>1996</cYear>\r\n                    <doi provider=\"crossref\">10.1006/bcmd.1996.0011</doi>\r\n
+        \                   <article_title>Hematologically important mutations: triosephosphate
+        isomerase.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref4\">\r\n                    <journal_title>Biochem Soc Trans</journal_title>\r\n
+        \                   <author>J Olah</author>\r\n                    <volume>30</volume>\r\n
+        \                   <first_page>30</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1042/bst0300030</doi>\r\n
+        \                   <article_title>Triosephosphate isomerase deficiency: a
+        neurodegenerative misfolding disease.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref5\">\r\n                    <journal_title>Am
+        J Hum Genet</journal_title>\r\n                    <author>M Watanabe</author>\r\n
+        \                   <volume>58</volume>\r\n                    <first_page>308</first_page>\r\n
+        \                   <cYear>1996</cYear>\r\n                    <article_title>Molecular
+        analysis of a series of alleles in humans with reduced activity at the triosephosphate
+        isomerase locus.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref6\">\r\n                    <journal_title>Ann Hum Genet</journal_title>\r\n
+        \                   <author>HW Mohrenweiser</author>\r\n                    <volume>51
+        ( Pt 4)</volume>\r\n                    <first_page>303</first_page>\r\n                    <cYear>1987</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1111/j.1469-1809.1987.tb01065.x</doi>\r\n
+        \                   <article_title>Frequency and distribution of rare electrophoretic
+        mobility variants in a population of human newborns in Ann Arbor, Michigan.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref7\">\r\n
+        \                   <journal_title>Pediatr Res</journal_title>\r\n                    <author>HW
+        Mohrenweiser</author>\r\n                    <volume>16</volume>\r\n                    <first_page>960</first_page>\r\n
+        \                   <cYear>1982</cYear>\r\n                    <doi provider=\"crossref\">10.1203/00006450-198211000-00012</doi>\r\n
+        \                   <article_title>Elevated frequency of carriers for triosephosphate
+        isomerase deficiency in newborn infants.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref8\">\r\n                    <journal_title>Hum
+        Genet</journal_title>\r\n                    <author>SW Eber</author>\r\n
+        \                   <volume>67</volume>\r\n                    <first_page>336</first_page>\r\n
+        \                   <cYear>1984</cYear>\r\n                    <doi provider=\"crossref\">10.1007/BF00291364</doi>\r\n
+        \                   <article_title>Prevalence of partial deficiency of red
+        cell triosephosphate isomerase in Germany\u2013a study of 3000 people.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref9\">\r\n
+        \                   <journal_title>Am J Hum Genet</journal_title>\r\n                    <author>JV
+        Neel</author>\r\n                    <volume>42</volume>\r\n                    <first_page>663</first_page>\r\n
+        \                   <cYear>1988</cYear>\r\n                    <article_title>Search
+        for mutations altering protein charge and/or function in children of atomic
+        bomb survivors: final report.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref10\">\r\n                    <journal_title>Proc
+        Natl Acad Sci U S A</journal_title>\r\n                    <author>HW Mohrenweiser</author>\r\n
+        \                   <volume>78</volume>\r\n                    <first_page>5046</first_page>\r\n
+        \                   <cYear>1981</cYear>\r\n                    <doi provider=\"crossref\">10.1073/pnas.78.8.5046</doi>\r\n
+        \                   <article_title>Frequency of enzyme deficiency variants
+        in erythrocytes of newborn infants.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref11\">\r\n                    <journal_title>Eur
+        J Clin Invest</journal_title>\r\n                    <author>SW Eber</author>\r\n
+        \                   <volume>9</volume>\r\n                    <first_page>195</first_page>\r\n
+        \                   <cYear>1979</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1365-2362.1979.tb00923.x</doi>\r\n
+        \                   <article_title>Hereditary deficiency of triosephosphate
+        isomerase in four unrelated families.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref12\">\r\n                    <journal_title>Genetics</journal_title>\r\n
+        \                   <author>S Merkle</author>\r\n                    <volume>123</volume>\r\n
+        \                   <first_page>837</first_page>\r\n                    <cYear>1989</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1093/genetics/123.4.837</doi>\r\n
+        \                   <article_title>Characterization of triosephosphate isomerase
+        mutants with reduced enzyme activity in Mus musculus.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref13\">\r\n
+        \                   <journal_title>J Theor Biol</journal_title>\r\n                    <author>F
+        Orosz</author>\r\n                    <volume>182</volume>\r\n                    <first_page>437</first_page>\r\n
+        \                   <cYear>1996</cYear>\r\n                    <doi provider=\"crossref\">10.1006/jtbi.1996.0184</doi>\r\n
+        \                   <article_title>Triosephosphate isomerase deficiency: predictions
+        and facts.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref14\">\r\n                    <journal_title>Proc Natl Acad Sci U
+        S A</journal_title>\r\n                    <author>IO Daar</author>\r\n                    <volume>83</volume>\r\n
+        \                   <first_page>7903</first_page>\r\n                    <cYear>1986</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1073/pnas.83.20.7903</doi>\r\n
+        \                   <article_title>Human triose-phosphate isomerase deficiency:
+        a single amino acid substitution results in a thermolabile enzyme.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref15\">\r\n
+        \                   <journal_title>Hum Mutat</journal_title>\r\n                    <author>R
+        Arya</author>\r\n                    <volume>10</volume>\r\n                    <first_page>290</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <doi provider=\"crossref\">10.1002/(SICI)1098-1004(1997)10:4&lt;290::AID-HUMU4&gt;3.0.CO;2-L</doi>\r\n
+        \                   <article_title>Evidence for founder effect of the Glu104Asp
+        substitution and identification of new mutations in triosephosphate isomerase
+        deficiency.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref16\">\r\n                    <journal_title>Hum Genet</journal_title>\r\n
+        \                   <author>BA Perry</author>\r\n                    <volume>88</volume>\r\n
+        \                   <first_page>634</first_page>\r\n                    <cYear>1992</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1007/BF02265287</doi>\r\n
+        \                   <article_title>Human triosephosphate isomerase: substitution
+        of Arg for Gly at position 122 in a thermolabile electromorph variant, TPI-Manchester.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref17\">\r\n
+        \                   <journal_title>Blood</journal_title>\r\n                    <author>C
+        Valentin</author>\r\n                    <volume>96</volume>\r\n                    <first_page>1130</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <article_title>Triose
+        phosphate isomerase deficiency in 3 French families: two novel null alleles,
+        a frameshift mutation (TPI Alfortville) and an alteration in the initiation
+        codon (TPI Paris).</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref18\">\r\n                    <journal_title>Am J Hum Genet</journal_title>\r\n
+        \                   <author>ML Chang</author>\r\n                    <volume>52</volume>\r\n
+        \                   <first_page>1260</first_page>\r\n                    <cYear>1993</cYear>\r\n
+        \                   <article_title>Human triosephosphate isomerase deficiency
+        resulting from mutation of Phe-240.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref19\">\r\n                    <journal_title>Hum
+        Genet</journal_title>\r\n                    <author>S Hollan</author>\r\n
+        \                   <volume>92</volume>\r\n                    <first_page>486</first_page>\r\n
+        \                   <cYear>1993</cYear>\r\n                    <doi provider=\"crossref\">10.1007/BF00216456</doi>\r\n
+        \                   <article_title>Hereditary triosephosphate isomerase (TPI)
+        deficiency: two severely affected brothers one with and one without neurological
+        symptoms.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref20\">\r\n                    <journal_title>C R Seances Soc Biol
+        Fil</journal_title>\r\n                    <author>S Hollan</author>\r\n                    <volume>192</volume>\r\n
+        \                   <first_page>929</first_page>\r\n                    <cYear>1998</cYear>\r\n
+        \                   <article_title>[Glycolytic enzyme defects and neurodegeneration].</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref21\">\r\n
+        \                   <journal_title>Proc Natl Acad Sci U S A</journal_title>\r\n
+        \                   <author>S Hollan</author>\r\n                    <volume>94</volume>\r\n
+        \                   <first_page>10362</first_page>\r\n                    <cYear>1997</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1073/pnas.94.19.10362</doi>\r\n
+        \                   <article_title>Search for the pathogenesis of the differing
+        phenotype in two compound heterozygote Hungarian brothers with the same genotypic
+        triosephosphate isomerase deficiency.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref22\">\r\n                    <journal_title>Proc
+        Natl Acad Sci U S A</journal_title>\r\n                    <author>S Hollan</author>\r\n
+        \                   <volume>92</volume>\r\n                    <first_page>268</first_page>\r\n
+        \                   <cYear>1995</cYear>\r\n                    <doi provider=\"crossref\">10.1073/pnas.92.1.268</doi>\r\n
+        \                   <article_title>Erythrocyte lipids in triose-phosphate
+        isomerase deficiency.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref23\">\r\n                    <journal_title>Proc
+        Natl Acad Sci U S A</journal_title>\r\n                    <author>F Orosz</author>\r\n
+        \                   <volume>97</volume>\r\n                    <first_page>1026</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <doi provider=\"crossref\">10.1073/pnas.97.3.1026</doi>\r\n
+        \                   <article_title>Enhanced association of mutant triosephosphate
+        isomerase to red cell membranes and to brain microtubules.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref24\">\r\n
+        \                   <journal_title>Gene</journal_title>\r\n                    <author>D
+        Mumberg</author>\r\n                    <volume>156</volume>\r\n                    <first_page>119</first_page>\r\n
+        \                   <cYear>1995</cYear>\r\n                    <doi provider=\"crossref\">10.1016/0378-1119(95)00037-7</doi>\r\n
+        \                   <article_title>Yeast vectors for the controlled expression
+        of heterologous proteins in different genetic backgrounds.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref25\">\r\n
+        \                   <journal_title>Biochem Biophys Res Commun</journal_title>\r\n
+        \                   <author>M Ralser</author>\r\n                    <volume>347</volume>\r\n
+        \                   <first_page>747</first_page>\r\n                    <cYear>2006</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1016/j.bbrc.2006.06.151</doi>\r\n
+        \                   <article_title>An efficient and economic enhancer mix
+        for PCR.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref26\">\r\n                    <journal_title>Yeast</journal_title>\r\n
+        \                   <author>CB Brachmann</author>\r\n                    <volume>14</volume>\r\n
+        \                   <first_page>115</first_page>\r\n                    <cYear>1998</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1002/(SICI)1097-0061(19980130)14:2&lt;115::AID-YEA204&gt;3.0.CO;2-2</doi>\r\n
+        \                   <article_title>Designer deletion strains derived from
+        &lt;italic&gt;Saccharomyces cerevisiae&lt;/italic&gt; S288C: a useful set
+        of strains and plasmids for PCR-mediated gene disruption and other applications.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref27\">\r\n
+        \                   <journal_title>Mol Cell</journal_title>\r\n                    <author>H
+        Goehler</author>\r\n                    <volume>15</volume>\r\n                    <first_page>853</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <doi provider=\"crossref\">10.1016/j.molcel.2004.09.016</doi>\r\n
+        \                   <article_title>A protein interaction network links GIT1,
+        an enhancer of huntingtin aggregation, to Huntington&amp;apos;s disease.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref28\">\r\n
+        \                   <journal_title>Curr Genet</journal_title>\r\n                    <author>RH
+        Schiestl</author>\r\n                    <volume>16</volume>\r\n                    <first_page>339</first_page>\r\n
+        \                   <cYear>1989</cYear>\r\n                    <doi provider=\"crossref\">10.1007/BF00340712</doi>\r\n
+        \                   <article_title>High efficiency transformation of intact
+        yeast cells using single stranded nucleic acids as a carrier.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref29\">\r\n
+        \                   <journal_title>Biotechnol Prog</journal_title>\r\n                    <author>C
+        Compagno</author>\r\n                    <volume>12</volume>\r\n                    <first_page>591</first_page>\r\n
+        \                   <cYear>1996</cYear>\r\n                    <doi provider=\"crossref\">10.1021/bp960043c</doi>\r\n
+        \                   <article_title>Glycerol production in a triose phosphate
+        isomerase deficient mutant of &lt;italic&gt;Saccharomyces cerevisiae&lt;/italic&gt;.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref30\">\r\n
+        \                   <journal_title>Appl Environ Microbiol</journal_title>\r\n
+        \                   <author>KM Overkamp</author>\r\n                    <volume>68</volume>\r\n
+        \                   <first_page>2814</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1128/AEM.68.6.2814-2821.2002</doi>\r\n
+        \                   <article_title>Metabolic engineering of glycerol production
+        in &lt;italic&gt;Saccharomyces cerevisiae&lt;/italic&gt;.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref31\">\r\n
+        \                   <journal_title>J Bacteriol</journal_title>\r\n                    <author>M
+        Ciriacy</author>\r\n                    <volume>139</volume>\r\n                    <first_page>152</first_page>\r\n
+        \                   <cYear>1979</cYear>\r\n                    <doi provider=\"crossref\">10.1128/JB.139.1.152-160.1979</doi>\r\n
+        \                   <article_title>Physiological effects of seven different
+        blocks in glycolysis in &lt;italic&gt;Saccharomyces cerevisiae&lt;/italic&gt;.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref32\">\r\n
+        \                   <journal_title>Arch Biochem Biophys</journal_title>\r\n
+        \                   <author>R Yamaji</author>\r\n                    <volume>423</volume>\r\n
+        \                   <first_page>332</first_page>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1016/j.abb.2004.01.003</doi>\r\n
+        \                   <article_title>Hypoxic up-regulation of triosephosphate
+        isomerase expression in mouse brain capillary endothelial cells.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref33\">\r\n
+        \                   <journal_title>BMC Biotechnol</journal_title>\r\n                    <author>S
+        Harju</author>\r\n                    <volume>4</volume>\r\n                    <first_page>8</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <doi provider=\"crossref\">10.1186/1472-6750-4-8</doi>\r\n
+        \                   <article_title>Rapid isolation of yeast genomic DNA: Bust
+        n&amp;apos; Grab.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref34\">\r\n                    <journal_title>Hum Mol Genet</journal_title>\r\n
+        \                   <author>M Ralser</author>\r\n                    <volume>14</volume>\r\n
+        \                   <first_page>2893</first_page>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1093/hmg/ddi321</doi>\r\n
+        \                   <article_title>Ataxin-2 and huntingtin interact with endophilin-A
+        complexes to function in plastin-associated pathways.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref35\">\r\n
+        \                   <journal_title>FEMS Yeast Res</journal_title>\r\n                    <author>G
+        Heeren</author>\r\n                    <volume>5</volume>\r\n                    <first_page>157</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <doi provider=\"crossref\">10.1016/j.femsyr.2004.05.008</doi>\r\n
+        \                   <article_title>The role of respiration, reactive oxygen
+        species and oxidative stress in mother cell-specific ageing of yeast strains
+        defective in the RAS signalling pathway.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref36\">\r\n                    <journal_title>Biotechniques</journal_title>\r\n
+        \                   <author>M Ralser</author>\r\n                    <volume>39</volume>\r\n
+        \                   <first_page>165</first_page>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.2144/05392BM01</doi>\r\n
+        \                   <article_title>Generation of a yeast two-hybrid strain
+        suitable for competitive protein binding analysis.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref37\">\r\n                    <journal_title>J
+        Biol Chem</journal_title>\r\n                    <author>PK Maitra</author>\r\n
+        \                   <volume>246</volume>\r\n                    <first_page>475</first_page>\r\n
+        \                   <cYear>1971</cYear>\r\n                    <doi provider=\"crossref\">10.1016/S0021-9258(18)62514-1</doi>\r\n
+        \                   <article_title>A kinetic study of glycolytic enzyme synthesis
+        in yeast.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref38\">\r\n                    <journal_title>Acta Crystallograph Sect
+        F Struct Biol Cryst Commun</journal_title>\r\n                    <author>T
+        Kinoshita</author>\r\n                    <volume>61</volume>\r\n                    <first_page>346</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <doi provider=\"crossref\">10.1107/S1744309105008341</doi>\r\n
+        \                   <article_title>Structure of a high-resolution crystal
+        form of human triosephosphate isomerase: improvement of crystals using the
+        gel-tube method.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref39\">\r\n                    <journal_title>J Biol Chem</journal_title>\r\n
+        \                   <author>Y Shi</author>\r\n                    <volume>280</volume>\r\n
+        \                   <first_page>41805</first_page>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1074/jbc.M505181200</doi>\r\n
+        \                   <article_title>Genetic perturbation of glycolysis results
+        in inhibition of de novo inositol biosynthesis.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref40\">\r\n                    <journal_title>Blood</journal_title>\r\n
+        \                   <author>F Orosz</author>\r\n                    <volume>98</volume>\r\n
+        \                   <first_page>3106</first_page>\r\n                    <cYear>2001</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1182/blood.V98.10.3106</doi>\r\n
+        \                   <article_title>Distinct behavior of mutant triosephosphate
+        isomerase in hemolysate and in isolated form: molecular basis of enzyme deficiency.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref41\">\r\n
+        \                   <journal_title>Mol Genet Genomics</journal_title>\r\n
+        \                   <author>AV Kochetov</author>\r\n                    <volume>270</volume>\r\n
+        \                   <first_page>442</first_page>\r\n                    <cYear>2003</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1007/s00438-003-0941-0</doi>\r\n
+        \                   <article_title>Interrelations between the efficiency of
+        translation start sites and other sequence features of yeast mRNAs.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref42\">\r\n
+        \                   <journal_title>Proc Natl Acad Sci U S A</journal_title>\r\n
+        \                   <author>M Kozak</author>\r\n                    <volume>92</volume>\r\n
+        \                   <first_page>2662</first_page>\r\n                    <cYear>1995</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1073/pnas.92.7.2662</doi>\r\n
+        \                   <article_title>Adherence to the first-AUG rule when a
+        second AUG codon follows closely upon the first.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref43\">\r\n                    <journal_title>Mol
+        Genet Genomics</journal_title>\r\n                    <author>AV Kochetov</author>\r\n
+        \                   <volume>273</volume>\r\n                    <first_page>491</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <doi provider=\"crossref\">10.1007/s00438-005-1152-7</doi>\r\n
+        \                   <article_title>The role of alternative translation start
+        sites in the generation of human protein diversity.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref44\">\r\n                    <journal_title>Proc
+        Int Conf Intell Syst Mol Biol</journal_title>\r\n                    <author>AG
+        Pedersen</author>\r\n                    <volume>5</volume>\r\n                    <first_page>226</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <article_title>Neural
+        network prediction of translation initiation sites in eukaryotes: perspectives
+        for EST and genome analysis.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref45\">\r\n                    <journal_title>Gene</journal_title>\r\n
+        \                   <author>CI Gonzalez</author>\r\n                    <volume>274</volume>\r\n
+        \                   <first_page>15</first_page>\r\n                    <cYear>2001</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1016/S0378-1119(01)00552-2</doi>\r\n
+        \                   <article_title>Nonsense-mediated mRNA decay in &lt;italic&gt;Saccharomyces
+        cerevisiae&lt;/italic&gt;.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref46\">\r\n                    <journal_title>Mol
+        Cell Biol</journal_title>\r\n                    <author>J Estojak</author>\r\n
+        \                   <volume>15</volume>\r\n                    <first_page>5820</first_page>\r\n
+        \                   <cYear>1995</cYear>\r\n                    <doi provider=\"crossref\">10.1128/MCB.15.10.5820</doi>\r\n
+        \                   <article_title>Correlation of two-hybrid affinity data
+        with in vitro measurements.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref47\">\r\n                    <journal_title>Anal
+        Biochem</journal_title>\r\n                    <author>IG Serebriiskii</author>\r\n
+        \                   <volume>285</volume>\r\n                    <first_page>1</first_page>\r\n
+        \                   <cYear>2000</cYear>\r\n                    <doi provider=\"crossref\">10.1006/abio.2000.4672</doi>\r\n
+        \                   <article_title>Uses of lacZ to study gene function: evaluation
+        of beta-galactosidase assays employed in the yeast two-hybrid system.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref48\">\r\n
+        \                   <journal_title>Mol Microbiol</journal_title>\r\n                    <author>P
+        Laun</author>\r\n                    <volume>39</volume>\r\n                    <first_page>1166</first_page>\r\n
+        \                   <cYear>2001</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1365-2958.2001.02317.x</doi>\r\n
+        \                   <article_title>Aged mother cells of &lt;italic&gt;Saccharomyces
+        cerevisiae&lt;/italic&gt; show markers of oxidative stress and apoptosis.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref49\">\r\n
+        \                   <journal_title>J Cell Biol</journal_title>\r\n                    <author>F
+        Madeo</author>\r\n                    <volume>145</volume>\r\n                    <first_page>757</first_page>\r\n
+        \                   <cYear>1999</cYear>\r\n                    <doi provider=\"crossref\">10.1083/jcb.145.4.757</doi>\r\n
+        \                   <article_title>Oxygen stress: a regulator of apoptosis
+        in yeast.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref50\">\r\n                    <journal_title>Proc Soc Exp Biol Med</journal_title>\r\n
+        \                   <author>RA Floyd</author>\r\n                    <volume>222</volume>\r\n
+        \                   <first_page>236</first_page>\r\n                    <cYear>1999</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1046/j.1525-1373.1999.d01-140.x</doi>\r\n
+        \                   <article_title>Antioxidants, oxidative stress, and degenerative
+        neurological disorders.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref51\">\r\n                    <journal_title>Eur
+        J Pediatr</journal_title>\r\n                    <author>SW Eber</author>\r\n
+        \                   <volume>150</volume>\r\n                    <first_page>761</first_page>\r\n
+        \                   <cYear>1991</cYear>\r\n                    <doi provider=\"crossref\">10.1007/BF02026706</doi>\r\n
+        \                   <article_title>Triosephosphate isomerase deficiency: haemolytic
+        anaemia, myopathy with altered mitochondria and mental retardation due to
+        a new variant with accelerated enzyme catabolism and diminished specific activity.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref52\">\r\n
+        \                   <journal_title>J Biol Chem</journal_title>\r\n                    <author>J
+        Jung</author>\r\n                    <volume>277</volume>\r\n                    <first_page>48931</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi provider=\"crossref\">10.1074/jbc.M208806200</doi>\r\n
+        \                   <article_title>Interaction of cofilin with triose-phosphate
+        isomerase contributes glycolytic fuel for Na,K-ATPase via Rho-mediated signaling
+        pathway.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref53\">\r\n                    <journal_title>J Biol Chem</journal_title>\r\n
+        \                   <author>TH Sawyer</author>\r\n                    <volume>247</volume>\r\n
+        \                   <first_page>6499</first_page>\r\n                    <cYear>1972</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1016/S0021-9258(19)44720-0</doi>\r\n
+        \                   <article_title>Studies on human triosephosphate isomerase.
+        II. Nature of the electrophoretic multiplicity in erythrocytes.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref54\">\r\n
+        \                   <journal_title>Comp Biochem Physiol B</journal_title>\r\n
+        \                   <author>RM Snapka</author>\r\n                    <volume>49</volume>\r\n
+        \                   <first_page>733</first_page>\r\n                    <cYear>1974</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1016/0305-0491(74)90259-4</doi>\r\n
+        \                   <article_title>Comparison of the electrophoretic properties
+        of triosephosphate isomerases of various tissues and species.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref55\">\r\n
+        \                   <journal_title>Nucleic Acids Res</journal_title>\r\n                    <author>S
+        Stamm</author>\r\n                    <volume>34</volume>\r\n                    <first_page>D46</first_page>\r\n
+        \                   <cYear>2006</cYear>\r\n                    <doi provider=\"crossref\">10.1093/nar/gkj031</doi>\r\n
+        \                   <article_title>ASD: a bioinformatics resource on alternative
+        splicing.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref56\">\r\n                    <journal_title>J Neurochem</journal_title>\r\n
+        \                   <author>IH Henn</author>\r\n                    <volume>92</volume>\r\n
+        \                   <first_page>114</first_page>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1111/j.1471-4159.2004.02854.x</doi>\r\n
+        \                   <article_title>Pathogenic mutations inactivate parkin
+        by distinct mechanisms.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref57\">\r\n                    <journal_title>Med
+        Hypotheses</journal_title>\r\n                    <author>GP Concepcion</author>\r\n
+        \                   <volume>65</volume>\r\n                    <first_page>865</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <doi provider=\"crossref\">10.1016/j.mehy.2005.06.006</doi>\r\n
+        \                   <article_title>The codon for the methionine at position
+        129 (M129) in the human prion protein provides an alternative initiation site
+        for translation and renders individuals homozygous for M129 more susceptible
+        to prion disease.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref58\">\r\n                    <journal_title>Oncogene</journal_title>\r\n
+        \                   <author>J Liu</author>\r\n                    <volume>19</volume>\r\n
+        \                   <first_page>2767</first_page>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1038/sj.onc.1203599</doi>\r\n
+        \                   <article_title>Initiation of translation from a downstream
+        in-frame AUG codon on BRCA1 can generate the novel isoform protein DeltaBRCA1(17aa).</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref59\">\r\n
+        \                   <journal_title>Trends Biochem Sci</journal_title>\r\n
+        \                   <author>NJ Marianayagam</author>\r\n                    <volume>29</volume>\r\n
+        \                   <first_page>618</first_page>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1016/j.tibs.2004.09.006</doi>\r\n
+        \                   <article_title>The power of two: protein dimerization
+        in biology.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref60\">\r\n                    <journal_title>Biochem J</journal_title>\r\n
+        \                   <author>J Olah</author>\r\n                    <volume>392</volume>\r\n
+        \                   <first_page>675</first_page>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1042/BJ20050993</doi>\r\n
+        \                   <article_title>Triosephosphate isomerase deficiency: consequences
+        of an inherited mutation at mRNA, protein and metabolic levels.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref61\">\r\n
+        \                   <journal_title>Biochem Biophys Res Commun</journal_title>\r\n
+        \                   <author>NS Kosower</author>\r\n                    <volume>37</volume>\r\n
+        \                   <first_page>593</first_page>\r\n                    <cYear>1969</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1016/0006-291X(69)90850-X</doi>\r\n
+        \                   <article_title>Diamide, a new reagent for the intracellular
+        oxidation of glutathione to the disulfide.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref62\">\r\n                    <journal_title>Methods
+        Enzymol</journal_title>\r\n                    <author>NS Kosower</author>\r\n
+        \                   <volume>251</volume>\r\n                    <first_page>123</first_page>\r\n
+        \                   <cYear>1995</cYear>\r\n                    <doi provider=\"crossref\">10.1016/0076-6879(95)51116-4</doi>\r\n
+        \                   <article_title>Diamide: an oxidant probe for thiols.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref63\">\r\n
+        \                   <journal_title>Proc Natl Acad Sci U S A</journal_title>\r\n
+        \                   <author>GW Thorpe</author>\r\n                    <volume>101</volume>\r\n
+        \                   <first_page>6564</first_page>\r\n                    <cYear>2004</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1073/pnas.0305888101</doi>\r\n
+        \                   <article_title>Cells have distinct mechanisms to maintain
+        protection against different reactive oxygen species: oxidative-stress-response
+        genes.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref64\">\r\n                    <journal_title>Biochem J</journal_title>\r\n
+        \                   <author>D Shenton</author>\r\n                    <volume>374</volume>\r\n
+        \                   <first_page>513</first_page>\r\n                    <cYear>2003</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1042/bj20030414</doi>\r\n
+        \                   <article_title>Protein S-thiolation targets glycolysis
+        and protein synthesis in response to oxidative stress in the yeast &lt;italic&gt;Saccharomyces
+        cerevisiae&lt;/italic&gt;.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref65\">\r\n                    <journal_title>Faseb
+        J</journal_title>\r\n                    <author>C Colussi</author>\r\n                    <volume>14</volume>\r\n
+        \                   <first_page>2266</first_page>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1096/fj.00-0074com</doi>\r\n
+        \                   <article_title>H2O2-induced block of glycolysis as an
+        active ADP-ribosylation reaction protecting cells from apoptosis.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref66\">\r\n
+        \                   <journal_title>Free Radic Biol Med</journal_title>\r\n
+        \                   <author>VM Costa</author>\r\n                    <volume>33</volume>\r\n
+        \                   <first_page>1507</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1016/S0891-5849(02)01086-9</doi>\r\n
+        \                   <article_title>Hydrogen peroxide-induced carbonylation
+        of key metabolic enzymes in &lt;italic&gt;Saccharomyces cerevisiae&lt;/italic&gt;:
+        the involvement of the oxidative stress response regulators Yap1 and Skn7.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref67\">\r\n
+        \                   <journal_title>Mol Cell Biol</journal_title>\r\n                    <author>CM
+        Grant</author>\r\n                    <volume>19</volume>\r\n                    <first_page>2650</first_page>\r\n
+        \                   <cYear>1999</cYear>\r\n                    <doi provider=\"crossref\">10.1128/MCB.19.4.2650</doi>\r\n
+        \                   <article_title>Differential protein S-thiolation of glyceraldehyde-3-phosphate
+        dehydrogenase isoenzymes influences sensitivity to oxidative stress.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref68\">\r\n
+        \                   <journal_title>Eur J Biochem</journal_title>\r\n                    <author>I
+        Schuppe-Koistinen</author>\r\n                    <volume>221</volume>\r\n
+        \                   <first_page>1033</first_page>\r\n                    <cYear>1994</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1111/j.1432-1033.1994.tb18821.x</doi>\r\n
+        \                   <article_title>S-thiolation of human endothelial cell
+        glyceraldehyde-3-phosphate dehydrogenase after hydrogen peroxide treatment.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref69\">\r\n
+        \                   <journal_title>J Biol Chem</journal_title>\r\n                    <author>V
+        Ravichandran</author>\r\n                    <volume>269</volume>\r\n                    <first_page>25010</first_page>\r\n
+        \                   <cYear>1994</cYear>\r\n                    <doi provider=\"crossref\">10.1016/S0021-9258(17)31491-6</doi>\r\n
+        \                   <article_title>S-thiolation of glyceraldehyde-3-phosphate
+        dehydrogenase induced by the phagocytosis-associated respiratory burst in
+        blood monocytes.</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"ref70\">\r\n                    <journal_title>Curr Genet</journal_title>\r\n
+        \                   <author>B Krems</author>\r\n                    <volume>27</volume>\r\n
+        \                   <first_page>427</first_page>\r\n                    <cYear>1995</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1007/BF00311211</doi>\r\n
+        \                   <article_title>Mutants of &lt;italic&gt;Saccharomyces
+        cerevisiae&lt;/italic&gt; sensitive to oxidative and osmotic stress.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref71\">\r\n
+        \                   <journal_title>Annu Rev Plant Biol</journal_title>\r\n
+        \                   <author>BB Buchanan</author>\r\n                    <volume>56</volume>\r\n
+        \                   <first_page>187</first_page>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1146/annurev.arplant.56.032604.144246</doi>\r\n
+        \                   <article_title>Redox regulation: a broadening horizon.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"ref72\">\r\n
+        \                   <journal_title>Antioxid Redox Signal</journal_title>\r\n
+        \                   <author>A Holmgren</author>\r\n                    <volume>2</volume>\r\n
+        \                   <first_page>811</first_page>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1089/ars.2000.2.4-811</doi>\r\n
+        \                   <article_title>Antioxidant function of thioredoxin and
+        glutaredoxin systems.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"ref73\">\r\n                    <journal_title>N
+        Engl J Med</journal_title>\r\n                    <author>KB Hammond</author>\r\n
+        \                   <volume>325</volume>\r\n                    <first_page>769</first_page>\r\n
+        \                   <cYear>1991</cYear>\r\n                    <doi provider=\"crossref\">10.1056/NEJM199109123251104</doi>\r\n
+        \                   <article_title>Efficacy of statewide neonatal screening
+        for cystic fibrosis by assay of trypsinogen concentrations.</article_title>\r\n
+        \                 </citation>\r\n                </citation_list>\r\n                <component_list>\r\n
+        \                 <component parent_relation=\"isPartOf\">\r\n                    <description
+        />\r\n                    <doi_data>\r\n                      <doi>10.1371/journal.pone.0000030.g001</doi>\r\n
+        \                     <resource>http://dx.plos.org/10.1371/journal.pone.0000030.g001</resource>\r\n
+        \                   </doi_data>\r\n                  </component>\r\n                  <component
+        parent_relation=\"isPartOf\">\r\n                    <description />\r\n                    <doi_data>\r\n
+        \                     <doi>10.1371/journal.pone.0000030.g002</doi>\r\n                      <resource>http://dx.plos.org/10.1371/journal.pone.0000030.g002</resource>\r\n
+        \                   </doi_data>\r\n                  </component>\r\n                  <component
+        parent_relation=\"isPartOf\">\r\n                    <description />\r\n                    <doi_data>\r\n
+        \                     <doi>10.1371/journal.pone.0000030.g003</doi>\r\n                      <resource>http://dx.plos.org/10.1371/journal.pone.0000030.g003</resource>\r\n
+        \                   </doi_data>\r\n                  </component>\r\n                  <component
+        parent_relation=\"isPartOf\">\r\n                    <description />\r\n                    <doi_data>\r\n
+        \                     <doi>10.1371/journal.pone.0000030.g004</doi>\r\n                      <resource>http://dx.plos.org/10.1371/journal.pone.0000030.g004</resource>\r\n
+        \                   </doi_data>\r\n                  </component>\r\n                  <component
+        parent_relation=\"isPartOf\">\r\n                    <description />\r\n                    <doi_data>\r\n
+        \                     <doi>10.1371/journal.pone.0000030.g005</doi>\r\n                      <resource>http://dx.plos.org/10.1371/journal.pone.0000030.g005</resource>\r\n
+        \                   </doi_data>\r\n                  </component>\r\n                  <component
+        parent_relation=\"isPartOf\">\r\n                    <description />\r\n                    <doi_data>\r\n
+        \                     <doi>10.1371/journal.pone.0000030.g006</doi>\r\n                      <resource>http://dx.plos.org/10.1371/journal.pone.0000030.g006</resource>\r\n
+        \                   </doi_data>\r\n                  </component>\r\n                  <component
+        parent_relation=\"isPartOf\">\r\n                    <description />\r\n                    <doi_data>\r\n
+        \                     <doi>10.1371/journal.pone.0000030.g007</doi>\r\n                      <resource>http://dx.plos.org/10.1371/journal.pone.0000030.g007</resource>\r\n
+        \                   </doi_data>\r\n                  </component>\r\n                  <component
+        parent_relation=\"isPartOf\">\r\n                    <description />\r\n                    <doi_data>\r\n
+        \                     <doi>10.1371/journal.pone.0000030.g008</doi>\r\n                      <resource>http://dx.plos.org/10.1371/journal.pone.0000030.g008</resource>\r\n
+        \                   </doi_data>\r\n                  </component>\r\n                  <component
+        parent_relation=\"isPartOf\">\r\n                    <doi_data>\r\n                      <doi>10.1371/journal.pone.0000030.s001</doi>\r\n
+        \                     <resource>http://dx.plos.org/10.1371/journal.pone.0000030.s001</resource>\r\n
+        \                   </doi_data>\r\n                  </component>\r\n                </component_list>\r\n
+        \             </journal_article>\r\n            </journal>\r\n          </crossref>\r\n
+        \       </doi_record>\r\n      </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:03 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1371
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1371\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644db9a99bce67c-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:03 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=k064qQCHst7iwdaNVf2Ktifwd8FNeQIGPTQ%2FNTFLYFcDtv6UljeducwhCxrrx9sneVZ0bwcp2HamGte1jEVOUVflBkCLQRFRC7h0HEj0rc%2B%2Bpao3%2FzKqFd3O2Kt5xlTNWUToVZA%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

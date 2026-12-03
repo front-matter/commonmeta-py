@@ -1,0 +1,127 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.14264/uql.2020.791/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"dissertation\">10.14264/uql.2020.791</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">University of Queensland
+        Library</crm-item>\r\n        <crm-item name=\"prefix-name\" type=\"string\">University
+        of Queensland Library</crm-item>\r\n        <crm-item name=\"member-id\" type=\"number\">5387</crm-item>\r\n
+        \       <crm-item name=\"citation-id\" type=\"number\">116937436</crm-item>\r\n
+        \       <crm-item name=\"book-id\" type=\"number\">1346666</crm-item>\r\n
+        \       <crm-item name=\"deposit-timestamp\" type=\"number\">1591592933</crm-item>\r\n
+        \       <crm-item name=\"owner-prefix\" type=\"string\">10.14264</crm-item>\r\n
+        \       <crm-item name=\"last-update\" type=\"date\">2020-06-08T01:08:59Z</crm-item>\r\n
+        \       <crm-item name=\"created\" type=\"date\">2020-06-08T01:08:58Z</crm-item>\r\n
+        \       <crm-item name=\"citedby-count\" type=\"number\">0</crm-item>\r\n
+        \       <doi_record>\r\n          <crossref xmlns=\"http://www.crossref.org/xschema/1.1\"
+        xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n
+        \           <dissertation>\r\n              <person_name sequence=\"first\"
+        contributor_role=\"author\">\r\n                <given_name>Patricia Maree</given_name>\r\n
+        \               <surname>Collingwood</surname>\r\n                <ORCID authenticated=\"true\">https://orcid.org/0000-0003-3086-4443</ORCID>\r\n
+        \             </person_name>\r\n              <titles>\r\n                <title>School
+        truancy and financial independence during emerging adulthood: a longitudinal
+        analysis of receipt of and reliance on cash transfers</title>\r\n              </titles>\r\n
+        \             <approval_date>\r\n                <month>05</month>\r\n                <day>25</day>\r\n
+        \               <year>2020</year>\r\n              </approval_date>\r\n              <institution>\r\n
+        \               <institution_name>The University of Queensland</institution_name>\r\n
+        \               <institution_department>School of Social Science</institution_department>\r\n
+        \             </institution>\r\n              <degree>PhD Thesis</degree>\r\n
+        \             <doi_data>\r\n                <doi>10.14264/uql.2020.791</doi>\r\n
+        \               <resource>http://espace.library.uq.edu.au/view/UQ:23a1e74</resource>\r\n
+        \             </doi_data>\r\n            </dissertation>\r\n          </crossref>\r\n
+        \       </doi_record>\r\n      </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:20 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.14264
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.14264\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dc02e861cb32-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:20 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=RIyMZGe7MSu5q8dMEaSBSCIg7%2F%2F3SSKuNGuD5PW3u1An7nH%2FmXk6iU3fdqkgv3VEQ7YPbPgLoIhY4HWjxBFzB7TWnCYAVii6I5IrJDcHWre1cbteFcFrWJkLa9fZuUynxu5ursY%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

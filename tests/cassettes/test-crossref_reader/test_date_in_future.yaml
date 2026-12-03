@@ -1,0 +1,370 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1016
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1016\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644daa09e52f80f-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:07:23 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=b6S1tYc%2BDhHAUZi%2FGXSQiySLAkC9gfPi4uDVhWvWD32atH6FBayTHSWMoI5wvsgDvnZfU3FQaPrU6gK1lC%2F8bTlcUqWm4I55G4Dhs7H5MS%2BoQi5z%2BAzgq8XNJmvq0UCTMoE52Vs%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1016/j.ejphar.2015.03.018
+  response:
+    body:
+      string: '{"status":"ok","message-type":"work","message-version":"1.0.0","message":{"indexed":{"date-parts":[[2026,2,26]],"date-time":"2026-02-26T15:47:22Z","timestamp":1772120842384,"version":"3.50.1"},"reference-count":98,"publisher":"Elsevier
+        BV","license":[{"start":{"date-parts":[[2015,7,1]],"date-time":"2015-07-01T00:00:00Z","timestamp":1435708800000},"content-version":"tdm","delay-in-days":0,"URL":"https:\/\/www.elsevier.com\/tdm\/userlicense\/1.0\/"}],"funder":[{"DOI":"10.13039\/100000002","name":"NIH","doi-asserted-by":"publisher","award":["R01
+        NS089482"],"award-info":[{"award-number":["R01 NS089482"]}],"id":[{"id":"10.13039\/100000002","id-type":"DOI","asserted-by":"publisher"}]},{"DOI":"10.13039\/100000002","name":"NIH","doi-asserted-by":"publisher","award":["R01
+        NS077869"],"award-info":[{"award-number":["R01 NS077869"]}],"id":[{"id":"10.13039\/100000002","id-type":"DOI","asserted-by":"publisher"}]},{"DOI":"10.13039\/100000002","name":"NIH","doi-asserted-by":"publisher","award":["P01
+        MH070306"],"award-info":[{"award-number":["P01 MH070306"]}],"id":[{"id":"10.13039\/100000002","id-type":"DOI","asserted-by":"publisher"}]},{"DOI":"10.13039\/100000002","name":"NIH","doi-asserted-by":"publisher","award":["P40
+        OD013117"],"award-info":[{"award-number":["P40 OD013117"]}],"id":[{"id":"10.13039\/100000002","id-type":"DOI","asserted-by":"publisher"}]},{"DOI":"10.13039\/100000002","name":"NIH","doi-asserted-by":"publisher","award":["T32
+        OD011089"],"award-info":[{"award-number":["T32 OD011089"]}],"id":[{"id":"10.13039\/100000002","id-type":"DOI","asserted-by":"publisher"}]}],"content-domain":{"domain":["elsevier.com","sciencedirect.com"],"crossmark-restriction":true},"short-container-title":["European
+        Journal of Pharmacology"],"published-print":{"date-parts":[[2015,7]]},"DOI":"10.1016\/j.ejphar.2015.03.018","type":"journal-article","created":{"date-parts":[[2015,4,6]],"date-time":"2015-04-06T03:31:19Z","timestamp":1428291079000},"page":"303-312","update-policy":"https:\/\/doi.org\/10.1016\/elsevier_cm_policy","source":"Crossref","is-referenced-by-count":27,"special_numbering":"C","title":["Paving
+        the path to HIV neurotherapy: Predicting SIV CNS disease"],"prefix":"10.1016","volume":"759","author":[{"given":"Sarah
+        E.","family":"Beck","sequence":"first","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Suzanne
+        E.","family":"Queen","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Kenneth
+        W.","family":"Witwer","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Kelly
+        A.","family":"Metcalf Pate","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Lisa
+        M.","family":"Mangus","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Lucio","family":"Gama","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Robert
+        J.","family":"Adams","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Janice
+        E.","family":"Clements","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"M.","family":"Christine
+        Zink","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]},{"given":"Joseph
+        L.","family":"Mankowski","sequence":"additional","affiliation":[],"role":[{"role":"author","vocabulary":"crossref"}]}],"member":"78","reference":[{"key":"10.1016\/j.ejphar.2015.03.018_bib1","doi-asserted-by":"crossref","first-page":"6062","DOI":"10.4049\/jimmunol.160.12.6062","article-title":"Characterization
+        of the peptide binding motif of a rhesus MHC class I molecule (Mamu-A*01)
+        that binds an immunodominant CTL epitope from simianimmunodeficiency virus.","volume":"160","author":"Allen","year":"1998","journal-title":"J.
+        Immunol"},{"key":"10.1016\/j.ejphar.2015.03.018_bib2","doi-asserted-by":"crossref","first-page":"1789","DOI":"10.1212\/01.WNL.0000287431.88658.8b","article-title":"Updated
+        research nosology for HIV-associated neurocognitive disorders","volume":"69","author":"Antinori","year":"2007","journal-title":"Neurology"},{"key":"10.1016\/j.ejphar.2015.03.018_bib3","doi-asserted-by":"crossref","first-page":"3140","DOI":"10.1182\/blood-2010-09-308684","article-title":"Identification
+        of microRNAs in the cerebrospinal fluid as marker for primary diffuse large
+        B-cell lymphoma of the central nervous system","volume":"117","author":"Baraniskin","year":"2011","journal-title":"Blood"},{"key":"10.1016\/j.ejphar.2015.03.018_bib100","doi-asserted-by":"crossref","first-page":"148","DOI":"10.1007\/s13365-015-0313-7","article-title":"Macaque
+        species susceptibility to simian immunodeficiency virus: increased incidence
+        of SIV central nervous system disease in pigtailed macaques versus rhesus
+        macaques","volume":"21","author":"Beck","year":"2015","journal-title":"J.
+        Neurovirol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib4","doi-asserted-by":"crossref","first-page":"85","DOI":"10.1016\/j.jneuroim.2006.04.017","article-title":"Longitudinal
+        analysis of activation markers on monocyte subsets during the development
+        of simian immunodeficiency virus encephalitis","volume":"177","author":"Bissel","year":"2006","journal-title":"J.
+        Neuroimmunol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib5","first-page":"130","article-title":"YKL-40,
+        a marker of simian immunodeficiency virus encephalitis, modulates the biological
+        activity of basic fibroblast growth factor","volume":"173","author":"Bonneh-Barkay","year":"2008"},{"key":"10.1016\/j.ejphar.2015.03.018_bib6","doi-asserted-by":"crossref","first-page":"963","DOI":"10.1086\/514001","article-title":"Levels
+        of human immunodeficiency virus type 1 RNA in cerebrospinal fluid correlate
+        with AIDS dementia stage","volume":"175","author":"Brew","year":"1997","journal-title":"J.
+        Infect. Dis."},{"key":"10.1016\/j.ejphar.2015.03.018_bib7","doi-asserted-by":"crossref","first-page":"361","DOI":"10.1002\/ana.410310403","article-title":"Human
+        immunodeficiency virus infection in microglia: correlation between cells infected
+        in the brain and cells cultured from infectious brain tissue","volume":"31","author":"Brinkmann","year":"1992","journal-title":"Ann.
+        Neurol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib8","doi-asserted-by":"crossref","first-page":"154","DOI":"10.1093\/infdis\/jir214","article-title":"Soluble
+        CD163 made by monocyte\/macrophages is a novel marker of HIV activity in early
+        and chronic infection prior to and after anti-retroviral therapy","volume":"204","author":"Burdo","year":"2011","journal-title":"J.
+        Infect. Dis."},{"key":"10.1016\/j.ejphar.2015.03.018_bib9","doi-asserted-by":"crossref","first-page":"1387","DOI":"10.1097\/QAD.0b013e32836010bd","article-title":"Elevated
+        sCD163 in plasma but not cerebrospinal fluid is a marker of neurocognitive
+        impairment in HIV infection","volume":"27","author":"Burdo","year":"2013","journal-title":"AIDS"},{"key":"10.1016\/j.ejphar.2015.03.018_bib10","doi-asserted-by":"crossref","first-page":"712","DOI":"10.1261\/rna.036863.112","article-title":"Identification
+        of extracellular miRNA in human cerebrospinal fluid by next-generation sequencing","volume":"19","author":"Burgos","year":"2013","journal-title":"RNA"},{"key":"10.1016\/j.ejphar.2015.03.018_bib11","first-page":"1273","article-title":"Early
+        viral replication in the brain of SIV-infected rhesus monkeys","volume":"139","author":"Chakrabarti","year":"1991","journal-title":"Am.
+        J. Pathol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib12","doi-asserted-by":"crossref","first-page":"286","DOI":"10.4103\/0019-5359.107389","article-title":"Usefulness
+        of hemoglobin and albumin as prognostic markers for highly active antiretroviral
+        therapy for HIV-1 infection","volume":"65","author":"Chauhan","year":"2011","journal-title":"Indian
+        J. Med. Sci."},{"key":"10.1016\/j.ejphar.2015.03.018_bib13","doi-asserted-by":"crossref","first-page":"27","DOI":"10.3233\/JAD-2008-14103","article-title":"Identification
+        of miRNA changes in Alzheimer\u2019s disease brain and CSF yields putative
+        biomarkers and insights into disease pathways","volume":"14","author":"Cogswell","year":"2008","journal-title":"J
+        Alzheimers Dis"},{"key":"10.1016\/j.ejphar.2015.03.018_bib14","doi-asserted-by":"crossref","first-page":"959","DOI":"10.1126\/science.287.5455.959","article-title":"AIDS
+        research. Vaccine studies stymied by shortage of animals","volume":"287","author":"Cohen","year":"2000","journal-title":"Science"},{"key":"10.1016\/j.ejphar.2015.03.018_bib15","doi-asserted-by":"crossref","first-page":"426","DOI":"10.1097\/01.qai.0000165799.59322.f5","article-title":"Undetectable
+        cerebrospinal fluid HIV RNA and beta-2 microglobulin do not indicate inactive
+        AIDS dementia complex in highly active antiretroviral therapy-treated patients","volume":"39","author":"Cysique","year":"2005","journal-title":"J.
+        Acquir. Immune. Defic. Syndr."},{"key":"10.1016\/j.ejphar.2015.03.018_bib16","doi-asserted-by":"crossref","first-page":"679","DOI":"10.1002\/ana.410420503","article-title":"Cerebrospinal
+        fluid human immunodeficiency virus type 1 RNA levels are elevated in neurocognitively
+        impaired individuals with acquired immunodeficiency syndrome. HIV Neurobehavioral
+        Research Center Group","volume":"42","author":"Ellis","year":"1997","journal-title":"Ann.
+        Neurol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib17","doi-asserted-by":"crossref","first-page":"2352","DOI":"10.1089\/ars.2012.4834","article-title":"CD163
+        and inflammation: biological, diagnostic, and therapeutic aspects","volume":"18","author":"Etzerodt","year":"2013","journal-title":"Antioxid.
+        Redox Signal."},{"key":"10.1016\/j.ejphar.2015.03.018_bib18","doi-asserted-by":"crossref","first-page":"352","DOI":"10.1111\/j.1600-0404.1987.tb05458.x","article-title":"CSF
+        neopterin as marker of disease activity in multiple sclerosis","volume":"75","author":"Fredrikson","year":"1987","journal-title":"Acta
+        Neurol. Scand."},{"key":"10.1016\/j.ejphar.2015.03.018_bib19","doi-asserted-by":"crossref","first-page":"285","DOI":"10.1097\/00002030-198905000-00006","article-title":"Neopterin
+        concentrations in cerebrospinal fluid and serum of individuals infected with
+        HIV-1","volume":"3","author":"Fuchs","year":"1989","journal-title":"AIDS"},{"key":"10.1016\/j.ejphar.2015.03.018_bib20","doi-asserted-by":"crossref","first-page":"289","DOI":"10.1002\/ana.410200304","article-title":"Immunohistochemical
+        identification of HTLV-III antigen in brains of patients with AIDS","volume":"20","author":"Gabuzda","year":"1986","journal-title":"Ann.
+        Neurol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib21","doi-asserted-by":"crossref","first-page":"6","DOI":"10.1186\/1742-6405-2-6","article-title":"Cerebrospinal
+        fluid signs of neuronal damage after antiretroviral treatment interruption
+        in HIV-1 infection","volume":"2","author":"Gisslen","year":"2005","journal-title":"AIDS
+        Res. Ther."},{"key":"10.1016\/j.ejphar.2015.03.018_bib22","doi-asserted-by":"crossref","first-page":"119","DOI":"10.1111\/j.1600-0684.1993.tb00649.x","article-title":"Cytotoxic
+        T lymphocyte epitopes shared between HIV-1, HIV-2, and SIV","volume":"22","author":"Gotch","year":"1993","journal-title":"J.
+        Med. Primatol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib23","doi-asserted-by":"crossref","first-page":"15","DOI":"10.1186\/1742-6405-7-15","article-title":"Cerebrospinal
+        fluid neopterin: an informative biomarker of central nervous system immune
+        activation in HIV-1 infection","volume":"7","author":"Hagberg","year":"2010","journal-title":"AIDS
+        Res. Ther."},{"key":"10.1016\/j.ejphar.2015.03.018_bib24","doi-asserted-by":"crossref","first-page":"2087","DOI":"10.1212\/WNL.0b013e318200d727","article-title":"HIV-associated
+        neurocognitive disorders persist in the era of potent antiretroviral therapy:
+        CHARTER study","volume":"75","author":"Heaton","year":"2010","journal-title":"Neurology"},{"key":"10.1016\/j.ejphar.2015.03.018_bib25","first-page":"55","article-title":"Biomarkers
+        predicting progression of human immunodeficiency virus-related disease","volume":"2","author":"Kanekar","year":"2010","journal-title":"J.
+        Clin. Med. Res."},{"key":"10.1016\/j.ejphar.2015.03.018_bib26","doi-asserted-by":"crossref","first-page":"1183","DOI":"10.1089\/aid.2006.0292","article-title":"Current
+        hemoglobin levels are more predictive of disease progression than hemoglobin
+        measured at baseline in patients receiving antiretroviral treatment for HIV
+        type 1 infection","volume":"23","author":"Kowalska","year":"2007","journal-title":"AIDS
+        Res. Hum. Retroviruses"},{"key":"10.1016\/j.ejphar.2015.03.018_bib27","doi-asserted-by":"crossref","first-page":"819","DOI":"10.1126\/science.3646751","article-title":"Dual
+        infection of the central nervous system by AIDS viruses with distinct cellular
+        tropisms","volume":"236","author":"Koyanagi","year":"1987","journal-title":"Science"},{"key":"10.1016\/j.ejphar.2015.03.018_bib28","first-page":"1023","article-title":"Immunologic
+        and pathologic manifestations of the infection of rhesus monkeys with simian
+        immunodeficiency virus of macaques","volume":"3","author":"Letvin","year":"1990","journal-title":"J.
+        Acquir. Immune. Defic. Syndr."},{"key":"10.1016\/j.ejphar.2015.03.018_bib29","doi-asserted-by":"crossref","first-page":"669","DOI":"10.1002\/ajmg.b.32071","article-title":"Genome-wide
+        association study of neurocognitive impairment and dementia in HIV-infected
+        adults","volume":"159B","author":"Levine","year":"2012","journal-title":"Am.
+        J. Med. Genet. Part B: Neuropsychiatr. Genet."},{"key":"10.1016\/j.ejphar.2015.03.018_bib30","doi-asserted-by":"crossref","first-page":"40","DOI":"10.1186\/1756-6606-6-40","article-title":"Tristetraprolin
+        expression and microRNA-mediated regulation during simian immunodeficiency
+        virus infection of the central nervous system","volume":"6","author":"Liu","year":"2013","journal-title":"Mol.
+        Brain"},{"issue":"2","key":"10.1016\/j.ejphar.2015.03.018_bib31","doi-asserted-by":"crossref","first-page":"S199","DOI":"10.1086\/344938","article-title":"Searching
+        for clues: tracking the pathogenesis of human immunodeficiency virus central
+        nervous system disease by use of an accelerated, consistent simian immunodeficiency
+        virus macaque model","volume":"186","author":"Mankowski","year":"2002","journal-title":"J.
+        Infect. Dis."},{"key":"10.1016\/j.ejphar.2015.03.018_bib32","doi-asserted-by":"crossref","first-page":"6055","DOI":"10.1128\/JVI.71.8.6055-6060.1997","article-title":"Pathogenesis
+        of simian immunodeficiency virus encephalitis: viral determinants of neurovirulence","volume":"71","author":"Mankowski","year":"1997","journal-title":"J.
+        Virol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib33","doi-asserted-by":"crossref","first-page":"66","DOI":"10.1016\/j.jneuroim.2004.08.031","article-title":"Cerebrospinal
+        fluid markers that predict SIV CNS disease","volume":"157","author":"Mankowski","year":"2004","journal-title":"J.
+        Neuroimmunol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib34","doi-asserted-by":"crossref","first-page":"e3603","DOI":"10.1371\/journal.pone.0003603","article-title":"Natural
+        host genetic resistance to lentiviral CNS disease: a neuroprotective MHC class
+        I allele in SIV-infected macaques","volume":"3","author":"Mankowski","year":"2008","journal-title":"PLoS
+        One"},{"key":"10.1016\/j.ejphar.2015.03.018_bib35","doi-asserted-by":"crossref","first-page":"85","DOI":"10.1093\/jnen\/61.1.85","article-title":"Accumulation
+        of beta-amyloid precursor protein in axons correlates with CNS expression
+        of SIV gp41","volume":"61","author":"Mankowski","year":"2002","journal-title":"J.
+        Neuropathol. Exp. Neurol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib36","doi-asserted-by":"crossref","first-page":"1187","DOI":"10.1097\/QAD.0b013e32832c4af0","article-title":"Early
+        antiretroviral treatment prevents the development of central nervous system
+        abnormalities in simian immunodeficiency virus-infected rhesus monkeys","volume":"23","author":"Marcondes","year":"2009","journal-title":"AIDS"},{"key":"10.1016\/j.ejphar.2015.03.018_bib37","doi-asserted-by":"crossref","first-page":"83","DOI":"10.3389\/fgene.2013.00083","article-title":"Comparison
+        of methods for miRNA extraction from plasma and quantitative recovery of RNA
+        from cerebrospinal fluid","volume":"4","author":"McAlexander","year":"2013","journal-title":"Front.
+        Genet."},{"key":"10.1016\/j.ejphar.2015.03.018_bib38","doi-asserted-by":"crossref","first-page":"205","DOI":"10.1080\/13550280390194109","article-title":"Human
+        immunodeficiency virus-associated dementia: an evolving disease","volume":"9","author":"McArthur","year":"2003","journal-title":"J.
+        Neurovirol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib39","doi-asserted-by":"crossref","first-page":"689","DOI":"10.1002\/ana.410420504","article-title":"Relationship
+        between human immunodeficiency virus-associated dementia and viral load in
+        cerebrospinal fluid and brain","volume":"42","author":"McArthur","year":"1997","journal-title":"Ann.
+        Neurol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib40","doi-asserted-by":"crossref","first-page":"1687","DOI":"10.1001\/archneur.61.11.1687","article-title":"Attenuated
+        central nervous system infection in advanced HIV\/AIDS with combination antiretroviral
+        therapy","volume":"61","author":"McArthur","year":"2004","journal-title":"Arch.
+        Neurol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib41","doi-asserted-by":"crossref","first-page":"1536","DOI":"10.1212\/01.wnl.0000277635.05973.55","article-title":"Antiretroviral
+        treatment reduces increased CSF neurofilament protein (NFL) in HIV-1 infection","volume":"69","author":"Mellgren","year":"2007","journal-title":"Neurology"},{"key":"10.1016\/j.ejphar.2015.03.018_bib42","doi-asserted-by":"crossref","first-page":"809","DOI":"10.1038\/nmeth.3014","article-title":"Evaluation
+        of quantitative miRNA expression platforms in the microRNA quality control
+        (miRQC) study","volume":"11","author":"Mestdagh","year":"2014","journal-title":"Nat.
+        Methods"},{"key":"10.1016\/j.ejphar.2015.03.018_bib200","doi-asserted-by":"crossref","first-page":"510","DOI":"10.1097\/QAI.0000000000000048","article-title":"TGFbeta-mediated
+        downregulation of thrombopoietin is associated with platelet decline in asymptomatic
+        SIV infection","volume":"65","author":"Metcalf Pate","year":"2014","journal-title":"J.
+        Acquir. Immune Defic. Syndr."},{"key":"10.1016\/j.ejphar.2015.03.018_bib300","doi-asserted-by":"crossref","first-page":"874","DOI":"10.1093\/infdis\/jit278","article-title":"Platelet
+        activation and platelet-monocyte aggregate formation contribute to decreased
+        platelet count during acute simian immunodeficiency virus infection in pig-tailed
+        macaques","volume":"208","author":"Metcalf Pate","year":"2013","journal-title":"J.
+        Infect. Dis."},{"key":"10.1016\/j.ejphar.2015.03.018_bib43","doi-asserted-by":"crossref","unstructured":"Meulendyke,
+        K.A., Queen, S.E., Engle, E.L., Shirk, E.N., Liu, J., Steiner, J.P., Nath,
+        A., Tarwater, P.M., Graham, D.R., Mankowski, J.L., Zink, M.C., 2014. Combination
+        fluconazole\/paroxetine treatment is neuroprotective despite ongoing neuroinflammation
+        and viral replication in an SIV model of HIV neurological disease. J. Neurovirol.","DOI":"10.1007\/s13365-014-0283-1"},{"key":"10.1016\/j.ejphar.2015.03.018_bib44","doi-asserted-by":"crossref","first-page":"320","DOI":"10.4049\/jimmunol.147.1.320","article-title":"Definition
+        of an epitope and MHC class I molecule recognized by gag-specific cytotoxic
+        T lymphocytes in SIVmac-infected rhesus monkeys","volume":"147","author":"Miller","year":"1991","journal-title":"J.
+        Immunol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib45","doi-asserted-by":"crossref","first-page":"943","DOI":"10.1097\/00002030-199905280-00010","article-title":"Anaemia
+        is an independent predictive marker for clinical prognosis in HIV-infected
+        patients from across Europe. EuroSIDA study group","volume":"13","author":"Mocroft","year":"1999","journal-title":"AIDS"},{"key":"10.1016\/j.ejphar.2015.03.018_bib46","doi-asserted-by":"crossref","first-page":"4","DOI":"10.1097\/QCO.0b013e32834ef586","article-title":"Neurocognitive
+        dysfunction in the highly active antiretroviral therapy era","volume":"25","author":"Mothobi","year":"2012","journal-title":"Curr.
+        Opin. Infect. Dis."},{"key":"10.1016\/j.ejphar.2015.03.018_bib47","doi-asserted-by":"crossref","first-page":"3438","DOI":"10.4049\/jimmunol.169.6.3438","article-title":"MHC
+        class I alleles influence set-point viral load and survival time in simian
+        immunodeficiency virus-infected rhesus monkeys","volume":"169","author":"Muhl","year":"2002","journal-title":"J.
+        Immunol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib48","doi-asserted-by":"crossref","first-page":"175","DOI":"10.2174\/1389200024605082","article-title":"Neopterin
+        as a marker for immune system activation","volume":"3","author":"Murr","year":"2002","journal-title":"Curr.
+        Drug Metab."},{"key":"10.1016\/j.ejphar.2015.03.018_bib49","doi-asserted-by":"crossref","first-page":"1246","DOI":"10.1126\/science.1546323","article-title":"Cognitive
+        and motor impairments associated with SIV infection in rhesus monkeys","volume":"255","author":"Murray","year":"1992","journal-title":"Science"},{"key":"10.1016\/j.ejphar.2015.03.018_bib50","doi-asserted-by":"crossref","first-page":"1139","DOI":"10.1016\/S1474-4422(14)70137-1","article-title":"Controversies
+        in HIV-associated neurocognitive disorders","volume":"13","author":"Nightingale","year":"2014","journal-title":"Lancet
+        Neurol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib51","doi-asserted-by":"crossref","first-page":"149","DOI":"10.1016\/j.jns.2009.06.043","article-title":"Risk
+        factors for HIV-associated neurocognitive disorders (HAND) in sub-Saharan
+        Africa: the case of Yaounde-Cameroon","volume":"285","author":"Njamnshi","year":"2009","journal-title":"J.
+        Neurol. Sci."},{"key":"10.1016\/j.ejphar.2015.03.018_bib52","doi-asserted-by":"crossref","first-page":"9029","DOI":"10.1128\/JVI.77.16.9029-9040.2003","article-title":"Major
+        histocompatibility complex class I alleles associated with slow simian immunodeficiency
+        virus disease progression bind epitopes recognized by dominant acute-phase
+        cytotoxic-T-lymphocyte responses","volume":"77","author":"O\u2019Connor","year":"2003","journal-title":"J.
+        Virol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib53","doi-asserted-by":"crossref","first-page":"1070","DOI":"10.1002\/jcp.24254","article-title":"Cerebrospinal
+        fluid miRNA profile in HIV-encephalitis","volume":"228","author":"Pacifici","year":"2013","journal-title":"J.
+        Cell. Physiol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib54","doi-asserted-by":"crossref","first-page":"292","DOI":"10.1128\/JVI.76.1.292-302.2002","article-title":"ALVAC-SIV-gag-pol-env-based
+        vaccination and macaque major histocompatibility complex class I (A*LVAC-SIV-gag-pol-env-based
+        vaccination and macaque major histocompatibi","volume":"76","author":"Pal","year":"2002","journal-title":"J.
+        Virol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib55","doi-asserted-by":"crossref","first-page":"1357","DOI":"10.1182\/blood-2012-03-414706","article-title":"Coagulation
+        biomarkers predict disease progression in SIV-infected nonhuman primates","volume":"120","author":"Pandrea","year":"2012","journal-title":"Blood"},{"key":"10.1016\/j.ejphar.2015.03.018_bib56","doi-asserted-by":"crossref","first-page":"75","DOI":"10.1016\/j.jneuroim.2013.11.004","article-title":"CSF
+        neurofilament light chain is elevated in OMS (decreasing with immunotherapy)
+        and other pediatric neuroinflammatory disorders","volume":"266","author":"Pranzatelli","year":"2014","journal-title":"J.
+        Neuroimmunol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib57","doi-asserted-by":"crossref","first-page":"358","DOI":"10.1038\/nrg3198","article-title":"MicroRNA
+        profiling: approaches and considerations","volume":"13","author":"Pritchard","year":"2012","journal-title":"Nat.
+        Rev. Genet."},{"key":"10.1016\/j.ejphar.2015.03.018_bib58","doi-asserted-by":"crossref","first-page":"692","DOI":"10.1016\/S0140-6736(96)10178-1","article-title":"Unique
+        monocyte subset in patients with AIDS dementia","volume":"349","author":"Pulliam","year":"1997","journal-title":"Lancet"},{"key":"10.1016\/j.ejphar.2015.03.018_bib59","doi-asserted-by":"crossref","first-page":"9167","DOI":"10.1128\/JVI.00366-11","article-title":"Replication-competent
+        simian immunodeficiency virus (SIV) Gag escape mutations archived in latent
+        reservoirs during antiretroviral treatment of SIV-infected macaques","volume":"85","author":"Queen","year":"2011","journal-title":"J.
+        Virol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib150","doi-asserted-by":"crossref","first-page":"487","DOI":"10.1007\/s13365-011-0053-2","article-title":"Platelet
+        decline as a predictor of brain injury in HIV infection","volume":"17","author":"Ragin","year":"2011","journal-title":"J.
+        neurovirol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib60","doi-asserted-by":"crossref","first-page":"373","DOI":"10.1083\/jcb.201211138","article-title":"Extracellular
+        vesicles: exosomes, microvesicles, and friends","volume":"200","author":"Raposo","year":"2013","journal-title":"J.
+        Cell Biol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib61","doi-asserted-by":"crossref","first-page":"300","DOI":"10.1111\/j.1600-0684.2011.00475.x","article-title":"CD8+
+        lymphocyte depletion without SIV infection does not produce metabolic changes
+        or pathological abnormalities in the rhesus macaque brain","volume":"40","author":"Ratai","year":"2011","journal-title":"J.
+        Med. Primatol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib62","doi-asserted-by":"crossref","first-page":"5915","DOI":"10.1038\/srep05915","article-title":"MicroRNAs
+        differentially present in the plasma of HIV elite controllers reduce HIV infection
+        in vitro","volume":"4","author":"Reynoso","year":"2014","journal-title":"Sci.
+        Rep."},{"key":"10.1016\/j.ejphar.2015.03.018_bib63","doi-asserted-by":"crossref","first-page":"2292","DOI":"10.1096\/fj.09-143503","article-title":"CCL8\/MCP-2
+        is a target for mir-146a in HIV-1-infected human microglial cells","volume":"24","author":"Rom","year":"2010","journal-title":"FASEB
+        J."},{"key":"10.1016\/j.ejphar.2015.03.018_bib64","doi-asserted-by":"crossref","first-page":"E168","DOI":"10.1542\/peds.111.2.e168","article-title":"Low
+        blood CD8+ T-lymphocytes and high circulating monocytes are predictors of
+        HIV-1-associated progressive encephalopathy in children","volume":"111","author":"Sanchez-Ramon","year":"2003","journal-title":"Pediatrics"},{"key":"10.1016\/j.ejphar.2015.03.018_bib65","doi-asserted-by":"crossref","first-page":"515","DOI":"10.2174\/1566524013363555","article-title":"Making
+        the animal model for AIDS research more precise: the impact of major histocompatibility
+        complex (MHC) genes on pathogenesis and disease progression in SIV-infected
+        monkeys","volume":"1","author":"Sauermann","year":"2001","journal-title":"Curr.
+        Mol. Med."},{"key":"10.1016\/j.ejphar.2015.03.018_bib66","doi-asserted-by":"crossref","first-page":"857","DOI":"10.1126\/science.283.5403.857","article-title":"Control
+        of viremia in simian immunodeficiency virus infection by CD8+ lymphocytes","volume":"283","author":"Schmitz","year":"1999","journal-title":"Science"},{"key":"10.1016\/j.ejphar.2015.03.018_bib67","doi-asserted-by":"crossref","first-page":"2084","DOI":"10.1212\/01.WNL.0000145763.68284.15","article-title":"Evaluation
+        of HIV RNA and markers of immune activation as predictors of HIV-associated
+        dementia","volume":"63","author":"Sevigny","year":"2004","journal-title":"Neurology"},{"key":"10.1016\/j.ejphar.2015.03.018_bib68","doi-asserted-by":"crossref","unstructured":"Sharer,
+        L.R., Baskin, G.B., Cho, E.S., Murphey-Corb, M., Blumberg, B.M., Epstein,
+        L.G., 1988. Comparison of simian immunodeficiency virus and human immunodeficiency
+        virus encephalitides in the immature host. Ann. Neurol. 23 Suppl, S108-112.","DOI":"10.1002\/ana.410230727"},{"key":"10.1016\/j.ejphar.2015.03.018_bib69","doi-asserted-by":"crossref","first-page":"95","DOI":"10.1186\/1742-4690-10-95","article-title":"SIV
+        replication is directly downregulated by four antiviral miRNAs","volume":"10","author":"Sisk","year":"2013","journal-title":"Retrovirology"},{"key":"10.1016\/j.ejphar.2015.03.018_bib70","doi-asserted-by":"crossref","first-page":"684","DOI":"10.1128\/JVI.79.2.684-695.2005","article-title":"Analysis
+        of pigtail macaque major histocompatibility complex class I molecules presenting
+        immunodominant simian immunodeficiency virus epitopes","volume":"79","author":"Smith","year":"2005","journal-title":"J.
+        Virol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib71","doi-asserted-by":"crossref","first-page":"282","DOI":"10.1111\/j.1600-0684.2005.00126.x","article-title":"The
+        pigtail macaque MHC class I allele Mane-A*he pigtail macaque MHC class I allel
+        epitope: identification, tetramer development and implications of immune escape
+        and reversion","volume":"34","author":"Smith","year":"2005","journal-title":"J.
+        Med. Primatol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib72","doi-asserted-by":"crossref","first-page":"6","DOI":"10.1186\/1756-8722-6-6","article-title":"Diverse
+        functions of miR-125 family in different cell contexts","volume":"6","author":"Sun","year":"2013","journal-title":"J.
+        Hematol. Oncol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib73","doi-asserted-by":"crossref","first-page":"1178","DOI":"10.1016\/j.jmb.2013.12.017","article-title":"MicroRNAs
+        and HIV-1 infection: antiviral activities and beyond","volume":"426","author":"Swaminathan","year":"2014","journal-title":"J.
+        Mol. Biol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib74","doi-asserted-by":"crossref","first-page":"663","DOI":"10.1590\/S0037-86822012000600002","article-title":"Immunovirological
+        parameters and cytokines in HIV infection","volume":"45","author":"Tasca","year":"2012","journal-title":"Rev.
+        Soc. Bras. Med. Trop."},{"key":"10.1016\/j.ejphar.2015.03.018_bib75","doi-asserted-by":"crossref","first-page":"442","DOI":"10.1080\/13550280390218715","article-title":"Decreased
+        neurotropism of nef long terminal repeat (nef\/LTR)-deleted simian immunodeficiency
+        virus","volume":"9","author":"Thompson","year":"2003","journal-title":"J.
+        Neurovirol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib76","article-title":"Cerebrospinal
+        fluid neurofilament light chain levels: marker of progression to generalized
+        amyotrophic lateral sclerosis","author":"Tortelli","year":"2014","journal-title":"Eur.
+        J. Neurol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib77","doi-asserted-by":"crossref","first-page":"1561","DOI":"10.1111\/j.1468-1331.2012.03777.x","article-title":"Elevated
+        cerebrospinal fluid neurofilament light levels in patients with amyotrophic
+        lateral sclerosis: a possible marker of disease severity and progression","volume":"19","author":"Tortelli","year":"2012","journal-title":"Eur.
+        J. Neurol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib78","doi-asserted-by":"crossref","first-page":"569","DOI":"10.3233\/JAD-2010-090649","article-title":"CSF
+        neurofilament proteins levels are elevated in sporadic Creutzfeldt\u2013Jakob
+        disease","volume":"21","author":"van Eijk","year":"2010","journal-title":"J.
+        Alzheimer\u2019s Dis.: JAD"},{"key":"10.1016\/j.ejphar.2015.03.018_bib79","doi-asserted-by":"crossref","first-page":"25","DOI":"10.1080\/13550280500516484","article-title":"Platelet
+        decline: an early predictive hematologic marker of simian immunodeficiency
+        virus central nervous system disease","volume":"12","author":"Wachtman","year":"2006","journal-title":"J.
+        Neurovirol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib80","article-title":"Do
+        platform-specific factors explain microRNA profiling disparities?","author":"Watson","year":"2011","journal-title":"Clin.
+        Chem."},{"key":"10.1016\/j.ejphar.2015.03.018_bib81","doi-asserted-by":"crossref","first-page":"452","DOI":"10.1080\/13550280390218751","article-title":"Central
+        nervous system correlates of behavioral deficits following simian immunodeficiency
+        virus infection","volume":"9","author":"Weed","year":"2003","journal-title":"J.
+        Neurovirol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib82","doi-asserted-by":"crossref","first-page":"401","DOI":"10.1189\/jlb.0811394","article-title":"Monocyte
+        maturation, HIV susceptibility, and transmigration across the blood brain
+        barrier are critical in HIV neuropathogenesis","volume":"91","author":"Williams","year":"2012","journal-title":"J.
+        Leukocyte Biol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib83","doi-asserted-by":"crossref","first-page":"363","DOI":"10.1007\/s11481-011-9330-3","article-title":"Monocyte
+        mobilization, activation markers, and unique macrophage populations in the
+        brain: observations from SIV infected monkeys are informative with regard
+        to pathogenic mechanisms of HIV infection in humans","volume":"7","author":"Williams","year":"2012","journal-title":"J.
+        Neuroimmune Pharmacol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib84","doi-asserted-by":"crossref","first-page":"292","DOI":"10.1080\/13550280802074539","article-title":"Nonhuman
+        primate models of NeuroAIDS","volume":"14","author":"Williams","year":"2008","journal-title":"J.
+        Neurovirol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib85","doi-asserted-by":"crossref","first-page":"920","DOI":"10.1086\/650743","article-title":"Does
+        choice of combination antiretroviral therapy (cART) alter changes in cerebral
+        function testing after 48 weeks in treatment-naive, HIV-1-infected individuals
+        commencing cART? A randomized, controlled study","volume":"50","author":"Winston","year":"2010","journal-title":"Clin.
+        Infect. Dis."},{"key":"10.1016\/j.ejphar.2015.03.018_bib86","article-title":"Circulating
+        microRNA biomarker studies: pitfalls and potential solutions","author":"Witwer","year":"2014","journal-title":"Clin.
+        Chem."},{"key":"10.1016\/j.ejphar.2015.03.018_bib87","doi-asserted-by":"crossref","first-page":"e8129","DOI":"10.1371\/journal.pone.0008129","article-title":"Coordinated
+        regulation of SIV replication and immune responses in the CNS","volume":"4","author":"Witwer","year":"2009","journal-title":"PLoS
+        One"},{"key":"10.1016\/j.ejphar.2015.03.018_bib88","first-page":"1104","article-title":"A
+        plasma microRNA signature of acute lentiviral infection: biomarkers of CNS
+        disease","volume":"204","author":"Witwer","year":"2011","journal-title":"AIDS"},{"key":"10.1016\/j.ejphar.2015.03.018_bib89","doi-asserted-by":"crossref","first-page":"5074","DOI":"10.1128\/JVI.80.10.5074-5077.2006","article-title":"The
+        high-frequency major histocompatibility complex class I allele Mamu-B*he high-frequency
+        major histocompatibiliimmunodeficiency virus SIVmac239 replication","volume":"80","author":"Yant","year":"2006","journal-title":"J.
+        Virol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib90","doi-asserted-by":"crossref","first-page":"62","DOI":"10.1186\/1742-2094-10-62","article-title":"Cerebrospinal
+        fluid neopterin decay characteristics after initiation of antiretroviral therapy","volume":"10","author":"Yilmaz","year":"2013","journal-title":"J.
+        Neuroinflammation"},{"key":"10.1016\/j.ejphar.2015.03.018_bib91","first-page":"793","article-title":"Pathogenesis
+        of SIV encephalitis. Selection and replication of neurovirulent SIV.","volume":"151","author":"Zink","year":"1997","journal-title":"Am.
+        J. Pathol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib92","doi-asserted-by":"crossref","first-page":"1015","DOI":"10.1086\/323478","article-title":"Increased
+        macrophage chemoattractant protein-1 in cerebrospinal fluid precedes and predicts
+        simian immunodeficiency virus encephalitis","volume":"184","author":"Zink","year":"2001","journal-title":"J.
+        Infect. Dis."},{"key":"10.1016\/j.ejphar.2015.03.018_bib93","doi-asserted-by":"crossref","first-page":"10480","DOI":"10.1128\/JVI.73.12.10480-10488.1999","article-title":"High
+        viral load in the cerebrospinal fluid and brain correlates with severity of
+        simian immunodeficiency virus encephalitis","volume":"73","author":"Zink","year":"1999","journal-title":"J.
+        Virol."},{"key":"10.1016\/j.ejphar.2015.03.018_bib94","doi-asserted-by":"crossref","first-page":"449","DOI":"10.1111\/hiv.12134","article-title":"Immune
+        activation despite suppressive highly active antiretroviral therapy is associated
+        with higher risk of viral blips in HIV-1-infected individuals","volume":"15","author":"Zoufaly","year":"2014","journal-title":"HIV
+        Med."}],"container-title":["European Journal of Pharmacology"],"original-title":[],"language":"en","link":[{"URL":"https:\/\/api.elsevier.com\/content\/article\/PII:S0014299915002332?httpAccept=text\/xml","content-type":"text\/xml","content-version":"vor","intended-application":"text-mining"},{"URL":"https:\/\/api.elsevier.com\/content\/article\/PII:S0014299915002332?httpAccept=text\/plain","content-type":"text\/plain","content-version":"vor","intended-application":"text-mining"}],"deposited":{"date-parts":[[2023,8,9]],"date-time":"2023-08-09T02:50:30Z","timestamp":1691549430000},"score":1,"resource":{"primary":{"URL":"https:\/\/linkinghub.elsevier.com\/retrieve\/pii\/S0014299915002332"}},"subtitle":[],"short-title":[],"issued":{"date-parts":[[2015,7]]},"references-count":98,"alternative-id":["S0014299915002332"],"URL":"https:\/\/doi.org\/10.1016\/j.ejphar.2015.03.018","relation":{"has-review":[{"id-type":"doi","id":"10.3410\/f.725411277.793529613","asserted-by":"object"}]},"ISSN":["0014-2999"],"issn-type":[{"value":"0014-2999","type":"print"}],"subject":[],"published":{"date-parts":[[2015,7]]},"assertion":[{"value":"Elsevier","name":"publisher","label":"This
+        article is maintained by"},{"value":"Paving the path to HIV neurotherapy:
+        Predicting SIV CNS disease","name":"articletitle","label":"Article Title"},{"value":"European
+        Journal of Pharmacology","name":"journaltitle","label":"Journal Title"},{"value":"https:\/\/doi.org\/10.1016\/j.ejphar.2015.03.018","name":"articlelink","label":"CrossRef
+        DOI link to publisher maintained version"},{"value":"article","name":"content_type","label":"Content
+        Type"},{"value":"Copyright \u00a9 2015 Elsevier B.V. All rights reserved.","name":"copyright","label":"Copyright"}]}}'
+    headers:
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json
+      Date:
+      - Thu, 03 Dec 2026 19:07:23 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+version: 1

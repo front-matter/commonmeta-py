@@ -1,0 +1,821 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.1016/j.ejphar.2015.03.018/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"journal_article\">10.1016/j.ejphar.2015.03.018</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">Elsevier BV</crm-item>\r\n
+        \       <crm-item name=\"prefix-name\" type=\"string\">Elsevier</crm-item>\r\n
+        \       <crm-item name=\"member-id\" type=\"number\">78</crm-item>\r\n        <crm-item
+        name=\"citation-id\" type=\"number\">74625092</crm-item>\r\n        <crm-item
+        name=\"journal-id\" type=\"number\">1135</crm-item>\r\n        <crm-item name=\"deposit-timestamp\"
+        type=\"number\">20160816180004000</crm-item>\r\n        <crm-item name=\"owner-prefix\"
+        type=\"string\">10.1016</crm-item>\r\n        <crm-item name=\"last-update\"
+        type=\"date\">2023-08-09T02:50:30Z</crm-item>\r\n        <crm-item name=\"created\"
+        type=\"date\">2015-04-06T03:31:19Z</crm-item>\r\n        <crm-item name=\"citedby-count\"
+        type=\"number\">27</crm-item>\r\n        <crm-item name=\"relation\" type=\"doi\"
+        claim=\"hasReview\">10.3410/f.725411277.793529613</crm-item>\r\n        <doi_record>\r\n
+        \         <crossref xmlns=\"http://www.crossref.org/xschema/1.1\" xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1
+        http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n            <journal>\r\n
+        \             <journal_metadata language=\"en\">\r\n                <full_title>European
+        Journal of Pharmacology</full_title>\r\n                <abbrev_title>European
+        Journal of Pharmacology</abbrev_title>\r\n                <issn media_type=\"print\">00142999</issn>\r\n
+        \             </journal_metadata>\r\n              <journal_issue>\r\n                <publication_date
+        media_type=\"print\">\r\n                  <month>07</month>\r\n                  <year>2015</year>\r\n
+        \               </publication_date>\r\n                <journal_volume>\r\n
+        \                 <volume>759</volume>\r\n                </journal_volume>\r\n
+        \               <special_numbering>C</special_numbering>\r\n              </journal_issue>\r\n
+        \             <journal_article publication_type=\"full_text\">\r\n                <titles>\r\n
+        \                 <title>Paving the path to HIV neurotherapy: Predicting SIV
+        CNS disease</title>\r\n                </titles>\r\n                <contributors>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"first\">\r\n
+        \                   <given_name>Sarah E.</given_name>\r\n                    <surname>Beck</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                    <given_name>Suzanne E.</given_name>\r\n
+        \                   <surname>Queen</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"additional\">\r\n
+        \                   <given_name>Kenneth W.</given_name>\r\n                    <surname>Witwer</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                    <given_name>Kelly A.</given_name>\r\n
+        \                   <surname>Metcalf Pate</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"additional\">\r\n
+        \                   <given_name>Lisa M.</given_name>\r\n                    <surname>Mangus</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                    <given_name>Lucio</given_name>\r\n
+        \                   <surname>Gama</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"additional\">\r\n
+        \                   <given_name>Robert J.</given_name>\r\n                    <surname>Adams</surname>\r\n
+        \                 </person_name>\r\n                  <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                    <given_name>Janice E.</given_name>\r\n
+        \                   <surname>Clements</surname>\r\n                  </person_name>\r\n
+        \                 <person_name contributor_role=\"author\" sequence=\"additional\">\r\n
+        \                   <given_name>M.</given_name>\r\n                    <surname>Christine
+        Zink</surname>\r\n                  </person_name>\r\n                  <person_name
+        contributor_role=\"author\" sequence=\"additional\">\r\n                    <given_name>Joseph
+        L.</given_name>\r\n                    <surname>Mankowski</surname>\r\n                  </person_name>\r\n
+        \               </contributors>\r\n                <publication_date media_type=\"print\">\r\n
+        \                 <month>07</month>\r\n                  <year>2015</year>\r\n
+        \               </publication_date>\r\n                <pages>\r\n                  <first_page>303</first_page>\r\n
+        \                 <last_page>312</last_page>\r\n                </pages>\r\n
+        \               <publisher_item>\r\n                  <item_number item_number_type=\"sequence-number\">S0014299915002332</item_number>\r\n
+        \                 <identifier id_type=\"pii\">S0014299915002332</identifier>\r\n
+        \               </publisher_item>\r\n                <crossmark>\r\n                  <crossmark_policy>10.1016/elsevier_cm_policy</crossmark_policy>\r\n
+        \                 <crossmark_domains>\r\n                    <crossmark_domain>\r\n
+        \                     <domain>elsevier.com</domain>\r\n                    </crossmark_domain>\r\n
+        \                   <crossmark_domain>\r\n                      <domain>sciencedirect.com</domain>\r\n
+        \                   </crossmark_domain>\r\n                  </crossmark_domains>\r\n
+        \                 <crossmark_domain_exclusive>true</crossmark_domain_exclusive>\r\n
+        \                 <custom_metadata>\r\n                    <assertion label=\"This
+        article is maintained by \" name=\"publisher\">Elsevier</assertion>\r\n                    <assertion
+        label=\"Article Title\" name=\"articletitle\">Paving the path to HIV neurotherapy:
+        Predicting SIV CNS disease</assertion>\r\n                    <assertion label=\"Journal
+        Title\" name=\"journaltitle\">European Journal of Pharmacology</assertion>\r\n
+        \                   <assertion label=\"CrossRef DOI link to publisher maintained
+        version\" name=\"articlelink\">https://doi.org/10.1016/j.ejphar.2015.03.018</assertion>\r\n
+        \                   <assertion label=\"Content Type\" name=\"content_type\">article</assertion>\r\n
+        \                   <assertion label=\"Copyright\" name=\"copyright\">Copyright
+        \xA9 2015 Elsevier B.V. All rights reserved.</assertion>\r\n                    <fr:program
+        xmlns:fr=\"http://www.crossref.org/fundref.xsd\" name=\"fundref\">\r\n                      <fr:assertion
+        name=\"fundgroup\">\r\n                        <fr:assertion name=\"funder_name\">\r\n
+        \                         <fr:assertion name=\"funder_identifier\">https://doi.org/10.13039/100000002</fr:assertion>\r\n
+        \                         NIH\r\n                        </fr:assertion>\r\n
+        \                       <fr:assertion name=\"award_number\">R01 NS089482</fr:assertion>\r\n
+        \                       <fr:assertion name=\"award_number\">R01 NS077869</fr:assertion>\r\n
+        \                       <fr:assertion name=\"award_number\">P01 MH070306</fr:assertion>\r\n
+        \                       <fr:assertion name=\"award_number\">P40 OD013117</fr:assertion>\r\n
+        \                       <fr:assertion name=\"award_number\">T32 OD011089</fr:assertion>\r\n
+        \                     </fr:assertion>\r\n                    </fr:program>\r\n
+        \                   <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                      <ai:license_ref applies_to=\"tdm\">https://www.elsevier.com/tdm/userlicense/1.0/</ai:license_ref>\r\n
+        \                   </ai:program>\r\n                  </custom_metadata>\r\n
+        \               </crossmark>\r\n                <doi_data>\r\n                  <doi>10.1016/j.ejphar.2015.03.018</doi>\r\n
+        \                 <resource>https://linkinghub.elsevier.com/retrieve/pii/S0014299915002332</resource>\r\n
+        \                 <collection property=\"text-mining\" setbyID=\"elsevier_update\">\r\n
+        \                   <item>\r\n                      <resource mime_type=\"text/xml\">https://api.elsevier.com/content/article/PII:S0014299915002332?httpAccept=text/xml</resource>\r\n
+        \                   </item>\r\n                    <item>\r\n                      <resource
+        mime_type=\"text/plain\">https://api.elsevier.com/content/article/PII:S0014299915002332?httpAccept=text/plain</resource>\r\n
+        \                   </item>\r\n                  </collection>\r\n                </doi_data>\r\n
+        \               <citation_list>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib1\">\r\n
+        \                   <journal_title>J. Immunol</journal_title>\r\n                    <author>Allen</author>\r\n
+        \                   <volume>160</volume>\r\n                    <first_page>6062</first_page>\r\n
+        \                   <cYear>1998</cYear>\r\n                    <doi provider=\"crossref\">10.4049/jimmunol.160.12.6062</doi>\r\n
+        \                   <article_title>Characterization of the peptide binding
+        motif of a rhesus MHC class I molecule (Mamu-A*01) that binds an immunodominant
+        CTL epitope from simianimmunodeficiency virus.</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib2\">\r\n
+        \                   <journal_title>Neurology</journal_title>\r\n                    <author>Antinori</author>\r\n
+        \                   <volume>69</volume>\r\n                    <first_page>1789</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi provider=\"crossref\">10.1212/01.WNL.0000287431.88658.8b</doi>\r\n
+        \                   <article_title>Updated research nosology for HIV-associated
+        neurocognitive disorders</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib3\">\r\n
+        \                   <journal_title>Blood</journal_title>\r\n                    <author>Baraniskin</author>\r\n
+        \                   <volume>117</volume>\r\n                    <first_page>3140</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <doi provider=\"crossref\">10.1182/blood-2010-09-308684</doi>\r\n
+        \                   <article_title>Identification of microRNAs in the cerebrospinal
+        fluid as marker for primary diffuse large B-cell lymphoma of the central nervous
+        system</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib100\">\r\n                    <journal_title>J.
+        Neurovirol.</journal_title>\r\n                    <author>Beck</author>\r\n
+        \                   <volume>21</volume>\r\n                    <first_page>148</first_page>\r\n
+        \                   <cYear>2015</cYear>\r\n                    <doi provider=\"crossref\">10.1007/s13365-015-0313-7</doi>\r\n
+        \                   <article_title>Macaque species susceptibility to simian
+        immunodeficiency virus: increased incidence of SIV central nervous system
+        disease in pigtailed macaques versus rhesus macaques</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib4\">\r\n
+        \                   <journal_title>J. Neuroimmunol.</journal_title>\r\n                    <author>Bissel</author>\r\n
+        \                   <volume>177</volume>\r\n                    <first_page>85</first_page>\r\n
+        \                   <cYear>2006</cYear>\r\n                    <doi provider=\"crossref\">10.1016/j.jneuroim.2006.04.017</doi>\r\n
+        \                   <article_title>Longitudinal analysis of activation markers
+        on monocyte subsets during the development of simian immunodeficiency virus
+        encephalitis</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib5\">\r\n                    <author>Bonneh-Barkay</author>\r\n
+        \                   <volume>173</volume>\r\n                    <first_page>130</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <article_title>YKL-40,
+        a marker of simian immunodeficiency virus encephalitis, modulates the biological
+        activity of basic fibroblast growth factor</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib6\">\r\n
+        \                   <journal_title>J. Infect. Dis.</journal_title>\r\n                    <author>Brew</author>\r\n
+        \                   <volume>175</volume>\r\n                    <first_page>963</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <doi provider=\"crossref\">10.1086/514001</doi>\r\n
+        \                   <article_title>Levels of human immunodeficiency virus
+        type 1 RNA in cerebrospinal fluid correlate with AIDS dementia stage</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib7\">\r\n
+        \                   <journal_title>Ann. Neurol.</journal_title>\r\n                    <author>Brinkmann</author>\r\n
+        \                   <volume>31</volume>\r\n                    <first_page>361</first_page>\r\n
+        \                   <cYear>1992</cYear>\r\n                    <doi provider=\"crossref\">10.1002/ana.410310403</doi>\r\n
+        \                   <article_title>Human immunodeficiency virus infection
+        in microglia: correlation between cells infected in the brain and cells cultured
+        from infectious brain tissue</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib8\">\r\n
+        \                   <journal_title>J. Infect. Dis.</journal_title>\r\n                    <author>Burdo</author>\r\n
+        \                   <volume>204</volume>\r\n                    <first_page>154</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <doi provider=\"crossref\">10.1093/infdis/jir214</doi>\r\n
+        \                   <article_title>Soluble CD163 made by monocyte/macrophages
+        is a novel marker of HIV activity in early and chronic infection prior to
+        and after anti-retroviral therapy</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib9\">\r\n
+        \                   <journal_title>AIDS</journal_title>\r\n                    <author>Burdo</author>\r\n
+        \                   <volume>27</volume>\r\n                    <first_page>1387</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi provider=\"crossref\">10.1097/QAD.0b013e32836010bd</doi>\r\n
+        \                   <article_title>Elevated sCD163 in plasma but not cerebrospinal
+        fluid is a marker of neurocognitive impairment in HIV infection</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib10\">\r\n
+        \                   <journal_title>RNA</journal_title>\r\n                    <author>Burgos</author>\r\n
+        \                   <volume>19</volume>\r\n                    <first_page>712</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi provider=\"crossref\">10.1261/rna.036863.112</doi>\r\n
+        \                   <article_title>Identification of extracellular miRNA in
+        human cerebrospinal fluid by next-generation sequencing</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib11\">\r\n
+        \                   <journal_title>Am. J. Pathol.</journal_title>\r\n                    <author>Chakrabarti</author>\r\n
+        \                   <volume>139</volume>\r\n                    <first_page>1273</first_page>\r\n
+        \                   <cYear>1991</cYear>\r\n                    <article_title>Early
+        viral replication in the brain of SIV-infected rhesus monkeys</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib12\">\r\n
+        \                   <journal_title>Indian J. Med. Sci.</journal_title>\r\n
+        \                   <author>Chauhan</author>\r\n                    <volume>65</volume>\r\n
+        \                   <first_page>286</first_page>\r\n                    <cYear>2011</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.4103/0019-5359.107389</doi>\r\n
+        \                   <article_title>Usefulness of hemoglobin and albumin as
+        prognostic markers for highly active antiretroviral therapy for HIV-1 infection</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib13\">\r\n
+        \                   <journal_title>J Alzheimers Dis</journal_title>\r\n                    <author>Cogswell</author>\r\n
+        \                   <volume>14</volume>\r\n                    <first_page>27</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <doi provider=\"crossref\">10.3233/JAD-2008-14103</doi>\r\n
+        \                   <article_title>Identification of miRNA changes in Alzheimer\u2019s
+        disease brain and CSF yields putative biomarkers and insights into disease
+        pathways</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib14\">\r\n                    <journal_title>Science</journal_title>\r\n
+        \                   <author>Cohen</author>\r\n                    <volume>287</volume>\r\n
+        \                   <first_page>959</first_page>\r\n                    <cYear>2000</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1126/science.287.5455.959</doi>\r\n
+        \                   <article_title>AIDS research. Vaccine studies stymied
+        by shortage of animals</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib15\">\r\n
+        \                   <journal_title>J. Acquir. Immune. Defic. Syndr.</journal_title>\r\n
+        \                   <author>Cysique</author>\r\n                    <volume>39</volume>\r\n
+        \                   <first_page>426</first_page>\r\n                    <cYear>2005</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1097/01.qai.0000165799.59322.f5</doi>\r\n
+        \                   <article_title>Undetectable cerebrospinal fluid HIV RNA
+        and beta-2 microglobulin do not indicate inactive AIDS dementia complex in
+        highly active antiretroviral therapy-treated patients</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib16\">\r\n
+        \                   <journal_title>Ann. Neurol.</journal_title>\r\n                    <author>Ellis</author>\r\n
+        \                   <volume>42</volume>\r\n                    <first_page>679</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <doi provider=\"crossref\">10.1002/ana.410420503</doi>\r\n
+        \                   <article_title>Cerebrospinal fluid human immunodeficiency
+        virus type 1 RNA levels are elevated in neurocognitively impaired individuals
+        with acquired immunodeficiency syndrome. HIV Neurobehavioral Research Center
+        Group</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib17\">\r\n                    <journal_title>Antioxid.
+        Redox Signal.</journal_title>\r\n                    <author>Etzerodt</author>\r\n
+        \                   <volume>18</volume>\r\n                    <first_page>2352</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi provider=\"crossref\">10.1089/ars.2012.4834</doi>\r\n
+        \                   <article_title>CD163 and inflammation: biological, diagnostic,
+        and therapeutic aspects</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib18\">\r\n
+        \                   <journal_title>Acta Neurol. Scand.</journal_title>\r\n
+        \                   <author>Fredrikson</author>\r\n                    <volume>75</volume>\r\n
+        \                   <first_page>352</first_page>\r\n                    <cYear>1987</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1111/j.1600-0404.1987.tb05458.x</doi>\r\n
+        \                   <article_title>CSF neopterin as marker of disease activity
+        in multiple sclerosis</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib19\">\r\n
+        \                   <journal_title>AIDS</journal_title>\r\n                    <author>Fuchs</author>\r\n
+        \                   <volume>3</volume>\r\n                    <first_page>285</first_page>\r\n
+        \                   <cYear>1989</cYear>\r\n                    <doi provider=\"crossref\">10.1097/00002030-198905000-00006</doi>\r\n
+        \                   <article_title>Neopterin concentrations in cerebrospinal
+        fluid and serum of individuals infected with HIV-1</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib20\">\r\n
+        \                   <journal_title>Ann. Neurol.</journal_title>\r\n                    <author>Gabuzda</author>\r\n
+        \                   <volume>20</volume>\r\n                    <first_page>289</first_page>\r\n
+        \                   <cYear>1986</cYear>\r\n                    <doi provider=\"crossref\">10.1002/ana.410200304</doi>\r\n
+        \                   <article_title>Immunohistochemical identification of HTLV-III
+        antigen in brains of patients with AIDS</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib21\">\r\n
+        \                   <journal_title>AIDS Res. Ther.</journal_title>\r\n                    <author>Gisslen</author>\r\n
+        \                   <volume>2</volume>\r\n                    <first_page>6</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <doi provider=\"crossref\">10.1186/1742-6405-2-6</doi>\r\n
+        \                   <article_title>Cerebrospinal fluid signs of neuronal damage
+        after antiretroviral treatment interruption in HIV-1 infection</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib22\">\r\n
+        \                   <journal_title>J. Med. Primatol.</journal_title>\r\n                    <author>Gotch</author>\r\n
+        \                   <volume>22</volume>\r\n                    <first_page>119</first_page>\r\n
+        \                   <cYear>1993</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1600-0684.1993.tb00649.x</doi>\r\n
+        \                   <article_title>Cytotoxic T lymphocyte epitopes shared
+        between HIV-1, HIV-2, and SIV</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib23\">\r\n
+        \                   <journal_title>AIDS Res. Ther.</journal_title>\r\n                    <author>Hagberg</author>\r\n
+        \                   <volume>7</volume>\r\n                    <first_page>15</first_page>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <doi provider=\"crossref\">10.1186/1742-6405-7-15</doi>\r\n
+        \                   <article_title>Cerebrospinal fluid neopterin: an informative
+        biomarker of central nervous system immune activation in HIV-1 infection</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib24\">\r\n
+        \                   <journal_title>Neurology</journal_title>\r\n                    <author>Heaton</author>\r\n
+        \                   <volume>75</volume>\r\n                    <first_page>2087</first_page>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <doi provider=\"crossref\">10.1212/WNL.0b013e318200d727</doi>\r\n
+        \                   <article_title>HIV-associated neurocognitive disorders
+        persist in the era of potent antiretroviral therapy: CHARTER study</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib25\">\r\n
+        \                   <journal_title>J. Clin. Med. Res.</journal_title>\r\n
+        \                   <author>Kanekar</author>\r\n                    <volume>2</volume>\r\n
+        \                   <first_page>55</first_page>\r\n                    <cYear>2010</cYear>\r\n
+        \                   <article_title>Biomarkers predicting progression of human
+        immunodeficiency virus-related disease</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib26\">\r\n
+        \                   <journal_title>AIDS Res. Hum. Retroviruses</journal_title>\r\n
+        \                   <author>Kowalska</author>\r\n                    <volume>23</volume>\r\n
+        \                   <first_page>1183</first_page>\r\n                    <cYear>2007</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1089/aid.2006.0292</doi>\r\n
+        \                   <article_title>Current hemoglobin levels are more predictive
+        of disease progression than hemoglobin measured at baseline in patients receiving
+        antiretroviral treatment for HIV type 1 infection</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib27\">\r\n
+        \                   <journal_title>Science</journal_title>\r\n                    <author>Koyanagi</author>\r\n
+        \                   <volume>236</volume>\r\n                    <first_page>819</first_page>\r\n
+        \                   <cYear>1987</cYear>\r\n                    <doi provider=\"crossref\">10.1126/science.3646751</doi>\r\n
+        \                   <article_title>Dual infection of the central nervous system
+        by AIDS viruses with distinct cellular tropisms</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib28\">\r\n
+        \                   <journal_title>J. Acquir. Immune. Defic. Syndr.</journal_title>\r\n
+        \                   <author>Letvin</author>\r\n                    <volume>3</volume>\r\n
+        \                   <first_page>1023</first_page>\r\n                    <cYear>1990</cYear>\r\n
+        \                   <article_title>Immunologic and pathologic manifestations
+        of the infection of rhesus monkeys with simian immunodeficiency virus of macaques</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib29\">\r\n
+        \                   <journal_title>Am. J. Med. Genet. Part B: Neuropsychiatr.
+        Genet.</journal_title>\r\n                    <author>Levine</author>\r\n
+        \                   <volume>159B</volume>\r\n                    <first_page>669</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <doi provider=\"crossref\">10.1002/ajmg.b.32071</doi>\r\n
+        \                   <article_title>Genome-wide association study of neurocognitive
+        impairment and dementia in HIV-infected adults</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib30\">\r\n
+        \                   <journal_title>Mol. Brain</journal_title>\r\n                    <author>Liu</author>\r\n
+        \                   <volume>6</volume>\r\n                    <first_page>40</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi provider=\"crossref\">10.1186/1756-6606-6-40</doi>\r\n
+        \                   <article_title>Tristetraprolin expression and microRNA-mediated
+        regulation during simian immunodeficiency virus infection of the central nervous
+        system</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib31\">\r\n                    <journal_title>J.
+        Infect. Dis.</journal_title>\r\n                    <author>Mankowski</author>\r\n
+        \                   <volume>186</volume>\r\n                    <issue>2</issue>\r\n
+        \                   <first_page>S199</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1086/344938</doi>\r\n                    <article_title>Searching
+        for clues: tracking the pathogenesis of human immunodeficiency virus central
+        nervous system disease by use of an accelerated, consistent simian immunodeficiency
+        virus macaque model</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib32\">\r\n                    <journal_title>J.
+        Virol.</journal_title>\r\n                    <author>Mankowski</author>\r\n
+        \                   <volume>71</volume>\r\n                    <first_page>6055</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <doi provider=\"crossref\">10.1128/JVI.71.8.6055-6060.1997</doi>\r\n
+        \                   <article_title>Pathogenesis of simian immunodeficiency
+        virus encephalitis: viral determinants of neurovirulence</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib33\">\r\n
+        \                   <journal_title>J. Neuroimmunol.</journal_title>\r\n                    <author>Mankowski</author>\r\n
+        \                   <volume>157</volume>\r\n                    <first_page>66</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <doi provider=\"crossref\">10.1016/j.jneuroim.2004.08.031</doi>\r\n
+        \                   <article_title>Cerebrospinal fluid markers that predict
+        SIV CNS disease</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib34\">\r\n                    <journal_title>PLoS
+        One</journal_title>\r\n                    <author>Mankowski</author>\r\n
+        \                   <volume>3</volume>\r\n                    <first_page>e3603</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <doi provider=\"crossref\">10.1371/journal.pone.0003603</doi>\r\n
+        \                   <article_title>Natural host genetic resistance to lentiviral
+        CNS disease: a neuroprotective MHC class I allele in SIV-infected macaques</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib35\">\r\n
+        \                   <journal_title>J. Neuropathol. Exp. Neurol.</journal_title>\r\n
+        \                   <author>Mankowski</author>\r\n                    <volume>61</volume>\r\n
+        \                   <first_page>85</first_page>\r\n                    <cYear>2002</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1093/jnen/61.1.85</doi>\r\n
+        \                   <article_title>Accumulation of beta-amyloid precursor
+        protein in axons correlates with CNS expression of SIV gp41</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib36\">\r\n
+        \                   <journal_title>AIDS</journal_title>\r\n                    <author>Marcondes</author>\r\n
+        \                   <volume>23</volume>\r\n                    <first_page>1187</first_page>\r\n
+        \                   <cYear>2009</cYear>\r\n                    <doi provider=\"crossref\">10.1097/QAD.0b013e32832c4af0</doi>\r\n
+        \                   <article_title>Early antiretroviral treatment prevents
+        the development of central nervous system abnormalities in simian immunodeficiency
+        virus-infected rhesus monkeys</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib37\">\r\n
+        \                   <journal_title>Front. Genet.</journal_title>\r\n                    <author>McAlexander</author>\r\n
+        \                   <volume>4</volume>\r\n                    <first_page>83</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi provider=\"crossref\">10.3389/fgene.2013.00083</doi>\r\n
+        \                   <article_title>Comparison of methods for miRNA extraction
+        from plasma and quantitative recovery of RNA from cerebrospinal fluid</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib38\">\r\n
+        \                   <journal_title>J. Neurovirol.</journal_title>\r\n                    <author>McArthur</author>\r\n
+        \                   <volume>9</volume>\r\n                    <first_page>205</first_page>\r\n
+        \                   <cYear>2003</cYear>\r\n                    <doi provider=\"crossref\">10.1080/13550280390194109</doi>\r\n
+        \                   <article_title>Human immunodeficiency virus-associated
+        dementia: an evolving disease</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib39\">\r\n
+        \                   <journal_title>Ann. Neurol.</journal_title>\r\n                    <author>McArthur</author>\r\n
+        \                   <volume>42</volume>\r\n                    <first_page>689</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <doi provider=\"crossref\">10.1002/ana.410420504</doi>\r\n
+        \                   <article_title>Relationship between human immunodeficiency
+        virus-associated dementia and viral load in cerebrospinal fluid and brain</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib40\">\r\n
+        \                   <journal_title>Arch. Neurol.</journal_title>\r\n                    <author>McArthur</author>\r\n
+        \                   <volume>61</volume>\r\n                    <first_page>1687</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <doi provider=\"crossref\">10.1001/archneur.61.11.1687</doi>\r\n
+        \                   <article_title>Attenuated central nervous system infection
+        in advanced HIV/AIDS with combination antiretroviral therapy</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib41\">\r\n
+        \                   <journal_title>Neurology</journal_title>\r\n                    <author>Mellgren</author>\r\n
+        \                   <volume>69</volume>\r\n                    <first_page>1536</first_page>\r\n
+        \                   <cYear>2007</cYear>\r\n                    <doi provider=\"crossref\">10.1212/01.wnl.0000277635.05973.55</doi>\r\n
+        \                   <article_title>Antiretroviral treatment reduces increased
+        CSF neurofilament protein (NFL) in HIV-1 infection</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib42\">\r\n
+        \                   <journal_title>Nat. Methods</journal_title>\r\n                    <author>Mestdagh</author>\r\n
+        \                   <volume>11</volume>\r\n                    <first_page>809</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <doi provider=\"crossref\">10.1038/nmeth.3014</doi>\r\n
+        \                   <article_title>Evaluation of quantitative miRNA expression
+        platforms in the microRNA quality control (miRQC) study</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib200\">\r\n
+        \                   <journal_title>J. Acquir. Immune Defic. Syndr.</journal_title>\r\n
+        \                   <author>Metcalf Pate</author>\r\n                    <volume>65</volume>\r\n
+        \                   <first_page>510</first_page>\r\n                    <cYear>2014</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1097/QAI.0000000000000048</doi>\r\n
+        \                   <article_title>TGFbeta-mediated downregulation of thrombopoietin
+        is associated with platelet decline in asymptomatic SIV infection</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib300\">\r\n
+        \                   <journal_title>J. Infect. Dis.</journal_title>\r\n                    <author>Metcalf
+        Pate</author>\r\n                    <volume>208</volume>\r\n                    <first_page>874</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi provider=\"crossref\">10.1093/infdis/jit278</doi>\r\n
+        \                   <article_title>Platelet activation and platelet-monocyte
+        aggregate formation contribute to decreased platelet count during acute simian
+        immunodeficiency virus infection in pig-tailed macaques</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib43\">\r\n
+        \                   <doi provider=\"crossref\">10.1007/s13365-014-0283-1</doi>\r\n
+        \                   <unstructured_citation>Meulendyke, K.A., Queen, S.E.,
+        Engle, E.L., Shirk, E.N., Liu, J., Steiner, J.P., Nath, A., Tarwater, P.M.,
+        Graham, D.R., Mankowski, J.L., Zink, M.C., 2014. Combination fluconazole/paroxetine
+        treatment is neuroprotective despite ongoing neuroinflammation and viral replication
+        in an SIV model of HIV neurological disease. J. Neurovirol.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib44\">\r\n
+        \                   <journal_title>J. Immunol.</journal_title>\r\n                    <author>Miller</author>\r\n
+        \                   <volume>147</volume>\r\n                    <first_page>320</first_page>\r\n
+        \                   <cYear>1991</cYear>\r\n                    <doi provider=\"crossref\">10.4049/jimmunol.147.1.320</doi>\r\n
+        \                   <article_title>Definition of an epitope and MHC class
+        I molecule recognized by gag-specific cytotoxic T lymphocytes in SIVmac-infected
+        rhesus monkeys</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib45\">\r\n                    <journal_title>AIDS</journal_title>\r\n
+        \                   <author>Mocroft</author>\r\n                    <volume>13</volume>\r\n
+        \                   <first_page>943</first_page>\r\n                    <cYear>1999</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1097/00002030-199905280-00010</doi>\r\n
+        \                   <article_title>Anaemia is an independent predictive marker
+        for clinical prognosis in HIV-infected patients from across Europe. EuroSIDA
+        study group</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib46\">\r\n                    <journal_title>Curr.
+        Opin. Infect. Dis.</journal_title>\r\n                    <author>Mothobi</author>\r\n
+        \                   <volume>25</volume>\r\n                    <first_page>4</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <doi provider=\"crossref\">10.1097/QCO.0b013e32834ef586</doi>\r\n
+        \                   <article_title>Neurocognitive dysfunction in the highly
+        active antiretroviral therapy era</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib47\">\r\n
+        \                   <journal_title>J. Immunol.</journal_title>\r\n                    <author>Muhl</author>\r\n
+        \                   <volume>169</volume>\r\n                    <first_page>3438</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi provider=\"crossref\">10.4049/jimmunol.169.6.3438</doi>\r\n
+        \                   <article_title>MHC class I alleles influence set-point
+        viral load and survival time in simian immunodeficiency virus-infected rhesus
+        monkeys</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib48\">\r\n                    <journal_title>Curr.
+        Drug Metab.</journal_title>\r\n                    <author>Murr</author>\r\n
+        \                   <volume>3</volume>\r\n                    <first_page>175</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi provider=\"crossref\">10.2174/1389200024605082</doi>\r\n
+        \                   <article_title>Neopterin as a marker for immune system
+        activation</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib49\">\r\n                    <journal_title>Science</journal_title>\r\n
+        \                   <author>Murray</author>\r\n                    <volume>255</volume>\r\n
+        \                   <first_page>1246</first_page>\r\n                    <cYear>1992</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1126/science.1546323</doi>\r\n
+        \                   <article_title>Cognitive and motor impairments associated
+        with SIV infection in rhesus monkeys</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib50\">\r\n
+        \                   <journal_title>Lancet Neurol.</journal_title>\r\n                    <author>Nightingale</author>\r\n
+        \                   <volume>13</volume>\r\n                    <first_page>1139</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <doi provider=\"crossref\">10.1016/S1474-4422(14)70137-1</doi>\r\n
+        \                   <article_title>Controversies in HIV-associated neurocognitive
+        disorders</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib51\">\r\n                    <journal_title>J.
+        Neurol. Sci.</journal_title>\r\n                    <author>Njamnshi</author>\r\n
+        \                   <volume>285</volume>\r\n                    <first_page>149</first_page>\r\n
+        \                   <cYear>2009</cYear>\r\n                    <doi provider=\"crossref\">10.1016/j.jns.2009.06.043</doi>\r\n
+        \                   <article_title>Risk factors for HIV-associated neurocognitive
+        disorders (HAND) in sub-Saharan Africa: the case of Yaounde-Cameroon</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib52\">\r\n
+        \                   <journal_title>J. Virol.</journal_title>\r\n                    <author>O\u2019Connor</author>\r\n
+        \                   <volume>77</volume>\r\n                    <first_page>9029</first_page>\r\n
+        \                   <cYear>2003</cYear>\r\n                    <doi provider=\"crossref\">10.1128/JVI.77.16.9029-9040.2003</doi>\r\n
+        \                   <article_title>Major histocompatibility complex class
+        I alleles associated with slow simian immunodeficiency virus disease progression
+        bind epitopes recognized by dominant acute-phase cytotoxic-T-lymphocyte responses</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib53\">\r\n
+        \                   <journal_title>J. Cell. Physiol.</journal_title>\r\n                    <author>Pacifici</author>\r\n
+        \                   <volume>228</volume>\r\n                    <first_page>1070</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi provider=\"crossref\">10.1002/jcp.24254</doi>\r\n
+        \                   <article_title>Cerebrospinal fluid miRNA profile in HIV-encephalitis</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib54\">\r\n
+        \                   <journal_title>J. Virol.</journal_title>\r\n                    <author>Pal</author>\r\n
+        \                   <volume>76</volume>\r\n                    <first_page>292</first_page>\r\n
+        \                   <cYear>2002</cYear>\r\n                    <doi provider=\"crossref\">10.1128/JVI.76.1.292-302.2002</doi>\r\n
+        \                   <article_title>ALVAC-SIV-gag-pol-env-based vaccination
+        and macaque major histocompatibility complex class I (A*LVAC-SIV-gag-pol-env-based
+        vaccination and macaque major histocompatibi</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib55\">\r\n
+        \                   <journal_title>Blood</journal_title>\r\n                    <author>Pandrea</author>\r\n
+        \                   <volume>120</volume>\r\n                    <first_page>1357</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <doi provider=\"crossref\">10.1182/blood-2012-03-414706</doi>\r\n
+        \                   <article_title>Coagulation biomarkers predict disease
+        progression in SIV-infected nonhuman primates</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib56\">\r\n
+        \                   <journal_title>J. Neuroimmunol.</journal_title>\r\n                    <author>Pranzatelli</author>\r\n
+        \                   <volume>266</volume>\r\n                    <first_page>75</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <doi provider=\"crossref\">10.1016/j.jneuroim.2013.11.004</doi>\r\n
+        \                   <article_title>CSF neurofilament light chain is elevated
+        in OMS (decreasing with immunotherapy) and other pediatric neuroinflammatory
+        disorders</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib57\">\r\n                    <journal_title>Nat.
+        Rev. Genet.</journal_title>\r\n                    <author>Pritchard</author>\r\n
+        \                   <volume>13</volume>\r\n                    <first_page>358</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <doi provider=\"crossref\">10.1038/nrg3198</doi>\r\n
+        \                   <article_title>MicroRNA profiling: approaches and considerations</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib58\">\r\n
+        \                   <journal_title>Lancet</journal_title>\r\n                    <author>Pulliam</author>\r\n
+        \                   <volume>349</volume>\r\n                    <first_page>692</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <doi provider=\"crossref\">10.1016/S0140-6736(96)10178-1</doi>\r\n
+        \                   <article_title>Unique monocyte subset in patients with
+        AIDS dementia</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib59\">\r\n                    <journal_title>J.
+        Virol.</journal_title>\r\n                    <author>Queen</author>\r\n                    <volume>85</volume>\r\n
+        \                   <first_page>9167</first_page>\r\n                    <cYear>2011</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1128/JVI.00366-11</doi>\r\n
+        \                   <article_title>Replication-competent simian immunodeficiency
+        virus (SIV) Gag escape mutations archived in latent reservoirs during antiretroviral
+        treatment of SIV-infected macaques</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib150\">\r\n
+        \                   <journal_title>J. neurovirol.</journal_title>\r\n                    <author>Ragin</author>\r\n
+        \                   <volume>17</volume>\r\n                    <first_page>487</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <doi provider=\"crossref\">10.1007/s13365-011-0053-2</doi>\r\n
+        \                   <article_title>Platelet decline as a predictor of brain
+        injury in HIV infection</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib60\">\r\n
+        \                   <journal_title>J. Cell Biol.</journal_title>\r\n                    <author>Raposo</author>\r\n
+        \                   <volume>200</volume>\r\n                    <first_page>373</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi provider=\"crossref\">10.1083/jcb.201211138</doi>\r\n
+        \                   <article_title>Extracellular vesicles: exosomes, microvesicles,
+        and friends</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib61\">\r\n                    <journal_title>J.
+        Med. Primatol.</journal_title>\r\n                    <author>Ratai</author>\r\n
+        \                   <volume>40</volume>\r\n                    <first_page>300</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1600-0684.2011.00475.x</doi>\r\n
+        \                   <article_title>CD8+ lymphocyte depletion without SIV infection
+        does not produce metabolic changes or pathological abnormalities in the rhesus
+        macaque brain</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib62\">\r\n                    <journal_title>Sci.
+        Rep.</journal_title>\r\n                    <author>Reynoso</author>\r\n                    <volume>4</volume>\r\n
+        \                   <first_page>5915</first_page>\r\n                    <cYear>2014</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1038/srep05915</doi>\r\n
+        \                   <article_title>MicroRNAs differentially present in the
+        plasma of HIV elite controllers reduce HIV infection in vitro</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib63\">\r\n
+        \                   <journal_title>FASEB J.</journal_title>\r\n                    <author>Rom</author>\r\n
+        \                   <volume>24</volume>\r\n                    <first_page>2292</first_page>\r\n
+        \                   <cYear>2010</cYear>\r\n                    <doi provider=\"crossref\">10.1096/fj.09-143503</doi>\r\n
+        \                   <article_title>CCL8/MCP-2 is a target for mir-146a in
+        HIV-1-infected human microglial cells</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib64\">\r\n
+        \                   <journal_title>Pediatrics</journal_title>\r\n                    <author>Sanchez-Ramon</author>\r\n
+        \                   <volume>111</volume>\r\n                    <first_page>E168</first_page>\r\n
+        \                   <cYear>2003</cYear>\r\n                    <doi provider=\"crossref\">10.1542/peds.111.2.e168</doi>\r\n
+        \                   <article_title>Low blood CD8+ T-lymphocytes and high circulating
+        monocytes are predictors of HIV-1-associated progressive encephalopathy in
+        children</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib65\">\r\n                    <journal_title>Curr.
+        Mol. Med.</journal_title>\r\n                    <author>Sauermann</author>\r\n
+        \                   <volume>1</volume>\r\n                    <first_page>515</first_page>\r\n
+        \                   <cYear>2001</cYear>\r\n                    <doi provider=\"crossref\">10.2174/1566524013363555</doi>\r\n
+        \                   <article_title>Making the animal model for AIDS research
+        more precise: the impact of major histocompatibility complex (MHC) genes on
+        pathogenesis and disease progression in SIV-infected monkeys</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib66\">\r\n
+        \                   <journal_title>Science</journal_title>\r\n                    <author>Schmitz</author>\r\n
+        \                   <volume>283</volume>\r\n                    <first_page>857</first_page>\r\n
+        \                   <cYear>1999</cYear>\r\n                    <doi provider=\"crossref\">10.1126/science.283.5403.857</doi>\r\n
+        \                   <article_title>Control of viremia in simian immunodeficiency
+        virus infection by CD8+ lymphocytes</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib67\">\r\n
+        \                   <journal_title>Neurology</journal_title>\r\n                    <author>Sevigny</author>\r\n
+        \                   <volume>63</volume>\r\n                    <first_page>2084</first_page>\r\n
+        \                   <cYear>2004</cYear>\r\n                    <doi provider=\"crossref\">10.1212/01.WNL.0000145763.68284.15</doi>\r\n
+        \                   <article_title>Evaluation of HIV RNA and markers of immune
+        activation as predictors of HIV-associated dementia</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib68\">\r\n
+        \                   <doi provider=\"crossref\">10.1002/ana.410230727</doi>\r\n
+        \                   <unstructured_citation>Sharer, L.R., Baskin, G.B., Cho,
+        E.S., Murphey-Corb, M., Blumberg, B.M., Epstein, L.G., 1988. Comparison of
+        simian immunodeficiency virus and human immunodeficiency virus encephalitides
+        in the immature host. Ann. Neurol. 23 Suppl, S108-112.</unstructured_citation>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib69\">\r\n
+        \                   <journal_title>Retrovirology</journal_title>\r\n                    <author>Sisk</author>\r\n
+        \                   <volume>10</volume>\r\n                    <first_page>95</first_page>\r\n
+        \                   <cYear>2013</cYear>\r\n                    <doi provider=\"crossref\">10.1186/1742-4690-10-95</doi>\r\n
+        \                   <article_title>SIV replication is directly downregulated
+        by four antiviral miRNAs</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib70\">\r\n
+        \                   <journal_title>J. Virol.</journal_title>\r\n                    <author>Smith</author>\r\n
+        \                   <volume>79</volume>\r\n                    <first_page>684</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <doi provider=\"crossref\">10.1128/JVI.79.2.684-695.2005</doi>\r\n
+        \                   <article_title>Analysis of pigtail macaque major histocompatibility
+        complex class I molecules presenting immunodominant simian immunodeficiency
+        virus epitopes</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib71\">\r\n                    <journal_title>J.
+        Med. Primatol.</journal_title>\r\n                    <author>Smith</author>\r\n
+        \                   <volume>34</volume>\r\n                    <first_page>282</first_page>\r\n
+        \                   <cYear>2005</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1600-0684.2005.00126.x</doi>\r\n
+        \                   <article_title>The pigtail macaque MHC class I allele
+        Mane-A*he pigtail macaque MHC class I allel epitope: identification, tetramer
+        development and implications of immune escape and reversion</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib72\">\r\n
+        \                   <journal_title>J. Hematol. Oncol.</journal_title>\r\n
+        \                   <author>Sun</author>\r\n                    <volume>6</volume>\r\n
+        \                   <first_page>6</first_page>\r\n                    <cYear>2013</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1186/1756-8722-6-6</doi>\r\n
+        \                   <article_title>Diverse functions of miR-125 family in
+        different cell contexts</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib73\">\r\n
+        \                   <journal_title>J. Mol. Biol.</journal_title>\r\n                    <author>Swaminathan</author>\r\n
+        \                   <volume>426</volume>\r\n                    <first_page>1178</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <doi provider=\"crossref\">10.1016/j.jmb.2013.12.017</doi>\r\n
+        \                   <article_title>MicroRNAs and HIV-1 infection: antiviral
+        activities and beyond</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib74\">\r\n
+        \                   <journal_title>Rev. Soc. Bras. Med. Trop.</journal_title>\r\n
+        \                   <author>Tasca</author>\r\n                    <volume>45</volume>\r\n
+        \                   <first_page>663</first_page>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1590/S0037-86822012000600002</doi>\r\n
+        \                   <article_title>Immunovirological parameters and cytokines
+        in HIV infection</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib75\">\r\n                    <journal_title>J.
+        Neurovirol.</journal_title>\r\n                    <author>Thompson</author>\r\n
+        \                   <volume>9</volume>\r\n                    <first_page>442</first_page>\r\n
+        \                   <cYear>2003</cYear>\r\n                    <doi provider=\"crossref\">10.1080/13550280390218715</doi>\r\n
+        \                   <article_title>Decreased neurotropism of nef long terminal
+        repeat (nef/LTR)-deleted simian immunodeficiency virus</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib76\">\r\n
+        \                   <journal_title>Eur. J. Neurol.</journal_title>\r\n                    <author>Tortelli</author>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <article_title>Cerebrospinal
+        fluid neurofilament light chain levels: marker of progression to generalized
+        amyotrophic lateral sclerosis</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib77\">\r\n
+        \                   <journal_title>Eur. J. Neurol.</journal_title>\r\n                    <author>Tortelli</author>\r\n
+        \                   <volume>19</volume>\r\n                    <first_page>1561</first_page>\r\n
+        \                   <cYear>2012</cYear>\r\n                    <doi provider=\"crossref\">10.1111/j.1468-1331.2012.03777.x</doi>\r\n
+        \                   <article_title>Elevated cerebrospinal fluid neurofilament
+        light levels in patients with amyotrophic lateral sclerosis: a possible marker
+        of disease severity and progression</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib78\">\r\n
+        \                   <journal_title>J. Alzheimer\u2019s Dis.: JAD</journal_title>\r\n
+        \                   <author>van Eijk</author>\r\n                    <volume>21</volume>\r\n
+        \                   <first_page>569</first_page>\r\n                    <cYear>2010</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.3233/JAD-2010-090649</doi>\r\n
+        \                   <article_title>CSF neurofilament proteins levels are elevated
+        in sporadic Creutzfeldt\u2013Jakob disease</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib79\">\r\n
+        \                   <journal_title>J. Neurovirol.</journal_title>\r\n                    <author>Wachtman</author>\r\n
+        \                   <volume>12</volume>\r\n                    <first_page>25</first_page>\r\n
+        \                   <cYear>2006</cYear>\r\n                    <doi provider=\"crossref\">10.1080/13550280500516484</doi>\r\n
+        \                   <article_title>Platelet decline: an early predictive hematologic
+        marker of simian immunodeficiency virus central nervous system disease</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib80\">\r\n
+        \                   <journal_title>Clin. Chem.</journal_title>\r\n                    <author>Watson</author>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <article_title>Do
+        platform-specific factors explain microRNA profiling disparities?</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib81\">\r\n
+        \                   <journal_title>J. Neurovirol.</journal_title>\r\n                    <author>Weed</author>\r\n
+        \                   <volume>9</volume>\r\n                    <first_page>452</first_page>\r\n
+        \                   <cYear>2003</cYear>\r\n                    <doi provider=\"crossref\">10.1080/13550280390218751</doi>\r\n
+        \                   <article_title>Central nervous system correlates of behavioral
+        deficits following simian immunodeficiency virus infection</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib82\">\r\n
+        \                   <journal_title>J. Leukocyte Biol.</journal_title>\r\n
+        \                   <author>Williams</author>\r\n                    <volume>91</volume>\r\n
+        \                   <first_page>401</first_page>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1189/jlb.0811394</doi>\r\n
+        \                   <article_title>Monocyte maturation, HIV susceptibility,
+        and transmigration across the blood brain barrier are critical in HIV neuropathogenesis</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib83\">\r\n
+        \                   <journal_title>J. Neuroimmune Pharmacol.</journal_title>\r\n
+        \                   <author>Williams</author>\r\n                    <volume>7</volume>\r\n
+        \                   <first_page>363</first_page>\r\n                    <cYear>2012</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1007/s11481-011-9330-3</doi>\r\n
+        \                   <article_title>Monocyte mobilization, activation markers,
+        and unique macrophage populations in the brain: observations from SIV infected
+        monkeys are informative with regard to pathogenic mechanisms of HIV infection
+        in humans</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib84\">\r\n                    <journal_title>J.
+        Neurovirol.</journal_title>\r\n                    <author>Williams</author>\r\n
+        \                   <volume>14</volume>\r\n                    <first_page>292</first_page>\r\n
+        \                   <cYear>2008</cYear>\r\n                    <doi provider=\"crossref\">10.1080/13550280802074539</doi>\r\n
+        \                   <article_title>Nonhuman primate models of NeuroAIDS</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib85\">\r\n
+        \                   <journal_title>Clin. Infect. Dis.</journal_title>\r\n
+        \                   <author>Winston</author>\r\n                    <volume>50</volume>\r\n
+        \                   <first_page>920</first_page>\r\n                    <cYear>2010</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1086/650743</doi>\r\n                    <article_title>Does
+        choice of combination antiretroviral therapy (cART) alter changes in cerebral
+        function testing after 48 weeks in treatment-naive, HIV-1-infected individuals
+        commencing cART? A randomized, controlled study</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib86\">\r\n
+        \                   <journal_title>Clin. Chem.</journal_title>\r\n                    <author>Witwer</author>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <article_title>Circulating
+        microRNA biomarker studies: pitfalls and potential solutions</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib87\">\r\n
+        \                   <journal_title>PLoS One</journal_title>\r\n                    <author>Witwer</author>\r\n
+        \                   <volume>4</volume>\r\n                    <first_page>e8129</first_page>\r\n
+        \                   <cYear>2009</cYear>\r\n                    <doi provider=\"crossref\">10.1371/journal.pone.0008129</doi>\r\n
+        \                   <article_title>Coordinated regulation of SIV replication
+        and immune responses in the CNS</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib88\">\r\n
+        \                   <journal_title>AIDS</journal_title>\r\n                    <author>Witwer</author>\r\n
+        \                   <volume>204</volume>\r\n                    <first_page>1104</first_page>\r\n
+        \                   <cYear>2011</cYear>\r\n                    <article_title>A
+        plasma microRNA signature of acute lentiviral infection: biomarkers of CNS
+        disease</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib89\">\r\n                    <journal_title>J.
+        Virol.</journal_title>\r\n                    <author>Yant</author>\r\n                    <volume>80</volume>\r\n
+        \                   <first_page>5074</first_page>\r\n                    <cYear>2006</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1128/JVI.80.10.5074-5077.2006</doi>\r\n
+        \                   <article_title>The high-frequency major histocompatibility
+        complex class I allele Mamu-B*he high-frequency major histocompatibiliimmunodeficiency
+        virus SIVmac239 replication</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib90\">\r\n
+        \                   <journal_title>J. Neuroinflammation</journal_title>\r\n
+        \                   <author>Yilmaz</author>\r\n                    <volume>10</volume>\r\n
+        \                   <first_page>62</first_page>\r\n                    <cYear>2013</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1186/1742-2094-10-62</doi>\r\n
+        \                   <article_title>Cerebrospinal fluid neopterin decay characteristics
+        after initiation of antiretroviral therapy</article_title>\r\n                  </citation>\r\n
+        \                 <citation key=\"10.1016/j.ejphar.2015.03.018_bib91\">\r\n
+        \                   <journal_title>Am. J. Pathol.</journal_title>\r\n                    <author>Zink</author>\r\n
+        \                   <volume>151</volume>\r\n                    <first_page>793</first_page>\r\n
+        \                   <cYear>1997</cYear>\r\n                    <article_title>Pathogenesis
+        of SIV encephalitis. Selection and replication of neurovirulent SIV.</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib92\">\r\n
+        \                   <journal_title>J. Infect. Dis.</journal_title>\r\n                    <author>Zink</author>\r\n
+        \                   <volume>184</volume>\r\n                    <first_page>1015</first_page>\r\n
+        \                   <cYear>2001</cYear>\r\n                    <doi provider=\"crossref\">10.1086/323478</doi>\r\n
+        \                   <article_title>Increased macrophage chemoattractant protein-1
+        in cerebrospinal fluid precedes and predicts simian immunodeficiency virus
+        encephalitis</article_title>\r\n                  </citation>\r\n                  <citation
+        key=\"10.1016/j.ejphar.2015.03.018_bib93\">\r\n                    <journal_title>J.
+        Virol.</journal_title>\r\n                    <author>Zink</author>\r\n                    <volume>73</volume>\r\n
+        \                   <first_page>10480</first_page>\r\n                    <cYear>1999</cYear>\r\n
+        \                   <doi provider=\"crossref\">10.1128/JVI.73.12.10480-10488.1999</doi>\r\n
+        \                   <article_title>High viral load in the cerebrospinal fluid
+        and brain correlates with severity of simian immunodeficiency virus encephalitis</article_title>\r\n
+        \                 </citation>\r\n                  <citation key=\"10.1016/j.ejphar.2015.03.018_bib94\">\r\n
+        \                   <journal_title>HIV Med.</journal_title>\r\n                    <author>Zoufaly</author>\r\n
+        \                   <volume>15</volume>\r\n                    <first_page>449</first_page>\r\n
+        \                   <cYear>2014</cYear>\r\n                    <doi provider=\"crossref\">10.1111/hiv.12134</doi>\r\n
+        \                   <article_title>Immune activation despite suppressive highly
+        active antiretroviral therapy is associated with higher risk of viral blips
+        in HIV-1-infected individuals</article_title>\r\n                  </citation>\r\n
+        \               </citation_list>\r\n              </journal_article>\r\n            </journal>\r\n
+        \         </crossref>\r\n        </doi_record>\r\n      </query>\r\n    </body>\r\n
+        \ </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:21 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.1016
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.1016\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dc0c0f86c185-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:21 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=LydUKgwn%2FxR3r3NdxQL0tk63%2FapsNbgVYoS0NLy3DHXxGdPo%2F%2BSGmifECogwm7cHYYsOFIugLLAD7VrvAuVCFNfBti5izUBAf8h4HH8jnHnZeJJnz2a9ay6s8hRYw5vOkIUqFKo%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1

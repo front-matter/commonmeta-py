@@ -26,6 +26,7 @@ def test_journal_article():
     )
 
 
+@pytest.mark.vcr
 def test_journal_article_vancouver_style():
     "journal article vancouver style"
     subject = Metadata("10.7554/elife.01567", style="vancouver", locale="en-US")
@@ -51,6 +52,7 @@ def test_journal_article_german_locale():
     )
 
 
+@pytest.mark.vcr
 def test_dataset():
     """dataset"""
     subject = Metadata("https://doi.org/10.5061/DRYAD.8515")
@@ -60,6 +62,7 @@ def test_dataset():
     )
 
 
+@pytest.mark.vcr
 def test_missing_author():
     "missing author"
     subject = Metadata("10.3390/publications6020015", style="apa", locale="en-US")
@@ -72,6 +75,7 @@ def test_missing_author():
     )
 
 
+@pytest.mark.vcr
 def test_software_with_version():
     """software with version: CSL's software type, labelled by APA 7"""
     subject = Metadata("https://doi.org/10.5281/zenodo.2598836")

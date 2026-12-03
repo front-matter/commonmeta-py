@@ -1,0 +1,184 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - text/xml;charset=utf-8
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - commonmeta-py (https://commonmeta.org/; mailto:info@front-matter.de)
+    method: GET
+    uri: https://api.crossref.org/works/10.7554/elife.55167.sa2/transform/application/vnd.crossref.unixsd+xml
+  response:
+    body:
+      string: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<crossref_result xmlns=\"http://www.crossref.org/qrschema/3.0\"
+        version=\"3.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.crossref.org/qrschema/3.0
+        http://www.crossref.org/schemas/crossref_query_output3.0.xsd\">\r\n  <query_result>\r\n
+        \   <head>\r\n      <doi_batch_id>none</doi_batch_id>\r\n    </head>\r\n    <body>\r\n
+        \     <query status=\"resolved\">\r\n        <doi type=\"peer_review\">10.7554/eLife.55167.sa2</doi>\r\n
+        \       <crm-item name=\"publisher-name\" type=\"string\">eLife Sciences Publications,
+        Ltd</crm-item>\r\n        <crm-item name=\"prefix-name\" type=\"string\">eLife
+        Sciences Publications, Ltd.</crm-item>\r\n        <crm-item name=\"member-id\"
+        type=\"number\">4374</crm-item>\r\n        <crm-item name=\"citation-id\"
+        type=\"number\">116444427</crm-item>\r\n        <crm-item name=\"journal-id\"
+        type=\"number\">189365</crm-item>\r\n        <crm-item name=\"deposit-timestamp\"
+        type=\"number\">20240426182133</crm-item>\r\n        <crm-item name=\"owner-prefix\"
+        type=\"string\">10.7554</crm-item>\r\n        <crm-item name=\"last-update\"
+        type=\"date\">2024-04-26T14:45:58Z</crm-item>\r\n        <crm-item name=\"created\"
+        type=\"date\">2020-05-19T16:33:35Z</crm-item>\r\n        <crm-item name=\"citedby-count\"
+        type=\"number\">1</crm-item>\r\n        <doi_record>\r\n          <crossref
+        xmlns=\"http://www.crossref.org/xschema/1.1\" xsi:schemaLocation=\"http://www.crossref.org/xschema/1.1
+        http://doi.crossref.org/schemas/unixref1.1.xsd\">\r\n            <peer_review
+        stage=\"pre-publication\" type=\"author-comment\">\r\n              <contributors>\r\n
+        \               <person_name contributor_role=\"author\" sequence=\"first\">\r\n
+        \                 <given_name>Jeremy</given_name>\r\n                  <surname>Magland</surname>\r\n
+        \                 <affiliations>\r\n                    <institution>\r\n
+        \                     <institution_name>Center for Computational Mathematics,
+        Flatiron Institute</institution_name>\r\n                      <institution_place>New
+        York, United States</institution_place>\r\n                    </institution>\r\n
+        \                 </affiliations>\r\n                  <ORCID authenticated=\"true\">https://orcid.org/0000-0002-5286-4375</ORCID>\r\n
+        \               </person_name>\r\n                <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                  <given_name>James J</given_name>\r\n
+        \                 <surname>Jun</surname>\r\n                  <affiliations>\r\n
+        \                   <institution>\r\n                      <institution_name>Center
+        for Computational Mathematics, Flatiron Institute</institution_name>\r\n                      <institution_place>New
+        York, United States</institution_place>\r\n                    </institution>\r\n
+        \                 </affiliations>\r\n                </person_name>\r\n                <person_name
+        contributor_role=\"author\" sequence=\"additional\">\r\n                  <given_name>Elizabeth</given_name>\r\n
+        \                 <surname>Lovero</surname>\r\n                  <affiliations>\r\n
+        \                   <institution>\r\n                      <institution_name>Scientific
+        Computing Core, Flatiron Institute</institution_name>\r\n                      <institution_place>New
+        York, United States</institution_place>\r\n                    </institution>\r\n
+        \                 </affiliations>\r\n                  <ORCID authenticated=\"true\">http://orcid.org/0000-0002-2642-603X</ORCID>\r\n
+        \               </person_name>\r\n                <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                  <given_name>Alexander J</given_name>\r\n
+        \                 <surname>Morley</surname>\r\n                  <affiliations>\r\n
+        \                   <institution>\r\n                      <institution_name>Medical
+        Research Council Brain Network Dynamics Unit, University of Oxford</institution_name>\r\n
+        \                     <institution_place>Oxford, United Kingdom</institution_place>\r\n
+        \                   </institution>\r\n                  </affiliations>\r\n
+        \                 <ORCID authenticated=\"true\">http://orcid.org/0000-0002-4997-4063</ORCID>\r\n
+        \               </person_name>\r\n                <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                  <given_name>Cole Lincoln</given_name>\r\n
+        \                 <surname>Hurwitz</surname>\r\n                  <affiliations>\r\n
+        \                   <institution>\r\n                      <institution_name>Institute
+        for Adaptive and Neural Computation Informatics, University of Edinburgh</institution_name>\r\n
+        \                     <institution_place>Edinburgh, United Kingdom</institution_place>\r\n
+        \                   </institution>\r\n                  </affiliations>\r\n
+        \                 <ORCID authenticated=\"true\">http://orcid.org/0000-0002-2023-1653</ORCID>\r\n
+        \               </person_name>\r\n                <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                  <given_name>Alessio Paolo</given_name>\r\n
+        \                 <surname>Buccino</surname>\r\n                  <affiliations>\r\n
+        \                   <institution>\r\n                      <institution_name>Centre
+        for IntegrativeNeuroplasticity (CINPLA), University of Oslo</institution_name>\r\n
+        \                     <institution_place>Oslo, Norway</institution_place>\r\n
+        \                   </institution>\r\n                  </affiliations>\r\n
+        \               </person_name>\r\n                <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                  <given_name>Samuel</given_name>\r\n
+        \                 <surname>Garcia</surname>\r\n                  <affiliations>\r\n
+        \                   <institution>\r\n                      <institution_name>Centre
+        de Recherche en Neuroscience de Lyon, Universit\xE9 de Lyon</institution_name>\r\n
+        \                     <institution_place>Lyon, France</institution_place>\r\n
+        \                   </institution>\r\n                  </affiliations>\r\n
+        \               </person_name>\r\n                <person_name contributor_role=\"author\"
+        sequence=\"additional\">\r\n                  <given_name>Alex H</given_name>\r\n
+        \                 <surname>Barnett</surname>\r\n                  <affiliations>\r\n
+        \                   <institution>\r\n                      <institution_name>Center
+        for Computational Mathematics, Flatiron Institute</institution_name>\r\n                      <institution_place>New
+        York, United States</institution_place>\r\n                    </institution>\r\n
+        \                 </affiliations>\r\n                </person_name>\r\n              </contributors>\r\n
+        \             <titles>\r\n                <title>Author response: SpikeForest,
+        reproducible web-facing ground-truth validation of automated neural spike
+        sorters</title>\r\n              </titles>\r\n              <review_date>\r\n
+        \               <month>04</month>\r\n                <day>29</day>\r\n                <year>2020</year>\r\n
+        \             </review_date>\r\n              <ai:program xmlns:ai=\"http://www.crossref.org/AccessIndicators.xsd\"
+        name=\"AccessIndicators\">\r\n                <ai:license_ref>http://creativecommons.org/licenses/by/4.0/</ai:license_ref>\r\n
+        \             </ai:program>\r\n              <rel:program xmlns:rel=\"http://www.crossref.org/relations.xsd\">\r\n
+        \               <rel:related_item>\r\n                  <rel:inter_work_relation
+        identifier-type=\"doi\" relationship-type=\"isReviewOf\">10.7554/eLife.55167</rel:inter_work_relation>\r\n
+        \               </rel:related_item>\r\n              </rel:program>\r\n              <doi_data>\r\n
+        \               <doi>10.7554/eLife.55167.sa2</doi>\r\n                <resource>https://elifesciences.org/articles/55167v1/peer-reviews</resource>\r\n
+        \             </doi_data>\r\n            </peer_review>\r\n          </crossref>\r\n
+        \       </doi_record>\r\n      </query>\r\n    </body>\r\n  </query_result>\r\n</crossref_result>"
+    headers:
+      Connection:
+      - keep-alive
+      Date:
+      - Thu, 03 Dec 2026 19:08:19 GMT
+      access-control-allow-headers:
+      - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+        Accept-Ranges, Cache-Control
+      access-control-allow-origin:
+      - '*'
+      access-control-expose-headers:
+      - Link
+      permissions-policy:
+      - interest-cohort=()
+      server:
+      - Jetty(9.4.40.v20210413)
+      strict-transport-security:
+      - max-age=31536000;
+      vary:
+      - Accept-Encoding
+      x-api-pool:
+      - polite-single
+      x-concurrency-limit:
+      - '3'
+      x-rate-limit-interval:
+      - 1s
+      x-rate-limit-limit:
+      - '10'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, br, zstd
+      Connection:
+      - keep-alive
+      User-Agent:
+      - python-requests/2.34.2
+    method: GET
+    uri: https://doi.org/ra/10.7554
+  response:
+    body:
+      string: "[\n  {\n    \"DOI\": \"10.7554\",\n    \"RA\": \"Crossref\"\n  }\n]"
+    headers:
+      CF-RAY:
+      - a644dbfffe7ef94e-DUS
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json;charset=UTF-8
+      Date:
+      - Thu, 03 Dec 2026 19:08:19 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=SIWvrQlTsIqyzUSkqoXzJI9RhMmN5XcSy0r9NHZ9c5ah0HFsjdm5YWtCDPiMG4KarYzBxZ24eYhFxdVDVQSFp2MSvxGNCzWXo%2BtoASOVjuabX8fmn2Y%2B1evsv%2BtmSu9VeTM3lbQ%3D"}]}'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Transfer-Encoding:
+      - chunked
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      permissions-policy:
+      - interest-cohort=(),browsing-topics=()
+      vary:
+      - Origin
+      - accept-encoding
+    status:
+      code: 200
+      message: OK
+version: 1
