@@ -760,7 +760,7 @@ def push_crossref_xml(
     # update rogue-scholar record with state findable
     # if state is stale and host and token are provided
     if (
-        is_rogue_scholar_doi(metadata.id, ra="crossref")
+        is_rogue_scholar_doi(metadata.id)
         and metadata.state == "stale"
         and host is not None
         and token is not None
@@ -823,7 +823,7 @@ def push_crossref_xml_list(
         # update rogue-scholar record with state findable
         # if state is stale and host and token are provided
         if (
-            is_rogue_scholar_doi(item.id, ra="crossref")
+            is_rogue_scholar_doi(item.id)
             and item.state == "stale"
             and host is not None
             and token is not None

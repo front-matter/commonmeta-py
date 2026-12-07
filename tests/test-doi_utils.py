@@ -336,6 +336,13 @@ def test_is_rogue_scholar():
     """Check if doi is from Rogue Scholar"""
     assert True is is_rogue_scholar_doi("10.53731/cjx855h-hn5jtq8")
     assert False is is_rogue_scholar_doi("10.1371/journal.pone.0000030")
+    assert False is is_rogue_scholar_doi(None)
+
+
+def test_is_rogue_scholar_knows_no_datacite_prefixes():
+    """Rogue Scholar's DataCite prefixes are the instance's configuration."""
+    assert False is is_rogue_scholar_doi("10.57689/abcd-1234")
+    assert False is is_rogue_scholar_doi("10.83132/abcd-1234")
 
 
 def test_crossref_api_query_url():

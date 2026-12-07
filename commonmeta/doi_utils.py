@@ -387,8 +387,14 @@ def datacite_api_sample_url(number: int = 1, **kwargs) -> str:
     return f"https://api.datacite.org/dois?random=true&page[size]={number}"
 
 
-def is_rogue_scholar_doi(doi: str | None, ra: str = "crossref") -> bool:
-    """Check if a DOI is from Rogue Scholar with specific registration agency"""
+def is_rogue_scholar_doi(doi: str | None) -> bool:
+    """Check if a DOI is a Rogue Scholar DOI registered with Crossref.
+
+    Which DataCite prefixes Rogue Scholar registers under, and whether a
+    prefix is registered with Crossref at all, is the instance's
+    configuration (``CROSSREF_ADDITIONAL_PREFIXES``,
+    ``DATACITE_ADDITIONAL_PREFIXES``) and no longer listed here.
+    """
     rogue_scholar_crossref_prefixes = [
         "10.13003",
         "10.53731",
@@ -403,28 +409,8 @@ def is_rogue_scholar_doi(doi: str | None, ra: str = "crossref") -> bool:
         "10.64395",
         "10.65527",
     ]
-    rogue_scholar_datacite_prefixes = [
-        "10.5438",  # not managed by Front Matter
-        "10.34732",  # not managed by Front Matter
-        "10.57689",  # not managed by Front Matter
-        "10.58079",  # not managed by Front Matter
-        "10.60804",
-        "10.71938",  # not managed by Front Matter
-        "10.83132",  # prefix in the test system
-    ]
-
     prefix = validate_prefix(doi)
-    if not prefix:
-        return False
-
-    is_crossref = prefix in rogue_scholar_crossref_prefixes
-    is_datacite = prefix in rogue_scholar_datacite_prefixes
-
-    if ra == "crossref":
-        return is_crossref
-    elif ra == "datacite":
-        return is_datacite
-    return is_crossref or is_datacite
+    return bool(prefix) and prefix in rogue_scholar_crossref_prefixes
 
 
 def generate_wordpress_doi(prefix: str, slug: str, guid: str) -> str:

@@ -187,16 +187,13 @@ def write_inveniordm(
             if identifier
             else {}
         )
-    elif is_rogue_scholar_doi(metadata.id, ra="crossref"):
+    elif is_rogue_scholar_doi(metadata.id):
         pids = {
             "doi": {
                 "identifier": doi_from_url(metadata.id),
                 "provider": "crossref",
             },
         }
-    # elif is_rogue_scholar_doi(metadata.id, ra="datacite"):
-    #     # DataCite DOIs should not be provided in the InvenioRDM writer
-    #     pids = None
     else:
         # A record whose id is not a DOI at all -- a blog that registers its own
         # DOIs elsewhere and has not put one in its feed yet. InvenioRDM's PID
