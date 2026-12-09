@@ -390,10 +390,10 @@ def datacite_api_sample_url(number: int = 1, **kwargs) -> str:
 def is_rogue_scholar_doi(doi: str | None) -> bool:
     """Check if a DOI is a Rogue Scholar DOI registered with Crossref.
 
-    Which DataCite prefixes Rogue Scholar registers under, and whether a
-    prefix is registered with Crossref at all, is the instance's
-    configuration (``CROSSREF_ADDITIONAL_PREFIXES``,
-    ``DATACITE_ADDITIONAL_PREFIXES``) and no longer listed here.
+    Which prefixes Rogue Scholar registers under is the instance's to say: its
+    default prefixes and the blogs' own, which it stores, not configures, and
+    which its DOI providers' clients know. This list is only the prefixes
+    known when it was released.
     """
     rogue_scholar_crossref_prefixes = [
         "10.13003",
