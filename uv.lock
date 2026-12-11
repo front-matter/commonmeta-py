@@ -897,7 +897,7 @@ requires-dist = [
     { name = "citeproc-py", specifier = ">=0.10.7,<1" },
     { name = "citeproc-py-styles", specifier = ">=0.1.2,<1" },
     { name = "click", specifier = ">=8.1.7,<9" },
-    { name = "commonmeta-rs", marker = "python_full_version >= '3.14' and extra == 'backend'", specifier = ">=0.12.15" },
+    { name = "commonmeta-rs", marker = "python_full_version >= '3.14' and extra == 'backend'", specifier = ">=0.14.1" },
     { name = "commonmeta-schema", specifier = "~=1.0.14" },
     { name = "datacite", specifier = ">=1.1.1,<2" },
     { name = "dateparser", specifier = ">=1.1.7,<2" },
@@ -947,12 +947,12 @@ dev = [
 
 [[package]]
 name = "commonmeta-rs"
-version = "0.13.6"
+version = "0.14.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/8f/54/ac7aed730c6fe65926882155d56f4af801e55fc314797b394057d56ac3ef/commonmeta_rs-0.13.6.tar.gz", hash = "sha256:488da4f5fff703a7a0e834d253a0e7e791b7ddf85166cb08ce35d91270a0101f", size = 1396994, upload-time = "2026-12-03T19:38:51.001Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8c/63/94aeb3336b58c8eed0e0c63953aee3600acb87ad6d0de076de34b28e347c/commonmeta_rs-0.14.1.tar.gz", hash = "sha256:08315ce88d9cc3f9fca8fa1956d9a7f0ddc603e61e7789e7a43ece0b5018693a", size = 1409131, upload-time = "2026-12-11T12:27:03.876Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f7/0d/cf31fb163c2d726db4c4ff0653858f08c0172736ea02060b8b1ee070ab51/commonmeta_rs-0.13.6-cp314-abi3-macosx_11_0_arm64.whl", hash = "sha256:3ef31e8ef8d554bf90ede1db730109fb6fb31f2a9a48ac50f9528f828cdc008d", size = 17800008, upload-time = "2026-12-03T19:38:42.364Z" },
-    { url = "https://files.pythonhosted.org/packages/c7/04/9b8ebe826066b010c827b87b30811f13d2cd84abc19e16f8318ae7a53a69/commonmeta_rs-0.13.6-cp314-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:fc25e5f32563a630542ab56ccb1efa1e6621ada789253e3198fc8c5503b92301", size = 18536545, upload-time = "2026-12-03T19:38:48.596Z" },
+    { url = "https://files.pythonhosted.org/packages/ad/fe/e5c6c8c4e767c9e215c58e0545e7cb6ffd2cbc92c84cfbda7e96a7ff32ae/commonmeta_rs-0.14.1-cp314-abi3-macosx_11_0_arm64.whl", hash = "sha256:2f55c98e825b172d0d4af48fed158dabcc0f86384877be5cb21e99c193610337", size = 18065914, upload-time = "2026-12-11T12:26:55.391Z" },
+    { url = "https://files.pythonhosted.org/packages/99/e7/185d798e39b1a063823d9d1a7aecc54710235332917d98226cef62aced87/commonmeta_rs-0.14.1-cp314-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:e699f8a3e6a3121ba378e067f31eeafc7d82de1047e687c643f17866578447c4", size = 18749447, upload-time = "2026-12-11T12:27:01.499Z" },
 ]
 
 [[package]]

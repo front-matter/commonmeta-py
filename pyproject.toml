@@ -74,9 +74,9 @@ dependencies = [
 # it out of the universal lock below 3.14: commonmeta-py itself supports 3.9+, so
 # an unmarked pin makes the whole resolution unsatisfiable on 3.9-3.13. Below 3.14
 # the extra resolves to nothing and backend.py's require_backend() raises the clear
-# "needs Python 3.14+" error at call time instead. 0.12.15 targets
-# commonmeta-schema 1.0.14, and reads grants and awards.
-backend = ["commonmeta-rs>=0.12.15 ; python_full_version >= '3.14'"]
+# "needs Python 3.14+" error at call time instead. 0.14.1 reads and writes
+# whole lists for MetadataList(engine="rust"), ORCID summaries archives included.
+backend = ["commonmeta-rs>=0.14.1 ; python_full_version >= '3.14'"]
 
 [project.urls]
 Homepage = "https://commonmeta.org"
