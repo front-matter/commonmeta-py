@@ -104,6 +104,34 @@ UNRESOLVED_STATES = ("not_found", "forbidden", "bad_request", "timeout")
 _CACHE_SOURCE_IDS = {"crossref": 1, "datacite": 2, "ror": 3, "orcid": 4}
 
 
+def _datacite_envelope(item: dict) -> dict:
+    """A DataCite list item (its attributes, with the client id as `client`)
+    as the DataCite API response for that one record."""
+    client = item.get("client")
+    data: dict[str, Any] = {"attributes": item}
+    if client:
+        data["relationships"] = {"client": {"data": {"id": client}}}
+    return {"data": data}
+
+
+# List formats MetadataList(engine="rust") can hand to the commonmeta-rs
+# readers, with the name the backend knows the format by and the envelope it
+# expects around a single list item (used with backends before read_list).
+# The other formats' list items differ in shape from what the Rust readers take
+# (schema.org's JSON-LD, for one), so they are read in Python only.
+_RUST_LIST_READERS = {
+    "commonmeta": ("commonmeta", lambda item: item),
+    "crossref": ("crossref", lambda item: {"message": item}),
+    "csl": ("csl", lambda item: item),
+    "datacite": ("datacite", _datacite_envelope),
+    "inveniordm": ("inveniordm", lambda item: item),
+    "openalex": ("openalex", lambda item: item),
+    "schema_org": ("schemaorg", lambda item: item),
+}
+
+_ENGINES = ("python", "rust")
+
+
 # pylint: disable=R0902
 class Metadata:
     """Metadata"""
@@ -786,6 +814,22 @@ class MetadataList:
             "schema_org",
         ]:
             data = json.loads(string)
+            # A DataCite API list response, {"data": [...]}: each record as
+            # the DataCite reader reads one, its attributes with the client id.
+            if (
+                self.via == "datacite"
+                and isinstance(data, dict)
+                and isinstance(data.get("data"), list)
+            ):
+                return {
+                    "items": [
+                        {
+                            **(item.get("attributes") or {}),
+                            "client": dig(item, "relationships.client.data.id"),
+                        }
+                        for item in data["data"]
+                    ]
+                }
             # Accept both a bare JSON array - the commonmeta v1.0 list form that
             # write() now emits, matching the schema and commonmeta-rs - and a
             # legacy {"items": [...]} envelope.
@@ -801,7 +845,75 @@ class MetadataList:
         # corpus is what `commonmeta validate` is for. Reader errors still
         # surface via item.errors. Pass validate=True to opt back in.
         kwargs.setdefault("validate", False)
+        engine = kwargs.pop("engine", None) or "python"
+        if engine not in _ENGINES:
+            raise ValueError(f"engine must be one of {_ENGINES}, not {engine!r}")
+        if engine == "rust":
+            return self._read_metadata_list_rust(items, **kwargs)
         return [Metadata(i, **kwargs) for i in items]
+
+    def _read_metadata_list_rust(self, items, **kwargs) -> list[Metadata]:
+        """Read each item with the commonmeta-rs reader for its format.
+
+        Several times faster than the Python readers on large lists, but the
+        records are what commonmeta-rs reads, which can differ in detail from
+        the Python readers. A record the backend can't read comes back
+        invalid, with the backend's error in its `errors`.
+        """
+        via = kwargs.pop("via")
+        if via not in _RUST_LIST_READERS:
+            raise ValueError(
+                f"engine='rust' reads {sorted(_RUST_LIST_READERS)} lists, not {via!r}"
+            )
+        rust_via, envelope = _RUST_LIST_READERS[via]
+
+        def read(backend) -> list:
+            if hasattr(backend, "read_list"):
+                # The whole list in one call, parsed once on the Rust side.
+                return backend.read_list(rust_via, json.dumps(items))
+            # Backends before read_list: one call per record, each in the
+            # envelope the single-record reader expects.
+            pairs = []
+            for item in items:
+                try:
+                    pairs.append(
+                        (backend.read(rust_via, json.dumps(envelope(item))), None)
+                    )
+                except ValueError as error:
+                    pairs.append((None, str(error)))
+            return pairs
+
+        return self._read_with_backend(read, **kwargs)
+
+    def _read_with_backend(self, read, **kwargs) -> list[Metadata]:
+        """Call `read(backend)` for `(record, error)` pairs with commonmeta-rs
+        making no network requests, and wrap each as a Metadata."""
+        backend = require_backend()
+        # The Python readers never look anything up to enrich a list item; with
+        # network requests off, neither does commonmeta-rs (it would otherwise
+        # resolve a serial's ISSN through OpenAlex and Crossref). Backends from
+        # before set_no_network (<= 0.13.6) still make those lookups.
+        can_switch = hasattr(backend, "set_no_network")
+        previous = backend.is_no_network() if can_switch else None
+        if can_switch:
+            backend.set_no_network(True)
+        try:
+            pairs = read(backend)
+        finally:
+            if can_switch:
+                backend.set_no_network(previous)
+        return [
+            Metadata(
+                (
+                    data
+                    if error is None
+                    else {"state": "bad_request", "errors": [error]}
+                ),
+                via="commonmeta",
+                **kwargs,
+            )
+            for data, error in pairs
+        ]
 
     def write(self, to: str = "commonmeta", **kwargs) -> str | bytes | None:
         """convert metadata list into different formats"""

@@ -415,3 +415,214 @@ def test_an_unwritable_cache_does_not_fail_the_read(monkeypatch, tmp_path):
     subject = Metadata("https://doi.org/10.5555/cached")
 
     assert subject.title == "A Cached Article"
+
+
+# --- MetadataList(engine="rust") ---------------------------------------------
+
+_CROSSREF_ITEMS = [
+    {
+        "DOI": "10.5555/engine-1",
+        "type": "journal-article",
+        "title": ["First article"],
+        "author": [{"given": "Ann", "family": "Author"}],
+        "issued": {"date-parts": [[2024, 1, 2]]},
+    },
+    {
+        "DOI": "10.5555/engine-2",
+        "type": "book-chapter",
+        "title": ["Second chapter"],
+        "issued": {"date-parts": [[2023]]},
+    },
+]
+
+
+@needs_backend
+def test_metadata_list_rust_engine_reads_crossref():
+    """engine='rust' reads the same records the Python readers find."""
+    from commonmeta import MetadataList
+
+    string = json.dumps({"items": _CROSSREF_ITEMS})
+    rust = MetadataList(string, via="crossref", engine="rust")
+    python = MetadataList(string, via="crossref")
+
+    assert [m.id for m in rust.items] == [m.id for m in python.items]
+    assert [m.type for m in rust.items] == ["JournalArticle", "BookChapter"]
+    assert [m.title for m in rust.items] == ["First article", "Second chapter"]
+    assert rust.is_valid
+    written = json.loads(rust.write(to="commonmeta"))
+    assert [r["id"] for r in written] == [
+        "https://doi.org/10.5555/engine-1",
+        "https://doi.org/10.5555/engine-2",
+    ]
+
+
+@needs_backend
+def test_metadata_list_rust_engine_reports_an_unreadable_item():
+    """An item the backend can't read comes back invalid, not as an exception."""
+    from commonmeta import MetadataList
+
+    string = json.dumps({"items": [_CROSSREF_ITEMS[0], {"title": 5}]})
+    subject = MetadataList(string, via="crossref", engine="rust")
+
+    assert len(subject.items) == 2
+    assert subject.items[0].is_valid
+    assert not subject.items[1].is_valid
+    assert subject.items[1].errors
+    assert not subject.is_valid
+
+
+@needs_backend
+def test_metadata_list_rust_engine_makes_no_network_requests():
+    """A journal with an ISSN is read from the record, not resolved online, and
+    the backend's network setting is restored afterwards."""
+    from commonmeta import MetadataList
+
+    backend = require_backend()
+    if not hasattr(backend, "set_no_network"):
+        pytest.skip("commonmeta-rs without set_no_network (<= 0.13.6)")
+    journal = {
+        "DOI": "10.5555/engine-journal",
+        "type": "journal",
+        "title": ["A Journal"],
+        "ISSN": ["1234-5679"],
+    }
+    before = backend.is_no_network()
+    subject = MetadataList(
+        json.dumps({"items": [journal]}), via="crossref", engine="rust"
+    )
+
+    assert backend.is_no_network() == before
+    assert len(subject.items) == 1
+
+
+@pytest.mark.parametrize(
+    "kwargs, message",
+    [
+        ({"via": "crossref", "engine": "go"}, "engine must be one of"),
+    ],
+)
+def test_metadata_list_rejects_an_unknown_engine_or_format(kwargs, message):
+    from commonmeta import MetadataList
+
+    string = json.dumps({"items": []}) if kwargs["via"] == "crossref" else "[]"
+    with pytest.raises(ValueError, match=message):
+        MetadataList(string, **kwargs)
+
+
+def _datacite_api_list() -> str:
+    """A DataCite API list response with two records."""
+    with open("tests/fixtures/datacite.json", encoding="utf-8") as file:
+        first = json.load(file)
+    second = {
+        **first,
+        "doi": "10.5438/engine-2",
+        "id": "https://doi.org/10.5438/engine-2",
+    }
+    return json.dumps(
+        {
+            "data": [
+                {
+                    "id": record["doi"],
+                    "type": "dois",
+                    "attributes": record,
+                    "relationships": {"client": {"data": {"id": "datacite.blog"}}},
+                }
+                for record in (first, second)
+            ]
+        }
+    )
+
+
+@needs_backend
+@pytest.mark.parametrize("engine", ["python", "rust"])
+def test_metadata_list_reads_a_datacite_api_list(engine):
+    """Both engines read a DataCite API list response, {"data": [...]}."""
+    from commonmeta import MetadataList
+
+    subject = MetadataList(_datacite_api_list(), via="datacite", engine=engine)
+
+    assert [m.id for m in subject.items] == [
+        "https://doi.org/10.5438/4k3m-nyvg",
+        "https://doi.org/10.5438/engine-2",
+    ]
+    assert all(m.is_valid for m in subject.items)
+
+
+@needs_backend
+def test_metadata_list_rust_engine_reads_datacite_as_python_does():
+    from commonmeta import MetadataList
+
+    string = _datacite_api_list()
+    rust = MetadataList(string, via="datacite", engine="rust")
+    python = MetadataList(string, via="datacite")
+
+    assert [m.id for m in rust.items] == [m.id for m in python.items]
+    assert [m.type for m in rust.items] == [m.type for m in python.items]
+
+
+
+def _needs_list_backend():
+    """Skip unless the backend reads and writes whole lists (write_list)."""
+    if not backend_available() or not hasattr(require_backend(), "write_list"):
+        pytest.skip("commonmeta-rs without read_list/write_list")
+
+
+def _fixture(name: str) -> str:
+    with open(f"tests/fixtures/{name}", encoding="utf-8") as file:
+        return file.read()
+
+
+def _commonmeta_list() -> str:
+    """A commonmeta v1.0 list, as the Python writer writes one."""
+    from commonmeta import MetadataList
+
+    return MetadataList(_fixture("crossref-list.json"), via="crossref").write()
+
+
+def _inveniordm_list() -> str:
+    return json.dumps(
+        [
+            json.loads(_fixture("inveniordm-rogue-scholar.json")),
+            json.loads(_fixture("inveniordm-software.json")),
+        ]
+    )
+
+
+_LISTS = {
+    "commonmeta": _commonmeta_list,
+    "crossref": lambda: _fixture("crossref-list.json"),
+    "datacite": lambda: _datacite_api_list(),
+    "inveniordm": _inveniordm_list,
+    "openalex": lambda: _fixture("openalex-list.json"),
+    "schema_org": lambda: _fixture("schema_org_list.json"),
+}
+
+
+@pytest.mark.parametrize("via", sorted(_LISTS))
+def test_metadata_list_rust_engine_reads_the_records_python_does(via):
+    from commonmeta import MetadataList
+
+    _needs_list_backend()
+    text = _LISTS[via]()
+    rust = MetadataList(text, via=via, engine="rust")
+    python = MetadataList(text, via=via, no_network=True)
+
+    assert len(rust.items) > 0
+    assert [m.id for m in rust.items] == [m.id for m in python.items]
+    assert [m.type for m in rust.items] == [m.type for m in python.items]
+    assert all(m.is_valid for m in rust.items)
+
+
+def test_metadata_list_rust_engine_reads_a_csl_list():
+    """CSL records read alike, but commonmeta-rs takes the DOI or URL as the
+    id where the Python reader keeps the citation key."""
+    from commonmeta import MetadataList
+
+    _needs_list_backend()
+    text = _fixture("csl-list.json")
+    rust = MetadataList(text, via="csl", engine="rust")
+    python = MetadataList(text, via="csl")
+
+    assert len(rust.items) == len(python.items) > 0
+    assert all(m.is_valid for m in rust.items)
+    assert rust.items[0].id == "https://doi.org/10.1371/journal.pone.0134826"
