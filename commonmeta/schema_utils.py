@@ -79,8 +79,8 @@ def _schema_definition(schema: str) -> dict:
 def _use_jsonschema_rs() -> bool:
     """Whether the Rust-backed validator is available.
 
-    jsonschema-rs requires Python 3.10+, so it is a conditional dependency and
-    3.9 falls back to the pure-Python jsonschema. It wraps the same Rust crate
+    Where jsonschema-rs isn't installed (a platform without a wheel), the
+    pure-Python jsonschema is the fallback. It wraps the same Rust crate
     commonmeta-rs validates with, and is ~56x faster on the commonmeta schema —
     a top-level oneOf over work/person/organization with heavy $ref nesting is
     close to the worst case for a pure-Python validator.

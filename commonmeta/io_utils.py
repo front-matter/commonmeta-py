@@ -1674,8 +1674,8 @@ def write_pdf(metadata: Metadata, file: str) -> bytes:
     pdf = write_pdf_rendition(metadata, file=file)
     if pdf is None:
         raise ValueError(
-            "Could not render the pdf. WeasyPrint needs the pango libraries, "
-            "and Python 3.10 or newer; the log says which of the two it was."
+            "Could not render the pdf. WeasyPrint needs the pango libraries; "
+            "the log says what was missing."
         )
     return pdf
 

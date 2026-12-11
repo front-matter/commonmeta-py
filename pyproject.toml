@@ -3,7 +3,7 @@ name = "commonmeta-py"
 dynamic = ["version"]
 description = "Library for conversions to/from the Commonmeta scholarly metadata format"
 authors = [{ name = "Martin Fenner", email = "martin@front-matter.de" }]
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 readme = "README.md"
 license = { text = "MIT" }
 keywords = [
@@ -50,28 +50,25 @@ dependencies = [
     "pillow>=11.0.0",
     "zstandard>=0.22.0,<1",
     "typing-extensions>=4.7.1,<5",
-    "jsonschema-rs>=0.47 ; python_full_version >= '3.10'",
+    "jsonschema-rs>=0.47",
     # PDF rendering (write_pdf option on the InvenioRDM writer). WeasyPrint
     # takes html straight to pdf, so no pandoc is involved. 69 is the floor:
     # the pdf is written as PDF/A-3a, and the accessible ("a") conformance
     # levels of PDF/A arrived in 67, with 69 the first release carrying all of
-    # them. WeasyPrint dropped Python 3.9 in 67 and commonmeta-py still
-    # supports it (requires-python >=3.9), so the marker keeps the resolution
-    # satisfiable there: on 3.9 WeasyPrint is simply absent and the writer
-    # reports that it cannot render a pdf. Everything else works without it.
+    # them.
     #
     # WeasyPrint needs pango at the system level, which is why it is imported
     # lazily: `import weasyprint` fails outright when pango is missing, and
     # only the pdf path should pay for that.
-    "weasyprint>=70; python_full_version >= '3.10'",
+    "weasyprint>=70",
 ]
 
 [project.optional-dependencies]
 # The Rust backend (bulk import, local SQLite store, Parquet/archive output) that
 # commonmeta/backend.py loads on demand. commonmeta-rs ships abi3-py314 wheels for
 # macOS arm64 and Linux x86_64 plus an sdist. The python_full_version marker keeps
-# it out of the universal lock below 3.14: commonmeta-py itself supports 3.9+, so
-# an unmarked pin makes the whole resolution unsatisfiable on 3.9-3.13. Below 3.14
+# it out of the universal lock below 3.14: commonmeta-py itself supports 3.11+, so
+# an unmarked pin makes the whole resolution unsatisfiable on 3.11-3.13. Below 3.14
 # the extra resolves to nothing and backend.py's require_backend() raises the clear
 # "needs Python 3.14+" error at call time instead. 0.14.1 reads and writes
 # whole lists for MetadataList(engine="rust"), ORCID summaries archives included.
@@ -102,7 +99,7 @@ dev = [
     "types-dateparser~=1.1",
     "types-PyYAML>=5.4",
     "types-xmltodict>=0.13,<0.20",
-    "hypothesis>=6.170,<7 ; python_full_version >= '3.11'",
+    "hypothesis>=6.170,<7",
 ]
 
 [tool.uv]
@@ -144,11 +141,9 @@ path = "commonmeta/__init__.py"
 legacy_tox_ini = """
     [tox]
     min_version = 4.0
-    # Matches requires-python (>=3.9). CI exercises the floor (3.9) and the
+    # Matches requires-python (>=3.11). CI exercises the floor (3.11) and the
     # ceiling (3.14); the versions between are covered by a local `tox` run.
     env_list =
-        py39
-        py310
         py311
         py312
         py313

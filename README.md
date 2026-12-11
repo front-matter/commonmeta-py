@@ -34,9 +34,7 @@ loading WeasyPrint.
 
 The renditions are PDF/A-3a: archival, tagged, so a screen reader reads their
 structure rather than placed glyphs, and carrying the post's html as an
-embedded file. That variant needs WeasyPrint 69, which requires Python 3.10;
-on Python 3.9 WeasyPrint is not installed at all and the writer reports that
-it cannot render a pdf. Reading a rendition back — `read_pdf_metadata` and
+embedded file. That variant needs WeasyPrint 69. Reading a rendition back — `read_pdf_metadata` and
 `read_pdf_attachment` in `commonmeta.io_utils` — goes through pikepdf and
 works on every supported Python.
 

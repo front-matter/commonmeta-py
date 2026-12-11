@@ -36,7 +36,7 @@ DB_PATH_ENV = "COMMONMETA_DB"
 CACHE_DB_PATH_ENV = "CACHE_DB"
 
 # commonmeta-rs builds against the stable ABI from 3.14 on (abi3-py314), so it
-# cannot be installed below that. commonmeta-py itself keeps a 3.9 floor: the
+# cannot be installed below that. commonmeta-py itself keeps a 3.11 floor: the
 # library serves InvenioRDM, the backend serves operators running corpus-scale
 # imports on infrastructure they control. The CLI hides the backend commands
 # below this version rather than listing ones the interpreter can never run.
