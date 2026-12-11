@@ -1106,15 +1106,20 @@ def normalize_issn(string: str | dict | list | None, **kwargs) -> str | None:
     return f"{match.group(1)}-{match.group(2)}"
 
 
-def dict_to_spdx(dct: dict) -> dict | None:
-    """Convert a dict to SPDX"""
-    dct.update({"url": normalize_cc_url(dct.get("url", None))})
+@lru_cache(maxsize=1)
+def _spdx_licenses() -> tuple[dict, ...]:
+    """The bundled SPDX license list, read and parsed once per process."""
     file_path = os.path.join(
         os.path.dirname(__file__), "resources", "spdx", "licenses.json"
     )
-    with open(file_path, encoding="utf-8") as file:
-        string = file.read()
-        spdx = json.loads(string).get("licenses")
+    with open(file_path, "rb") as file:
+        return tuple(json.loads(file.read()).get("licenses", []))
+
+
+def dict_to_spdx(dct: dict) -> dict | None:
+    """Convert a dict to SPDX"""
+    dct.update({"url": normalize_cc_url(dct.get("url", None))})
+    spdx = _spdx_licenses()
     license_ = next(
         (
             lic
