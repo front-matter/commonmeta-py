@@ -702,3 +702,142 @@ def test_metadata_list_rust_engine_reads_a_csl_list():
     assert len(rust.items) == len(python.items) > 0
     assert all(m.is_valid for m in rust.items)
     assert rust.items[0].id == "https://doi.org/10.1371/journal.pone.0134826"
+
+
+def _count(to: str, output: str) -> int:
+    """How many records a written list holds."""
+    import re
+
+    if to == "bibtex":
+        return len(re.findall(r"^@", output, re.MULTILINE))
+    if to == "ris":
+        return output.count("TY  -")
+    if to == "crossref_xml":
+        return output.count("<doi_data>")
+    if to == "citation":
+        return output.count('class="csl-entry"') or len(output.strip().splitlines())
+    data = json.loads(output)
+    return len(data["message"]["items"]) if to == "crossref" else len(data)
+
+
+@pytest.mark.parametrize(
+    "to",
+    [
+        "bibtex",
+        "commonmeta",
+        "crossref",
+        "crossref_xml",
+        "csl",
+        "inveniordm",
+        "openalex",
+        "ris",
+        "schema_org",
+    ],
+)
+def test_metadata_list_rust_engine_writes_every_record(to):
+    from commonmeta import MetadataList
+
+    _needs_list_backend()
+    subject = MetadataList(_fixture("crossref-list.json"), via="crossref")
+    rust = subject.write(to=to, engine="rust")
+    python = subject.write(to=to)
+
+    assert isinstance(rust, str)
+    assert _count(to, rust) == _count(to, python) > 0
+
+
+def test_metadata_list_rust_engine_writes_citations():
+    from commonmeta import MetadataList
+
+    _needs_list_backend()
+    subject = MetadataList(_fixture("crossref-list.json"), via="crossref")
+    output = subject.write(to="citation", engine="rust", style="apa")
+
+    assert isinstance(output, str)
+    assert subject.items[0].title.split(":")[0] in output
+
+
+def test_metadata_list_rust_engine_writes_the_engine_it_read_with():
+    """A list read with engine='rust' is written with it too, and the commonmeta
+    it writes is what the Python writer writes for the same records."""
+    from commonmeta import MetadataList
+
+    _needs_list_backend()
+    subject = MetadataList(
+        _fixture("crossref-list.json"), via="crossref", engine="rust"
+    )
+
+    assert subject.engine == "rust"
+    assert json.loads(subject.write()) == json.loads(subject.write(engine="python"))
+
+
+def test_metadata_list_rust_engine_writes_datacite():
+    from commonmeta import MetadataList
+
+    _needs_list_backend()
+    subject = MetadataList(_datacite_api_list(), via="datacite")
+    rust = json.loads(subject.write(to="datacite", engine="rust"))
+    python = json.loads(subject.write(to="datacite"))
+
+    assert (
+        [r["doi"] for r in rust]
+        == [r["doi"] for r in python]
+        == [
+            "10.5438/4k3m-nyvg",
+            "10.5438/engine-2",
+        ]
+    )
+
+
+def test_metadata_list_rust_engine_reports_a_record_the_format_refuses():
+    """A Crossref record without authors is no DataCite record: commonmeta-rs
+    refuses the list, reported as a write error."""
+    from commonmeta import MetadataList
+
+    _needs_list_backend()
+    subject = MetadataList(_fixture("crossref-list.json"), via="crossref")
+
+    assert subject.write(to="datacite", engine="rust") is None
+    assert "creators" in subject.write_errors
+    assert not subject.is_valid
+
+
+def test_metadata_list_rust_engine_writes_the_crossref_deposit_head():
+    from commonmeta import MetadataList
+
+    _needs_list_backend()
+    subject = MetadataList(
+        _fixture("crossref-list.json"),
+        via="crossref",
+        depositor="Front Matter",
+        email="deposits@example.org",
+        registrant="Example Registrant",
+    )
+    xml = subject.write(to="crossref_xml", engine="rust")
+
+    assert "<depositor_name>Front Matter</depositor_name>" in xml
+    assert "<email_address>deposits@example.org</email_address>" in xml
+    assert "<registrant>Example Registrant</registrant>" in xml
+
+
+def test_metadata_list_rust_engine_writes_json_lines(tmp_path):
+    from commonmeta import MetadataList
+
+    _needs_list_backend()
+    path = tmp_path / "out.jsonl"
+    subject = MetadataList(
+        _fixture("crossref-list.json"), via="crossref", file=str(path)
+    )
+    subject.write(engine="rust")
+
+    lines = path.read_text().splitlines()
+    assert len(lines) == len(subject.items)
+    assert json.loads(lines[0])["id"] == subject.items[0].id
+
+
+def test_metadata_list_write_rejects_an_unknown_engine():
+    from commonmeta import MetadataList
+
+    subject = MetadataList(json.dumps({"items": []}), via="crossref")
+    with pytest.raises(ValueError, match="engine must be one of"):
+        subject.write(engine="go")

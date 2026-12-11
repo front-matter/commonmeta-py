@@ -131,6 +131,23 @@ _RUST_LIST_READERS = {
     "schema_org": ("schemaorg", lambda item: item),
 }
 
+# List formats MetadataList.write(engine="rust") renders with commonmeta-rs:
+# the name the backend knows the format by and the file extensions it is
+# written to. parquet, zip and tgz are written by commonmeta-rs either way.
+_RUST_LIST_WRITERS = {
+    "bibtex": ("bibtex", [".bib"]),
+    "citation": ("citation", [".html"]),
+    "commonmeta": ("commonmeta", [".json", ".jsonl"]),
+    "crossref": ("crossref", [".json"]),
+    "crossref_xml": ("crossref_xml", [".xml"]),
+    "csl": ("csl", [".json"]),
+    "datacite": ("datacite", [".json"]),
+    "inveniordm": ("inveniordm", [".json"]),
+    "openalex": ("openalex", [".json"]),
+    "ris": ("ris", [".ris"]),
+    "schema_org": ("schemaorg", [".json"]),
+}
+
 _ENGINES = ("python", "rust")
 
 
@@ -815,6 +832,9 @@ class MetadataList:
 
         # other options
         self.file = kwargs.get("file", None)
+        # The engine the list was read with is the one it is written with,
+        # unless write() is given another.
+        self.engine = kwargs.get("engine", None) or "python"
 
     def get_metadata_list(self, string) -> dict:
         if string is None or not isinstance(string, (str, bytes)):
@@ -957,7 +977,24 @@ class MetadataList:
         ]
 
     def write(self, to: str = "commonmeta", **kwargs) -> str | bytes | None:
-        """convert metadata list into different formats"""
+        """convert metadata list into different formats
+
+        engine="rust" renders the list with commonmeta-rs (the engine the list
+        was read with, unless given). parquet, zip and tgz are always written
+        by commonmeta-rs.
+        """
+        given = kwargs.pop("engine", None)
+        engine = given or self.engine
+        if engine not in _ENGINES:
+            raise ValueError(f"engine must be one of {_ENGINES}, not {engine!r}")
+        # The engine the list was read with only writes it where the backend
+        # can (write_list came after read_list); asked for, it must.
+        if (
+            engine == "rust"
+            and to in _RUST_LIST_WRITERS
+            and (given or hasattr(require_backend(), "write_list"))
+        ):
+            return self._write_rust(to, **kwargs)
         if to == "bibtex":
             output = write_bibtex_list(self)
             if self.file and output is not None:
@@ -1066,6 +1103,51 @@ class MetadataList:
                 return output
         else:
             raise ValueError("No valid output format found")
+
+    def _write_rust(self, to: str, **kwargs) -> str | None:
+        """Render the list in `to` format with commonmeta-rs.
+
+        The records are what the Python commonmeta writer gives for each item,
+        so they are written from the same data either way; the formatting is
+        commonmeta-rs', which can differ in detail from the Python writers'.
+        """
+        backend = require_backend()
+        if not hasattr(backend, "write_list"):
+            raise ImportError(
+                "MetadataList.write(engine='rust') needs a commonmeta-rs "
+                "backend with write_list"
+            )
+        rust_to, extensions = _RUST_LIST_WRITERS[to]
+        # An item without an id is one that couldn't be read: nothing to write.
+        records = [write_commonmeta(item) for item in self.items if item.id]
+        options: dict[str, Any] = {}
+        if to == "citation":
+            options["style"] = kwargs.get("style", None) or "apa"
+            options["locale"] = kwargs.get("locale", None) or "en-US"
+        elif to == "crossref_xml":
+            options["depositor"] = self.depositor
+            options["email"] = self.email
+            options["registrant"] = self.registrant
+        try:
+            output = backend.write_list(rust_to, records, **options).decode("utf-8")
+        except ValueError as error:
+            # commonmeta-rs refuses a list with a record the format's schema
+            # doesn't allow (a DataCite record without creators, a deposit
+            # Crossref would refuse): a write error, as the Python crossref_xml
+            # writer reports one, not an exception.
+            self.write_errors = str(error)
+            self.is_valid = False
+            return None
+        if to == "commonmeta":
+            # commonmeta-rs indents its JSON; written compact, as the Python
+            # writer does, or one record per line for .jsonl.
+            records = json.loads(output)
+            output = json.dumps(records)
+            if self.file and get_extension(self.file)[1] == ".jsonl":
+                output = json.dumps_lines(records)
+        if self.file:
+            return write_output(self.file, output, extensions)
+        return output
 
     def push(self, to: str = "commonmeta", **kwargs) -> str | dict | None:
         """push metadata list to external APIs"""
