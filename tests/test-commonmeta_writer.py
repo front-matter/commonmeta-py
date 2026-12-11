@@ -1,6 +1,7 @@
 # pylint: disable=invalid-name
 """Commonmeta writer tests"""
 
+import gzip
 import json
 from os import path
 
@@ -155,6 +156,25 @@ _LIST = [
         "titles": [{"title": "Zweiter Artikel über Käse"}],
     },
 ]
+
+
+@pytest.mark.parametrize(
+    "filename, opener",
+    [("out.jsonl", open), ("out.jsonl.gz", gzip.open)],
+)
+def test_write_commonmeta_list_jsonl_has_one_record_per_line(
+    tmp_path, filename, opener
+):
+    """A .jsonl file gets JSON Lines, not a single JSON array."""
+    file = str(tmp_path / filename)
+    subject_list = MetadataList(json.dumps(_LIST), via="commonmeta", file=file)
+    subject_list.write(to="commonmeta")
+
+    with opener(file, "rt", encoding="utf-8") as handle:
+        lines = handle.read().splitlines()
+    assert len(lines) == 2
+    records = [json.loads(line) for line in lines]
+    assert [r["id"] for r in records] == [r["id"] for r in _LIST]
 
 
 def test_write_commonmeta_list_json_file_is_an_array(tmp_path):

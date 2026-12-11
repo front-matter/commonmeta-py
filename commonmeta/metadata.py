@@ -18,7 +18,7 @@ from .backend import (
 )
 from .base_utils import dig, parse_xml, wrap
 from .doi_utils import doi_from_url
-from .io_utils import write_output
+from .io_utils import get_extension, write_output
 from .readers.bibtex_reader import read_bibtex
 from .readers.cff_reader import get_cff, read_cff
 from .readers.codemeta_reader import (
@@ -818,11 +818,17 @@ class MetadataList:
             else:
                 return output
         elif to == "commonmeta":
-            output = json.dumps(write_commonmeta_list(self))
+            records = write_commonmeta_list(self)
             if self.file:
+                # .jsonl (optionally compressed) gets one record per line,
+                # .json the single JSON array the schema defines.
+                _, extension, _ = get_extension(self.file)
+                if extension == ".jsonl":
+                    output = json.dumps_lines(records or [])
+                else:
+                    output = json.dumps(records)
                 return write_output(self.file, output, [".json", ".jsonl"])
-            else:
-                return output
+            return json.dumps(records)
         elif to == "crossref":
             output = json.dumps(write_crossref_list(self))
             if self.file:
