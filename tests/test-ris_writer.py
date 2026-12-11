@@ -15,7 +15,7 @@ def test_journal_article():
     assert subject.id == "https://doi.org/10.7554/elife.01567"
     assert subject.type == "JournalArticle"
 
-    ris = subject.write(to="ris").decode("utf-8")
+    ris = subject.write(to="ris")
     assert ris is not None
     lines = ris.splitlines()
     assert lines[0] == "TY  - JOUR"
@@ -42,7 +42,7 @@ def test_with_pages():
     assert subject.id == "https://doi.org/10.1155/2012/291294"
     assert subject.type == "JournalArticle"
 
-    ris = subject.write(to="ris").decode("utf-8")
+    ris = subject.write(to="ris")
     assert ris is not None
     lines = ris.splitlines()
     assert lines[0] == "TY  - JOUR"
@@ -232,7 +232,7 @@ def test_write_ris_list():
     string = path.join(path.dirname(__file__), "fixtures", "crossref-list.json")
     subject_list = MetadataList(string, via="crossref")
     assert len(subject_list.items) == 20
-    ris_list = subject_list.write(to="ris").decode("utf-8")
+    ris_list = subject_list.write(to="ris")
     assert ris_list is not None
     lines = ris_list.splitlines()
     assert lines[0].startswith("TY  - JOUR")

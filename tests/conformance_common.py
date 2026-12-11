@@ -193,8 +193,7 @@ def convert(from_format: str, to_format: str, data: str) -> Any:
     subject = Metadata(_reader_payload(from_format, data), via=_py_format(from_format))
     out = subject.write(to=_py_format(to_format))
     if to_format in ("bibtex", "ris"):
-        # bibtex/ris writers return bytes; compare as text against the golden.
-        return out.decode("utf-8") if isinstance(out, bytes) else out
+        return out
     return json.loads(out)
 
 

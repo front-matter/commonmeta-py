@@ -200,7 +200,7 @@ def test_an_organization_has_no_openalex_work():
         json.loads(open(fixture_path("commonmeta", "organization.json")).read()),
         via="commonmeta",
     )
-    assert subject.write(to="openalex") == b"{}"
+    assert subject.write(to="openalex") == "{}"
 
 
 def test_convert_to_openalex():
@@ -253,7 +253,7 @@ def test_openalex_reader_matches_commonmeta_rs(path):
     files. Contributors are left out: commonmeta-py splits names and tells
     people from organizations differently. Needs the Rust backend."""
     commonmeta_rs = pytest.importorskip("commonmeta_rs")
-    record = Metadata(path, via="commonmeta").write(to="openalex").decode("utf-8")
+    record = Metadata(path, via="commonmeta").write(to="openalex")
     expected = json.loads(commonmeta_rs.convert("openalex", "commonmeta", record))
     actual = json.loads(Metadata(json.loads(record), via="openalex").write())
     for key in (

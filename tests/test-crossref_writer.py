@@ -1,6 +1,6 @@
 """Crossref JSON writer tests"""
 
-import json as stdlib_json
+import json
 
 import pytest
 
@@ -12,7 +12,7 @@ from commonmeta.writers.crossref_writer import write_crossref
 def test_write_journal_article():
     """Round-trip a Crossref journal article through the writer."""
     subject = Metadata("https://doi.org/10.7554/elife.01567", via="crossref")
-    output = stdlib_json.loads(subject.write(to="crossref"))
+    output = json.loads(subject.write(to="crossref"))
 
     assert output["status"] == "ok"
     assert output["message-type"] == "work"
@@ -63,7 +63,7 @@ def test_write_posted_content():
     """Preprint (posted-content) uses group-title, not container-title,
     and has a `posted` date field in addition to `issued`."""
     subject = Metadata("https://doi.org/10.1101/097196", via="crossref")
-    msg = stdlib_json.loads(subject.write(to="crossref"))["message"]
+    msg = json.loads(subject.write(to="crossref"))["message"]
 
     assert msg["type"] == "posted-content"
     assert "container-title" not in msg
@@ -78,7 +78,7 @@ def test_write_posted_content():
 def test_write_dissertation():
     """Dissertation type mapping and ORCID round-trip."""
     subject = Metadata("https://doi.org/10.14264/uql.2020.791", via="crossref")
-    msg = stdlib_json.loads(subject.write(to="crossref"))["message"]
+    msg = json.loads(subject.write(to="crossref"))["message"]
 
     assert msg["type"] == "dissertation"
     assert msg["issued"] == {"date-parts": [[2020, 6, 8]]}
@@ -93,7 +93,7 @@ def test_write_dissertation():
 def test_license_always_emits_vor_and_tdm():
     """The writer must always produce both 'vor' and 'tdm' content-version entries."""
     subject = Metadata("https://doi.org/10.7554/elife.01567", via="crossref")
-    msg = stdlib_json.loads(subject.write(to="crossref"))["message"]
+    msg = json.loads(subject.write(to="crossref"))["message"]
 
     assert len(msg["license"]) == 2
     versions = {lic["content-version"] for lic in msg["license"]}
@@ -105,7 +105,7 @@ def test_license_always_emits_vor_and_tdm():
 
 def test_write_without_doi():
     """Records without a DOI omit the DOI field but still write correctly."""
-    data = stdlib_json.dumps(
+    data = json.dumps(
         {
             "id": "https://example.org/article",
             "type": "JournalArticle",
@@ -115,7 +115,7 @@ def test_write_without_doi():
         }
     )
     subject = Metadata(data, via="commonmeta")
-    msg = stdlib_json.loads(subject.write(to="crossref"))["message"]
+    msg = json.loads(subject.write(to="crossref"))["message"]
 
     assert "DOI" not in msg
     assert msg["type"] == "journal-article"
@@ -126,7 +126,7 @@ def test_write_without_doi():
 
 def test_write_year_only_date():
     """Year-only dates produce single-element date-parts."""
-    data = stdlib_json.dumps(
+    data = json.dumps(
         {
             "id": "https://doi.org/10.1000/test",
             "type": "JournalArticle",
@@ -136,13 +136,13 @@ def test_write_year_only_date():
         }
     )
     subject = Metadata(data, via="commonmeta")
-    msg = stdlib_json.loads(subject.write(to="crossref"))["message"]
+    msg = json.loads(subject.write(to="crossref"))["message"]
     assert msg["issued"] == {"date-parts": [[2021]]}
 
 
 def test_write_funding():
     """Funding references are grouped by funder and awards collected."""
-    data = stdlib_json.dumps(
+    data = json.dumps(
         {
             "id": "https://doi.org/10.1000/funded",
             "type": "JournalArticle",
@@ -169,7 +169,7 @@ def test_write_funding():
         }
     )
     subject = Metadata(data, via="commonmeta")
-    msg = stdlib_json.loads(subject.write(to="crossref"))["message"]
+    msg = json.loads(subject.write(to="crossref"))["message"]
     funders = msg["funder"]
 
     assert len(funders) == 2
@@ -185,7 +185,7 @@ def test_write_funding():
 
 def test_write_editor_separate_from_author():
     """Editors are emitted in `editor`, not `author`."""
-    data = stdlib_json.dumps(
+    data = json.dumps(
         {
             "id": "https://doi.org/10.1000/edited",
             "type": "Book",
@@ -207,7 +207,7 @@ def test_write_editor_separate_from_author():
         }
     )
     subject = Metadata(data, via="commonmeta")
-    msg = stdlib_json.loads(subject.write(to="crossref"))["message"]
+    msg = json.loads(subject.write(to="crossref"))["message"]
 
     assert len(msg["author"]) == 1
     assert msg["author"][0]["family"] == "Author"
@@ -219,7 +219,7 @@ def test_write_editor_separate_from_author():
 
 def test_write_organization_author():
     """Organization contributors use the `name` field, not given/family."""
-    data = stdlib_json.dumps(
+    data = json.dumps(
         {
             "id": "https://doi.org/10.1000/org",
             "type": "Report",
@@ -236,7 +236,7 @@ def test_write_organization_author():
         }
     )
     subject = Metadata(data, via="commonmeta")
-    msg = stdlib_json.loads(subject.write(to="crossref"))["message"]
+    msg = json.loads(subject.write(to="crossref"))["message"]
 
     assert msg["author"][0]["name"] == "WHO Collaboration"
     assert "given" not in msg["author"][0]
@@ -250,7 +250,7 @@ def test_write_none_returns_none():
 
 def test_write_subjects():
     """Subjects are emitted as a flat string list under `subject`."""
-    data = stdlib_json.dumps(
+    data = json.dumps(
         {
             "id": "https://doi.org/10.1000/subj",
             "type": "JournalArticle",
@@ -264,13 +264,13 @@ def test_write_subjects():
         }
     )
     subject = Metadata(data, via="commonmeta")
-    msg = stdlib_json.loads(subject.write(to="crossref"))["message"]
+    msg = json.loads(subject.write(to="crossref"))["message"]
     assert msg["subject"] == ["Ecology", "Evolution"]
 
 
 def test_write_affiliation_with_ror():
     """Affiliations with ROR IDs are serialized with id-type=ROR."""
-    data = stdlib_json.dumps(
+    data = json.dumps(
         {
             "id": "https://doi.org/10.1000/ror",
             "type": "JournalArticle",
@@ -298,7 +298,7 @@ def test_write_affiliation_with_ror():
         }
     )
     subject = Metadata(data, via="commonmeta")
-    msg = stdlib_json.loads(subject.write(to="crossref"))["message"]
+    msg = json.loads(subject.write(to="crossref"))["message"]
     aff = msg["author"][0]["affiliation"][0]
     assert aff["name"] == "CERN"
     assert aff["id"][0]["id"] == "https://ror.org/04fa4r544"

@@ -2,6 +2,7 @@
 """Test io_utils"""
 
 import io
+import json
 import logging
 import os
 from base64 import b64encode
@@ -9,7 +10,6 @@ from os import path, remove
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
-import orjson
 import pytest
 import zstandard
 from requests.exceptions import RequestException
@@ -626,7 +626,7 @@ def test_the_attachment_says_what_the_post_is():
     assert '<meta name="citation_journal_title" content="Upstream">' in html
     assert '<meta name="citation_doi" content="10.54900/xn57k-gyw73">' in html
 
-    json_ld = orjson.loads(
+    json_ld = json.loads(
         html.split('<script type="application/ld+json">')[1].split("</script>")[0]
     )
     assert json_ld["@id"] == subject.id
@@ -649,9 +649,7 @@ def test_the_record_is_read_back_out_of_the_attachment(render_pdf):
 
     attachment = read_pdf_attachment(render_pdf(subject)).decode("utf-8")
     back = Metadata(
-        orjson.dumps(
-            parse_schema_org_html(attachment, subject.url, content=True)
-        ).decode("utf-8"),
+        json.dumps(parse_schema_org_html(attachment, subject.url, content=True)),
         via="schema_org",
     )
 
@@ -1166,8 +1164,6 @@ def test_pdf_type_names_cover_the_vocabulary():
     A missing one would put an English word in the middle of a German line,
     so the table is held against the schema the types come from.
     """
-    import json
-
     import commonmeta
     from commonmeta.io_utils import PDF_TYPE_NAMES
 
@@ -1469,7 +1465,7 @@ def test_to_pdf_citation_of_a_record_that_cannot_be_cited():
     from commonmeta.io_utils import to_pdf_citation, to_pdf_html
 
     sample = sample_metadata("<p>Body</p>")
-    sample.write = lambda **kwargs: b"Error: citation not available for style apa."
+    sample.write = lambda **kwargs: "Error: citation not available for style apa."
 
     assert to_pdf_citation(sample, "en") is None
     assert "recommended-citation" not in to_pdf_html(sample)

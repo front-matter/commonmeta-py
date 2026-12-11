@@ -5,11 +5,11 @@ from __future__ import annotations
 import logging
 from typing import TYPE_CHECKING
 
-import orjson as json
 from requests.exceptions import RequestException
 
 from commonmeta.readers.inveniordm_reader import search_by_doi, search_by_guid
 
+from .. import json_utils as json
 from ..api_utils import http
 from ..base_utils import (
     compact,
@@ -245,9 +245,11 @@ def write_inveniordm(
         # identifier is still worth depositing, under the scheme core
         # InvenioRDM keeps for one it has no name for.
         identifiers = [
-            {**i, "scheme": "other"}
-            if i.get("scheme") in INVENIORDM_CUSTOM_IDENTIFIER_SCHEMES
-            else i
+            (
+                {**i, "scheme": "other"}
+                if i.get("scheme") in INVENIORDM_CUSTOM_IDENTIFIER_SCHEMES
+                else i
+            )
             for i in identifiers
         ]
     references = [to_inveniordm_reference(i) for i in wrap(metadata.references)]
@@ -963,13 +965,13 @@ def push_inveniordm(metadata: Metadata, host: str, token: str, **kwargs) -> dict
 
 def push_inveniordm_list(
     metalist: MetadataList, host: str, token: str, **kwargs
-) -> bytes | None:
+) -> str | None:
     """Push inveniordm list to InvenioRDM, returns list of push results."""
 
     if metalist is None:
         return None
     items = [push_inveniordm(item, host, token, **kwargs) for item in metalist.items]
-    return json.dumps(items, option=json.OPT_INDENT_2)
+    return json.dumps(items, indent=True)
 
 
 def upsert_record(

@@ -30,7 +30,7 @@ We can now generate RIS metadata from the article metadata.
 
 ```python
 ris = metadata.write(to="ris")
-print(ris.decode())
+print(ris)
 ```
 
 ```
@@ -61,7 +61,7 @@ commonmeta-py supports most RIS types and maps them from the internal commonmeta
 ```python
 metadata = Metadata("10.1007/978-3-662-46370-3_13")
 ris = metadata.write(to="ris")
-print(ris.decode())
+print(ris)
 ```
 
 ```
@@ -85,7 +85,7 @@ ER  -
 ```python
 metadata = Metadata("10.1109/iccv.2007.4408927")
 ris = metadata.write(to="ris")
-print(ris.decode())
+print(ris)
 ```
 
 ```
@@ -108,7 +108,7 @@ ER  -
 ```python
 metadata = Metadata("10.14264/uql.2020.791")
 ris = metadata.write(to="ris")
-print(ris.decode())
+print(ris)
 ```
 
 ```

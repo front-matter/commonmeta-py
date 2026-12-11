@@ -38,7 +38,7 @@ In addition, there are plenty of optional metadata. They are converted into the 
 
 ```python
 commonmeta = metadata.write()
-print(commonmeta.decode())
+print(commonmeta)
 ```
 
 ```
@@ -53,7 +53,7 @@ The metadata are enhanced with the following HTML meta tags: `citation_doi`, `ci
 url = "https://verfassungsblog.de/einburgerung-und-ausburgerung"
 metadata = Metadata(url)
 commonmeta = metadata.write()
-print(commonmeta.decode())
+print(commonmeta)
 ```
 
 ```

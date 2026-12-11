@@ -28,7 +28,7 @@ We can now generate commonmeta.
 
 ```python
 commonmeta = metadata.write()
-print(commonmeta.decode())
+print(commonmeta)
 ```
 
 ```

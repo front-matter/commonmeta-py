@@ -108,7 +108,5 @@ def summary(metadata: Metadata, date_length: int = 10) -> dict:
 def test_write_then_read_keeps_the_record(to, date_length, record):
     metadata = Metadata(json.dumps(record), via="commonmeta")
     output = metadata.write(to=to)
-    if isinstance(output, bytes):
-        output = output.decode()
     roundtripped = Metadata(output, via=to)
     assert summary(roundtripped) == summary(metadata, date_length)

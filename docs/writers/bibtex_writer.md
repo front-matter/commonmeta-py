@@ -30,7 +30,7 @@ We can now generate BibTex metadata from the article metadata. We use the common
 
 ```python
 bibtex = metadata.write(to="bibtex")
-print(bibtex.decode())
+print(bibtex)
 ```
 
 ```
@@ -60,7 +60,7 @@ commonmeta-py supports the following BibTex types: `article`, `book`, `booklet`,
 ```python
 metadata = Metadata("10.1007/978-3-662-46370-3_13")
 bibtex = metadata.write(to="bibtex")
-print(bibtex.decode())
+print(bibtex)
 ```
 
 ```
@@ -84,7 +84,7 @@ print(bibtex.decode())
 ```python
 metadata = Metadata("10.1109/iccv.2007.4408927")
 bibtex = metadata.write(to="bibtex")
-print(bibtex.decode())
+print(bibtex)
 ```
 
 ```
@@ -106,7 +106,7 @@ print(bibtex.decode())
 ```python
 metadata = Metadata("10.14264/uql.2020.791")
 bibtex = metadata.write(to="bibtex")
-print(bibtex.decode())
+print(bibtex)
 ```
 
 ```
@@ -130,7 +130,7 @@ The metadata provided by the Crossref JSON REST API are slightly different than 
 string = "10.1145/3448016.3452841"
 metadata = Metadata(string, via="crossref")
 bibtex = metadata.write(to="bibtex")
-print(bibtex.decode())
+print(bibtex)
 ```
 
 ```
@@ -153,7 +153,7 @@ print(bibtex.decode())
 string = "10.1145/3448016.3452841"
 metadata = Metadata(string, via="crossref_xml")
 bibtex = metadata.write(to="bibtex")
-print(bibtex.decode())
+print(bibtex)
 ```
 
 ```
@@ -180,7 +180,7 @@ BibTex writes author names as a single string, joined by `and`. Personal names a
 # Organizations as authors
 metadata = Metadata("10.26301/qdpd-2250")
 bibtex = metadata.write(to="bibtex")
-print(bibtex.decode())
+print(bibtex)
 ```
 
 ```

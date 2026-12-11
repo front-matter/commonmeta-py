@@ -4,9 +4,9 @@ import importlib.metadata
 import time
 
 import click
-import orjson as json
 
 from commonmeta import Metadata, MetadataList  # __version__
+from commonmeta import json_utils as json
 from commonmeta.api_utils import update_ghost_post_via_api
 from commonmeta.backend import (
     BACKEND_PYTHON_SUPPORTED,
@@ -96,7 +96,7 @@ def echo_output(output, to: str) -> None:
         return
     if to in JSON_FORMATS:
         try:
-            output = json.dumps(json.loads(output), option=json.OPT_INDENT_2)
+            output = json.dumps(json.loads(output), indent=True)
         except (ValueError, TypeError):
             pass
     click.echo(output)

@@ -19,7 +19,7 @@ if TYPE_CHECKING:
     from ..metadata import Metadata, MetadataList
 
 
-def write_bibtex(metadata: Metadata) -> bytes | None:
+def write_bibtex(metadata: Metadata) -> str | None:
     """Write bibtex"""
     if metadata.write_errors is not None:
         return None
@@ -40,7 +40,7 @@ def write_bibtex(metadata: Metadata) -> bytes | None:
     # Hack to remove curly braces around month names
     for month_name in MONTH_SHORT_NAMES:
         bibtex_str = bibtex_str.replace(f"{{{month_name}}}", month_name)
-    return bibtex_str.encode("utf-8")
+    return bibtex_str
 
 
 def write_bibtex_item(metadata: Metadata) -> dict:
@@ -124,7 +124,7 @@ def write_bibtex_item(metadata: Metadata) -> dict:
     )
 
 
-def write_bibtex_list(metalist: MetadataList | None) -> bytes | None:
+def write_bibtex_list(metalist: MetadataList | None) -> str | None:
     """Write bibtex list"""
     if metalist is None:
         return None
@@ -143,4 +143,4 @@ def write_bibtex_list(metalist: MetadataList | None) -> bytes | None:
     # TODO: Fix this in write_bibtex_item
     for month_name in MONTH_SHORT_NAMES:
         bibtex_str = bibtex_str.replace(f"{{{month_name}}}", month_name)
-    return bibtex_str.encode("utf-8")
+    return bibtex_str

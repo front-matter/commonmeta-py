@@ -1,8 +1,8 @@
 """crossref_xml_writer tests for commonmeta-py"""
 
+import json
 from os import path
 
-import orjson as json
 import pytest
 
 from commonmeta import Metadata, MetadataList

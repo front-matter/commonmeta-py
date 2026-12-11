@@ -6,9 +6,9 @@ import os
 from os import path
 from typing import Any
 
-import orjson as json
 import yaml
 
+from . import json_utils as json
 from .backend import (
     BackendError,
     backend_available,
@@ -521,9 +521,8 @@ class Metadata:
             if isinstance(record, str):
                 raw = record
             else:
-                # orjson serializes to bytes; the binding takes payloads as text
                 stripped = {k: v for k, v in record.items() if k != "via"}
-                raw = json.dumps(stripped).decode("utf-8")
+                raw = json.dumps(stripped)
             backend.upsert_pid_records([(key, source_id, raw)], resolve_cache_db_path())
         except Exception:
             return
@@ -621,8 +620,8 @@ class Metadata:
         else:
             raise ValueError("No input format found")
 
-    def write(self, to: str = "commonmeta", **kwargs) -> bytes | None:
-        """convert metadata list into different formats"""
+    def write(self, to: str = "commonmeta", **kwargs) -> str | None:
+        """convert metadata into different formats"""
         # write_errors describes this call only. Writers gate on it
         # (write_csl_item, write_citation_item) and write() is re-entrant -
         # write(to="citation") calls write(to="csl") internally - so without a
@@ -665,7 +664,7 @@ class Metadata:
                 self.write_errors = json_schema_errors(output, schema=to)
                 self._set_validity()
             if output is None:
-                return b"{}"
+                return "{}"
             return json.dumps(output)
         # Text-based output formats
         elif to == "bibtex":
@@ -693,11 +692,11 @@ class Metadata:
                 "email": self.email,
                 "registrant": self.registrant,
             }
-            bytes = tostring(output, head=head)
-            self.write_errors = xml_schema_errors(bytes, schema=to)
+            xml = tostring(output, head=head)
+            self.write_errors = xml_schema_errors(xml, schema=to)
             if self.write_errors is not None:
                 raise CrossrefError(self.write_errors)
-            return bytes
+            return xml
         else:
             raise ValueError(f"Unsupported output format: {to}")
 
@@ -838,11 +837,11 @@ class MetadataList:
                     "email": self.email,
                     "registrant": self.registrant,
                 }
-                bytes = tostring(output, head=head)
-                if self.file and bytes and len(bytes) > 0:
-                    return write_output(self.file, bytes, [".xml"])
+                xml = tostring(output, head=head)
+                if self.file and xml and len(xml) > 0:
+                    return write_output(self.file, xml, [".xml"])
                 else:
-                    return bytes
+                    return xml
             except (ValueError, CrossrefError) as e:
                 self.write_errors = str(e)
                 self.is_valid = False
@@ -909,7 +908,7 @@ class MetadataList:
         else:
             raise ValueError("No valid output format found")
 
-    def push(self, to: str = "commonmeta", **kwargs) -> bytes | None:
+    def push(self, to: str = "commonmeta", **kwargs) -> str | dict | None:
         """push metadata list to external APIs"""
 
         if to == "crossref_xml":

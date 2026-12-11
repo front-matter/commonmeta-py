@@ -11,7 +11,6 @@ from typing import Any
 from urllib.parse import urlparse
 
 import bibtexparser
-import orjson as json
 import pycountry
 import requests
 import yaml
@@ -20,6 +19,7 @@ from furl import furl
 from isbnlib import canonical, is_isbn10, is_isbn13
 from PIL import Image, ImageOps
 
+from . import json_utils as json
 from .base_utils import (
     compact,
     dig,

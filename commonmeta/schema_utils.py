@@ -6,7 +6,7 @@ from functools import lru_cache
 from os import path
 from typing import Any
 
-import orjson as json
+from . import json_utils as json
 
 # jsonschema and xmlschema are imported inside the functions that use them, not
 # at module scope: between them they cost ~0.7s of `import commonmeta` (jsonschema

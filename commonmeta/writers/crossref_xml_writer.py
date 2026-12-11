@@ -11,7 +11,6 @@ from time import time
 from typing import TYPE_CHECKING, Any, Dict
 
 import nh3
-import orjson as json
 import requests
 import xmltodict
 from dateutil.parser import parse as date_parse
@@ -21,6 +20,7 @@ from marshmallow import Schema, fields
 from requests.exceptions import RequestException
 from requests_toolbelt.multipart.encoder import MultipartEncoder
 
+from .. import json_utils as json
 from ..base_utils import (
     compact,
     dig,
@@ -771,7 +771,7 @@ def push_crossref_xml(
             record["status"] = "updated"
 
     # Return JSON response
-    return json.dumps(record, option=json.OPT_INDENT_2).decode("utf-8")
+    return json.dumps(record, indent=True)
 
 
 def push_crossref_xml_list(
@@ -782,7 +782,7 @@ def push_crossref_xml_list(
     host: str | None,
     token: str | None,
     legacy_conn: str | None,
-) -> bytes | None:
+) -> str | None:
     """Push crossref_xml list to Crossref API, returns the API response."""
 
     try:
@@ -835,7 +835,7 @@ def push_crossref_xml_list(
         items.append(record)
 
     # Return JSON response
-    return json.dumps(items, option=json.OPT_INDENT_2)
+    return json.dumps(items, indent=True)
 
 
 def get_attributes(obj, **kwargs) -> dict:

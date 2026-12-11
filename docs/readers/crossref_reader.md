@@ -37,7 +37,7 @@ In addition, there are plenty of optional metadata. They are converted into the 
 
 ```python
 commonmeta = metadata.write()
-print(commonmeta.decode())
+print(commonmeta)
 ```
 
 ```

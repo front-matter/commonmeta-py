@@ -1,9 +1,9 @@
 # pylint: disable=invalid-name
 """Test schema.org writer"""
 
+import json
 from os import path
 
-import orjson as json
 import pytest
 
 from commonmeta import Metadata
@@ -857,9 +857,7 @@ def test_a_record_survives_the_round_trip_through_schema_org():
     subject = Metadata(string, via="inveniordm")
 
     schema_org = subject.write(to="schema_org")
-    back = Metadata(
-        json.dumps(json.loads(schema_org)).decode("utf-8"), via="schema_org"
-    )
+    back = Metadata(json.dumps(json.loads(schema_org)), via="schema_org")
 
     assert back.is_valid
     for field in (

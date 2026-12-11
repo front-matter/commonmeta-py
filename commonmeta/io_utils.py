@@ -22,13 +22,13 @@ from pathlib import Path
 from typing import TYPE_CHECKING
 
 import nh3
-import orjson as json
 import requests
 import zstandard
 from babel.core import UnknownLocaleError
 from babel.dates import format_date
 from bs4 import BeautifulSoup
 
+from . import json_utils as json
 from .api_utils import http
 from .base_utils import dig, presence, unique, wrap
 from .date_utils import get_iso8601_date
@@ -858,8 +858,6 @@ def to_pdf_citation(metadata: Metadata, language: str) -> str | None:
         return None
     if not citation:
         return None
-    if isinstance(citation, bytes):
-        citation = citation.decode("utf-8")
     # what the writer returns when it cannot cite the record
     if citation.startswith("Error: "):
         log.warning(f"Cannot cite {metadata.id} in the pdf: {citation}")
@@ -1183,9 +1181,7 @@ def to_attachment_html(metadata: Metadata) -> str:
                 else []
             ),
             *to_citation_meta_tags(metadata),
-            '<script type="application/ld+json">'
-            + json.dumps(json_ld).decode("utf-8")
-            + "</script>",
+            '<script type="application/ld+json">' + json.dumps(json_ld) + "</script>",
         ]
     )
     language = f' lang="{escape(metadata.language)}"' if metadata.language else ""

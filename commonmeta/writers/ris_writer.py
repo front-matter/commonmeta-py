@@ -13,7 +13,7 @@ if TYPE_CHECKING:
     from ..metadata import Metadata, MetadataList
 
 
-def write_ris(metadata: Metadata) -> bytes | None:
+def write_ris(metadata: Metadata) -> str | None:
     """Write ris"""
     if metadata is None:
         return None
@@ -52,14 +52,12 @@ def write_ris(metadata: Metadata) -> bytes | None:
                 string.append(f"{key}  - {vai}")
         elif val not in [[], [None]]:
             string.append(f"{key}  - {val}")
-    return "\r\n".join(string).encode("utf-8")
+    return "\r\n".join(string)
 
 
-def write_ris_list(metalist: MetadataList | None) -> bytes | None:
+def write_ris_list(metalist: MetadataList | None) -> str | None:
     """Write RIS list"""
     if metalist is None:
         return None
     items = [write_ris(item) for item in metalist.items]
-    # Filter None values and decode bytes to str for joining
-    items_str = [item.decode("utf-8") for item in items if item is not None]
-    return "\r\n\r\n".join(items_str).encode("utf-8")
+    return "\r\n\r\n".join(item for item in items if item is not None)

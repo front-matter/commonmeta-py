@@ -4,11 +4,11 @@ from __future__ import annotations
 
 from datetime import datetime
 
-import orjson as json
 import requests
 from bs4 import BeautifulSoup
 from requests.exceptions import ConnectionError
 
+from .. import json_utils as json
 from ..author_utils import get_authors
 from ..base_utils import (
     compact,

@@ -28,7 +28,7 @@ We can now generate CSL-JSON from the metadata in commonmeta format.
 
 ```python
 csl = metadata.write(to="csl")
-print(csl.decode())
+print(csl)
 ```
 
 ```

@@ -35,7 +35,7 @@ from commonmeta import Metadata
 
 metadata = Metadata("10.18558/fil026")
 citation = metadata.write(to="citation", style="apa", locale="en-US")
-print(citation.decode())
+print(citation)
 ```
 
 ```
@@ -47,7 +47,7 @@ Laborde, F. (2010). <i>Biografía de Juan Bautista Alberdi</i>. Fundación Ignac
 ```python
 metadata = Metadata("10.1109/iccv.2007.4408927")
 citation = metadata.write(to="citation", style="apa", locale="en-US")
-print(citation.decode())
+print(citation)
 ```
 
 ```
@@ -59,7 +59,7 @@ Sinop, A. K., &amp; Grady, L. (2007). A Seeded Image Segmentation Framework Unif
 ```python
 metadata = Metadata("10.1007/978-3-642-33191-6_49")
 citation = metadata.write(to="citation", style="apa", locale="en-US")
-print(citation.decode())
+print(citation)
 ```
 
 ```
@@ -71,7 +71,7 @@ Chen, L., Panin, G., &amp; Knoll, A. (2012). Human Body Orientation Estimation i
 ```python
 metadata = Metadata("10.5061/dryad.8515")
 citation = metadata.write(to="citation", style="apa", locale="en-US")
-print(citation.decode())
+print(citation)
 ```
 
 ```
@@ -84,7 +84,7 @@ Ollomo, B., Durand, P., Prugnolle, F., Douzery, E. J. P., Arnathau, C., Nkoghe, 
 # TODO properly handle software type
 metadata = Metadata("10.5281/zenodo.48440")
 citation = metadata.write(to="citation", style="apa", locale="en-US")
-print(citation.decode())
+print(citation)
 ```
 
 ```
@@ -104,7 +104,7 @@ metadata = Metadata("10.7554/elife.01567")
 
 ```python
 citation = metadata.write(to="citation", style="apa", locale="en-US")
-print(citation.decode())
+print(citation)
 ```
 
 ```
@@ -115,7 +115,7 @@ Sankar, M., Nieminen, K., Ragni, L., Xenarios, I., &amp; Hardtke, C. S. (2014). 
 
 ```python
 citation = metadata.write(to="citation", style="american-medical-association", locale="en-US")
-print(citation.decode())
+print(citation)
 ```
 
 ```
@@ -126,7 +126,7 @@ print(citation.decode())
 
 ```python
 citation = metadata.write(to="citation", style="ieee", locale="en-US")
-print(citation.decode())
+print(citation)
 ```
 
 ```
@@ -137,7 +137,7 @@ print(citation.decode())
 
 ```python
 citation = metadata.write(to="citation", style="chicago-author-date", locale="en-US")
-print(citation.decode())
+print(citation)
 ```
 
 ```
@@ -153,7 +153,7 @@ metadata = Metadata("10.18558/fil026")
 metadata.locale = "es-ES"
 metadata.style = "modern-language-association"
 citation = metadata.write(to="citation", style="modern-language-association", locale="es-ES")
-print(citation.decode())
+print(citation)
 ```
 
 ```

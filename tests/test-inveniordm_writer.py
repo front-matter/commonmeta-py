@@ -1,13 +1,13 @@
 # pylint: disable=invalid-name
 """InvenioRDM writer tests"""
 
+import json
 import re
 from io import BytesIO
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
-import orjson as json
 import pytest
 from conftest import image_response, offline_url_fetcher, sample_metadata
 from requests.exceptions import RequestException
@@ -1623,13 +1623,12 @@ def test_write_pdf_with_content_enables_files():
 @pytest.mark.vcr
 def test_write_forwards_kwargs_to_the_writer():
     """Metadata.write passes options through to the json writers."""
-    import orjson
 
     subject = Metadata("10.5281/zenodo.5244404", via="datacite")
     subject.content = "<p>Some post content</p>"
 
-    default = orjson.loads(subject.write(to="inveniordm"))
-    with_pdf = orjson.loads(subject.write(to="inveniordm", write_pdf=True))
+    default = json.loads(subject.write(to="inveniordm"))
+    with_pdf = json.loads(subject.write(to="inveniordm", write_pdf=True))
 
     assert default["files"] == {"enabled": False}
     assert with_pdf["files"] == {"enabled": True}

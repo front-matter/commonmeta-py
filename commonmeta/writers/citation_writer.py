@@ -5,7 +5,6 @@ from __future__ import annotations
 import re
 from typing import TYPE_CHECKING
 
-import orjson as json
 from citeproc import (
     Citation,
     CitationItem,
@@ -16,13 +15,14 @@ from citeproc import (
 from citeproc.source.json import CiteProcJSON
 from citeproc_styles import get_style_filepath
 
+from .. import json_utils as json
 from ..base_utils import omit
 
 if TYPE_CHECKING:
     from ..metadata import Metadata, MetadataList
 
 
-def write_citation(metadata: Metadata) -> bytes | None:
+def write_citation(metadata: Metadata) -> str | None:
     """Write citation"""
     if metadata is None:
         return None
@@ -30,7 +30,7 @@ def write_citation(metadata: Metadata) -> bytes | None:
     # Process the JSON data to generate a citeproc-py BibliographySource.
     item = write_citation_item(metadata)
     if item is None:
-        return f"Error: citation not available for {metadata.id}.".encode("utf-8")
+        return f"Error: citation not available for {metadata.id}."
 
     # Loading the style (unknown style name) and rendering the bibliography can
     # both fail; return a graceful message rather than raising.
@@ -40,11 +40,12 @@ def write_citation(metadata: Metadata) -> bytes | None:
         bib = CitationStylesBibliography(style, item, formatter.html)
         citation = Citation([CitationItem(metadata.id)])
         bib.register(citation)
-        return _clean_result(str(bib.bibliography()[0])).encode("utf-8")
+        return _clean_result(str(bib.bibliography()[0]))
     except Exception as e:
         print(e)
-        return f"Error: citation not available for style {metadata.style} and locale {metadata.locale}.".encode(
-            "utf-8"
+        return (
+            "Error: citation not available for style "
+            f"{metadata.style} and locale {metadata.locale}."
         )
 
 
@@ -62,7 +63,7 @@ def write_citation_item(metadata: Metadata) -> CiteProcJSON | None:
     return CiteProcJSON([csl])
 
 
-def write_citation_list(metalist: MetadataList | None, **kwargs) -> bytes | None:
+def write_citation_list(metalist: MetadataList | None, **kwargs) -> str | None:
     """Write citation list"""
     if metalist is None:
         return None
@@ -85,7 +86,7 @@ def write_citation_list(metalist: MetadataList | None, **kwargs) -> bytes | None
     bibliographies = [
         format_citation(index, item) for index, item in enumerate(valid_citations)
     ]
-    return "\n\n".join(bibliographies).encode("utf-8")
+    return "\n\n".join(bibliographies)
 
 
 def _clean_result(text: str) -> str:

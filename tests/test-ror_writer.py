@@ -20,7 +20,7 @@ def test_roundtrip_is_identity():
         raw = read_text(fixture_path("ror", name))
         before = json.loads(Metadata(raw, via="ror").write(to="commonmeta"))
         ror = Metadata(raw, via="ror").write(to="ror")
-        after = json.loads(Metadata(ror.decode(), via="ror").write(to="commonmeta"))
+        after = json.loads(Metadata(ror, via="ror").write(to="commonmeta"))
         assert not diff(before, after), name
 
 

@@ -1,9 +1,9 @@
 # pylint: disable=invalid-name
 """Commonmeta writer tests"""
 
+import json
 from os import path
 
-import orjson as json
 import pytest
 
 from commonmeta import Metadata, MetadataList
@@ -141,3 +141,35 @@ def test_write_commonmeta_list():
         commonmeta["title"]
         == "Hydrocarbon Potential of Columbia Plateau--an Overview: ABSTRACT"
     )
+
+
+_LIST = [
+    {
+        "id": "https://doi.org/10.5555/jsonl-1",
+        "type": "JournalArticle",
+        "titles": [{"title": "First"}],
+    },
+    {
+        "id": "https://doi.org/10.5555/jsonl-2",
+        "type": "JournalArticle",
+        "titles": [{"title": "Zweiter Artikel über Käse"}],
+    },
+]
+
+
+def test_write_commonmeta_list_json_file_is_an_array(tmp_path):
+    file = str(tmp_path / "out.json")
+    subject_list = MetadataList(json.dumps(_LIST), via="commonmeta", file=file)
+    subject_list.write(to="commonmeta")
+
+    with open(file, encoding="utf-8") as handle:
+        data = json.load(handle)
+    assert isinstance(data, list)
+    assert [r["id"] for r in data] == [r["id"] for r in _LIST]
+
+
+def test_write_commonmeta_list_returns_str():
+    subject_list = MetadataList(json.dumps(_LIST), via="commonmeta")
+    output = subject_list.write(to="commonmeta")
+    assert isinstance(output, str)
+    assert len(json.loads(output)) == 2
