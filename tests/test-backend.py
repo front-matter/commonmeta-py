@@ -560,6 +560,82 @@ def test_metadata_list_rust_engine_reads_datacite_as_python_does():
     assert [m.type for m in rust.items] == [m.type for m in python.items]
 
 
+_ORCID_RECORD = """<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<record:record xmlns:common="http://www.orcid.org/ns/common"
+               xmlns:person="http://www.orcid.org/ns/person"
+               xmlns:personal-details="http://www.orcid.org/ns/personal-details"
+               xmlns:record="http://www.orcid.org/ns/record"
+               path="/0009-0007-0779-1000">
+    <common:orcid-identifier>
+        <common:uri>https://orcid.org/0009-0007-0779-1000</common:uri>
+        <common:path>0009-0007-0779-1000</common:path>
+        <common:host>orcid.org</common:host>
+    </common:orcid-identifier>
+    <person:person path="/0009-0007-0779-1000/person">
+        <person:name visibility="public" path="0009-0007-0779-1000">
+            <personal-details:given-names>Yumi</personal-details:given-names>
+            <personal-details:family-name>Shin</personal-details:family-name>
+        </person:name>
+    </person:person>
+</record:record>"""
+
+
+def _orcid_summaries(path, records: list[tuple[str, str]]) -> str:
+    """An ORCID summaries .tar.gz holding `records` as (name, body) entries."""
+    import io
+    import tarfile
+
+    with tarfile.open(path, "w:gz") as tar:
+        for name, body in records:
+            data = body.encode()
+            info = tarfile.TarInfo(name)
+            info.size = len(data)
+            tar.addfile(info, io.BytesIO(data))
+    return str(path)
+
+
+@needs_backend
+def test_metadata_list_rust_engine_reads_an_orcid_summaries_archive(tmp_path):
+    from commonmeta import MetadataList
+
+    if not hasattr(require_backend(), "read_orcid_summaries"):
+        pytest.skip("commonmeta-rs without read_orcid_summaries")
+    archive = _orcid_summaries(
+        tmp_path / "summaries.tar.gz",
+        [
+            ("summaries/000/a.xml", _ORCID_RECORD),
+            ("summaries/001/b.xml", "<not-a-record/>"),
+        ],
+    )
+    subject = MetadataList(archive, via="orcid_xml", engine="rust")
+
+    assert len(subject.items) == 2
+    assert subject.items[0].id == "https://orcid.org/0009-0007-0779-1000"
+    assert subject.items[0].is_valid
+    assert not subject.items[1].is_valid
+    assert subject.items[1].errors
+    limited = MetadataList(archive, via="orcid_xml", engine="rust", limit=1)
+    assert len(limited.items) == 1
+
+
+@pytest.mark.parametrize(
+    "engine, given_a_path, message",
+    [
+        ("python", True, "engine='rust'"),
+        ("rust", False, "summaries .tar.gz"),
+    ],
+)
+def test_metadata_list_reads_orcid_xml_from_an_archive_with_rust_only(
+    tmp_path, engine, given_a_path, message
+):
+    from commonmeta import MetadataList
+
+    archive = _orcid_summaries(tmp_path / "summaries.tar.gz", [])
+    with pytest.raises(ValueError, match=message):
+        MetadataList(
+            archive if given_a_path else _ORCID_RECORD, via="orcid_xml", engine=engine
+        )
+
 
 def _needs_list_backend():
     """Skip unless the backend reads and writes whole lists (write_list)."""

@@ -118,7 +118,9 @@ def _datacite_envelope(item: dict) -> dict:
 # readers, with the name the backend knows the format by and the envelope it
 # expects around a single list item (used with backends before read_list).
 # The other formats' list items differ in shape from what the Rust readers take
-# (schema.org's JSON-LD, for one), so they are read in Python only.
+# (schema.org's JSON-LD, for one), so they are read in Python only. ORCID XML
+# lists, summaries archives, are read by commonmeta-rs alone (see
+# MetadataList._read_orcid_summaries).
 _RUST_LIST_READERS = {
     "commonmeta": ("commonmeta", lambda item: item),
     "crossref": ("crossref", lambda item: {"message": item}),
@@ -760,7 +762,18 @@ class MetadataList:
     ) -> None:
         if dct is None or not isinstance(dct, (str, bytes, dict)):
             raise ValueError("No input found")
-        if isinstance(dct, dict):
+        summaries = None
+        if kwargs.get("via") == "orcid_xml":
+            # An ORCID summaries archive (the ORCID Public Data File): a tar.gz
+            # of record XML, read by commonmeta-rs straight from the file.
+            if not isinstance(dct, (str, bytes)) or not path.isfile(dct):
+                raise ValueError(
+                    "via='orcid_xml' reads an ORCID summaries .tar.gz, given as a path"
+                )
+            self.via = "orcid_xml"
+            summaries = dct
+            meta = {}
+        elif isinstance(dct, dict):
             meta = dct
         elif isinstance(dct, list):
             meta = {"items": dct}
@@ -788,7 +801,12 @@ class MetadataList:
         self.token = kwargs.get("token", None)
         self.legacy_conn = kwargs.get("legacy_conn", None)
 
-        self.items = self.read_metadata_list(wrap(meta.get("items", None)), **kwargs)
+        if summaries is not None:
+            self.items = self._read_orcid_summaries(summaries, **kwargs)
+        else:
+            self.items = self.read_metadata_list(
+                wrap(meta.get("items", None)), **kwargs
+            )
         self.errors = [i.errors for i in self.items if i.errors is not None]
         self.write_errors = [
             i.write_errors for i in self.items if i.write_errors is not None
@@ -882,6 +900,29 @@ class MetadataList:
                 except ValueError as error:
                     pairs.append((None, str(error)))
             return pairs
+
+        return self._read_with_backend(read, **kwargs)
+
+    def _read_orcid_summaries(self, summaries, **kwargs) -> list[Metadata]:
+        """Read the person records of an ORCID summaries .tar.gz with
+        commonmeta-rs, up to `limit` of them."""
+        kwargs.pop("via", None)
+        limit = kwargs.pop("limit", None)
+        engine = kwargs.pop("engine", None) or "python"
+        if engine != "rust":
+            raise ValueError(
+                "an ORCID summaries archive is read with engine='rust', "
+                f"not {engine!r}"
+            )
+        kwargs.setdefault("validate", False)
+
+        def read(backend) -> list:
+            if not hasattr(backend, "read_orcid_summaries"):
+                raise ImportError(
+                    "reading an ORCID summaries archive needs a commonmeta-rs "
+                    "backend with read_orcid_summaries"
+                )
+            return backend.read_orcid_summaries(str(summaries), limit=limit)
 
         return self._read_with_backend(read, **kwargs)
 
