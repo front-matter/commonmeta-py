@@ -3558,3 +3558,52 @@ def test_a_doi_linked_through_the_resolver_twice_is_stored_as_a_doi():
 )
 def test_a_subfield_brings_its_openalex_field(subject, expected):
     assert to_inveniordm_subject(subject) == expected
+
+
+def _cito(references, **kwargs):
+    """The rs:cito of a post with these references."""
+    post = {
+        "id": "https://doi.org/10.59350/v7f5q-e2t67",
+        "type": "BlogPost",
+        "url": "https://example.org/a",
+        "title": "A",
+        "contributors": [
+            {"type": "Person", "person": {"given_name": "A", "family_name": "B"}}
+        ],
+        "references": references,
+    }
+    subject = Metadata(post, via="commonmeta")
+    return write_inveniordm(subject, **kwargs)["custom_fields"].get("rs:cito")
+
+
+def test_why_a_reference_is_cited_is_a_custom_field():
+    """By the identifier the reference has in the record."""
+    assert _cito(
+        [
+            {"id": "https://doi.org/10.1234/A", "cito": ["usesMethodIn", "extends"]},
+            {"id": "https://doi.org/10.1234/b"},
+            {"id": "https://example.org/c", "cito": ["cites"]},
+            {"unstructured": "no identifier", "cito": ["cites"]},
+            {"id": "https://doi.org/10.1234/a", "cito": ["extends", "credits"]},
+        ]
+    ) == [
+        {
+            "identifier": "10.1234/a",
+            "scheme": "doi",
+            "cito": ["usesMethodIn", "extends", "credits"],
+        },
+        {"identifier": "https://example.org/c", "scheme": "url", "cito": ["cites"]},
+    ]
+
+
+def test_a_record_without_citation_intent_has_no_field_for_it():
+    assert _cito([{"id": "https://doi.org/10.1234/a"}]) is None
+    # nor has a plain InvenioRDM, which would refuse the record
+    given = [{"id": "https://doi.org/10.1234/a", "cito": ["cites"]}]
+    assert _cito(given, profile="generic") is None
+
+
+def test_citation_intent_no_longer_given_is_cleared():
+    """An update that sends none has to be written, not taken for unchanged."""
+    assert "rs:cito" in custom_fields_written()
+    assert "rs:cito" not in custom_fields_written("generic")

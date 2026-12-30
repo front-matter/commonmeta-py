@@ -85,6 +85,7 @@ INVENIORDM_CUSTOM_FIELDS = frozenset(
         "rs:content_html",
         "rs:image",
         "rs:generator",
+        "rs:cito",
         "pidbox:citations",
     }
 )
@@ -253,6 +254,7 @@ def write_inveniordm(
             for i in identifiers
         ]
     references = [to_inveniordm_reference(i) for i in wrap(metadata.references)]
+    cito = to_inveniordm_cito(wrap(metadata.references))
     # IsReferencedBy relations are citing works: their home is
     # custom_fields.pidbox:citations, not related_identifiers (mirrors the
     # reader, which also still accepts the legacy rs:citations name). IsPartOf
@@ -450,6 +452,9 @@ def write_inveniordm(
                         if container.get("platform") and not generic
                         else None
                     ),
+                    # Why each reference is cited, which metadata.references has
+                    # no place for.
+                    "rs:cito": None if generic else presence(cito),
                     "pidbox:citations": presence(citations),
                 }
             ),
@@ -764,6 +769,27 @@ def to_inveniordm_reference(reference: dict) -> dict | None:
             "identifier": identifier,
         }
     )
+
+
+def to_inveniordm_cito(references: list) -> list[dict]:
+    """The CiTO terms of the references, by the identifier each has in the record.
+
+    A reference is found by its identifier, so the terms of one without are left
+    out here. One cited twice has the terms of both.
+    """
+    terms: dict[str, dict] = {}
+    for reference in references:
+        cito = [i for i in wrap(reference.get("cito", None)) if isinstance(i, str)]
+        converted = to_inveniordm_reference(reference) or {}
+        identifier = converted.get("identifier", None)
+        if not cito or not identifier:
+            continue
+        entry = terms.setdefault(
+            identifier,
+            {"identifier": identifier, "scheme": converted["scheme"], "cito": []},
+        )
+        entry["cito"] += [i for i in cito if i not in entry["cito"]]
+    return list(terms.values())
 
 
 def to_inveniordm_funding(funding: dict) -> dict | None:
