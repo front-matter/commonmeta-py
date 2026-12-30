@@ -1186,10 +1186,11 @@ def test_string_to_slug():
     assert string_to_slug("Investigación-Digital💿") == "investigacióndigital"
 
 
+@pytest.mark.vcr
 def test_fetch_feature_image():
     """fetch_feature_image"""
     image = fetch_feature_image(
-        "https://blog.front-matter.de/content/images/2022/08/pid_graph_image-1.webp"
+        "https://front-matter.de/posts/eating-your-own-dog-food/230785_hu_f847d361c1f05e5d.jpeg"
     )
     assert image.filename == "feature.jpg"
     assert image.size == (1200, 630)

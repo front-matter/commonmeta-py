@@ -383,6 +383,7 @@ def test_convert_output_disagrees_with_the_format(tmp_path):
     assert not output.exists()
 
 
+@pytest.mark.vcr
 def test_pdf_is_not_a_metadata_format():
     """A pdf is a rendering of a record, not a format a record converts to.
 
