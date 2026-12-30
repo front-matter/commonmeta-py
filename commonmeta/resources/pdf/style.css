@@ -363,6 +363,18 @@ h5.references,
 h6.references {
   break-before: always;
 }
+/* The heading over them keeps its distance by itself: the lists below it are
+   often blocks without a margin of their own, which the negative margin of the
+   other headings would draw up against it. */
+section.references > h2,
+h1.references,
+h2.references,
+h3.references,
+h4.references,
+h5.references,
+h6.references {
+  margin-bottom: 10pt;
+}
 /* A rule a post draws over a section heading ends one part of a series and
    begins the next, which on paper is a new page: the heading carries the
    break, and the rule, which would only sit alone at the foot of the page
