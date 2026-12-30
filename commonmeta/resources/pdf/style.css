@@ -395,6 +395,11 @@ section.references li {
   margin-top: 6pt;
   padding-left: 4pt;
 }
+/* The list a post prints itself, as citeproc writes it, is set as far apart as
+   the one above. */
+.csl-entry + .csl-entry {
+  margin-top: 6pt;
+}
 a,
 .citation a {
   text-decoration: none;
